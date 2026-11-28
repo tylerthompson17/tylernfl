@@ -419,7 +419,7 @@
       "player": "Aaron Rodgers",
       "team": "PIT",
       "position": "QB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": true,
       "values": {
         "games": 10,
@@ -435,6 +435,26 @@
     },
     {
       "rank": 18,
+      "playerId": "00-0039732",
+      "player": "Bo Nix",
+      "team": "DEN",
+      "position": "QB",
+      "teamGames": 11,
+      "qualified": true,
+      "values": {
+        "games": 11,
+        "completions": 215,
+        "attempts": 362,
+        "passing_yards": 2124,
+        "passing_tds": 12,
+        "passing_interceptions": 7,
+        "sacks_suffered": 15,
+        "cmp_pct": 0.594,
+        "pass_ypa": 5.9
+      }
+    },
+    {
+      "rank": 19,
       "playerId": "00-0033537",
       "player": "Deshaun Watson",
       "team": "CLE",
@@ -454,7 +474,7 @@
       }
     },
     {
-      "rank": 19,
+      "rank": 20,
       "playerId": "00-0039918",
       "player": "Caleb Williams",
       "team": "CHI",
@@ -474,7 +494,7 @@
       }
     },
     {
-      "rank": 20,
+      "rank": 21,
       "playerId": "00-0035710",
       "player": "Daniel Jones",
       "team": "IND",
@@ -494,7 +514,7 @@
       }
     },
     {
-      "rank": 21,
+      "rank": 22,
       "playerId": "00-0040676",
       "player": "Cam Ward",
       "team": "TEN",
@@ -511,26 +531,6 @@
         "sacks_suffered": 19,
         "cmp_pct": 0.644,
         "pass_ypa": 6.2
-      }
-    },
-    {
-      "rank": 22,
-      "playerId": "00-0039732",
-      "player": "Bo Nix",
-      "team": "DEN",
-      "position": "QB",
-      "teamGames": 10,
-      "qualified": true,
-      "values": {
-        "games": 10,
-        "completions": 193,
-        "attempts": 322,
-        "passing_yards": 1955,
-        "passing_tds": 12,
-        "passing_interceptions": 5,
-        "sacks_suffered": 12,
-        "cmp_pct": 0.599,
-        "pass_ypa": 6.1
       }
     },
     {
@@ -1115,6 +1115,26 @@
     },
     {
       "rank": 52,
+      "playerId": "00-0034771",
+      "player": "Mason Rudolph",
+      "team": "PIT",
+      "position": "QB",
+      "teamGames": 11,
+      "qualified": false,
+      "values": {
+        "games": 4,
+        "completions": 10,
+        "attempts": 19,
+        "passing_yards": 144,
+        "passing_tds": 1,
+        "passing_interceptions": 0,
+        "sacks_suffered": 1,
+        "cmp_pct": 0.526,
+        "pass_ypa": 7.6
+      }
+    },
+    {
+      "rank": 53,
       "playerId": "00-0041056",
       "player": "Cade Klubnik",
       "team": "NYJ",
@@ -1134,7 +1154,7 @@
       }
     },
     {
-      "rank": 53,
+      "rank": 54,
       "playerId": "00-0038476",
       "player": "Tommy DeVito",
       "team": "NE",
@@ -1154,7 +1174,7 @@
       }
     },
     {
-      "rank": 54,
+      "rank": 55,
       "playerId": "00-0041561",
       "player": "Carson Beck",
       "team": "ARI",
@@ -1174,7 +1194,7 @@
       }
     },
     {
-      "rank": 55,
+      "rank": 56,
       "playerId": "00-0041194",
       "player": "Jack Strand",
       "team": "ATL",
@@ -1194,7 +1214,7 @@
       }
     },
     {
-      "rank": 56,
+      "rank": 57,
       "playerId": "00-0040494",
       "player": "Max Brosmer",
       "team": "MIN",
@@ -1214,7 +1234,7 @@
       }
     },
     {
-      "rank": 57,
+      "rank": 58,
       "playerId": "00-0038102",
       "player": "Kenny Pickett",
       "team": "CAR",
@@ -1234,7 +1254,7 @@
       }
     },
     {
-      "rank": 58,
+      "rank": 59,
       "playerId": "00-0032065",
       "player": "Bradley Pinion",
       "team": "MIA",
@@ -1254,7 +1274,7 @@
       }
     },
     {
-      "rank": 59,
+      "rank": 60,
       "playerId": "00-0039880",
       "player": "Malik Washington",
       "team": "MIA",
@@ -1274,7 +1294,7 @@
       }
     },
     {
-      "rank": 59,
+      "rank": 60,
       "playerId": "00-0036212",
       "player": "Tua Tagovailoa",
       "team": "ATL",
@@ -1294,7 +1314,7 @@
       }
     },
     {
-      "rank": 61,
+      "rank": 62,
       "playerId": "00-0041126",
       "player": "Tommy Doman Jr.",
       "team": "BUF",
@@ -1314,7 +1334,7 @@
       }
     },
     {
-      "rank": 62,
+      "rank": 63,
       "playerId": "00-0040464",
       "player": "DJ Uiagalelei",
       "team": "LAC",
@@ -1334,7 +1354,7 @@
       }
     },
     {
-      "rank": 63,
+      "rank": 64,
       "playerId": "00-0040563",
       "player": "Efton Chism III",
       "team": "NE",
@@ -1354,7 +1374,7 @@
       }
     },
     {
-      "rank": 64,
+      "rank": 65,
       "playerId": "00-0038543",
       "player": "Jaxon Smith-Njigba",
       "team": "SEA",
@@ -1374,7 +1394,7 @@
       }
     },
     {
-      "rank": 65,
+      "rank": 66,
       "playerId": "00-0035190",
       "player": "AJ Cole",
       "team": "LV",
@@ -1394,7 +1414,7 @@
       }
     },
     {
-      "rank": 65,
+      "rank": 66,
       "playerId": "00-0039107",
       "player": "Stetson Bennett",
       "team": "LAR",
@@ -1414,7 +1434,7 @@
       }
     },
     {
-      "rank": 67,
+      "rank": 68,
       "playerId": "00-0035156",
       "player": "Jack Fox",
       "team": "DET",
@@ -1434,7 +1454,7 @@
       }
     },
     {
-      "rank": 68,
+      "rank": 69,
       "playerId": "00-0039164",
       "player": "Anthony Richardson",
       "team": "IND",
@@ -1454,7 +1474,7 @@
       }
     },
     {
-      "rank": 68,
+      "rank": 69,
       "playerId": "00-0040234",
       "player": "Quinn Ewers",
       "team": "JAX",
@@ -1474,7 +1494,7 @@
       }
     },
     {
-      "rank": 70,
+      "rank": 71,
       "playerId": "00-0036898",
       "player": "Davis Mills",
       "team": "HOU",
@@ -1494,7 +1514,7 @@
       }
     },
     {
-      "rank": 70,
+      "rank": 71,
       "playerId": "00-0033949",
       "player": "Joshua Dobbs",
       "team": "DET",
@@ -1514,7 +1534,7 @@
       }
     },
     {
-      "rank": 70,
+      "rank": 71,
       "playerId": "00-0038559",
       "player": "Michael Wilson",
       "team": "ARI",
@@ -1534,7 +1554,7 @@
       }
     },
     {
-      "rank": 73,
+      "rank": 74,
       "playerId": "00-0036972",
       "player": "Mac Jones",
       "team": "SF",
@@ -1554,7 +1574,7 @@
       }
     },
     {
-      "rank": 74,
+      "rank": 75,
       "playerId": "00-0028118",
       "player": "Tyrod Taylor",
       "team": "GB",
@@ -1571,26 +1591,6 @@
         "sacks_suffered": 0,
         "cmp_pct": 0.5,
         "pass_ypa": 1.5
-      }
-    },
-    {
-      "rank": 75,
-      "playerId": "00-0034771",
-      "player": "Mason Rudolph",
-      "team": "PIT",
-      "position": "QB",
-      "teamGames": 10,
-      "qualified": false,
-      "values": {
-        "games": 3,
-        "completions": 1,
-        "attempts": 4,
-        "passing_yards": 2,
-        "passing_tds": 0,
-        "passing_interceptions": 0,
-        "sacks_suffered": 0,
-        "cmp_pct": 0.25,
-        "pass_ypa": 0.5
       }
     },
     {
@@ -1639,10 +1639,10 @@
       "player": "Cameron Johnston",
       "team": "PIT",
       "position": "P",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 10,
+        "games": 11,
         "completions": 0,
         "attempts": 1,
         "passing_yards": 0,

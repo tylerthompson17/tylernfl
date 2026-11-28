@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "throughWeek": 12,
-  "updated": "2026-11-27T19:13:40Z",
+  "updated": "2026-11-28T17:51:44Z",
   "categories": [
     {
       "key": "epa_per_dropback",
@@ -178,15 +178,6 @@
         },
         {
           "rank": 19,
-          "playerId": "00-0039732",
-          "player": "Bo Nix",
-          "team": "DEN",
-          "value": 0.021,
-          "plays": 343,
-          "teamGames": 10
-        },
-        {
-          "rank": 20,
           "playerId": "00-0033537",
           "player": "Deshaun Watson",
           "team": "CLE",
@@ -195,7 +186,7 @@
           "teamGames": 10
         },
         {
-          "rank": 21,
+          "rank": 20,
           "playerId": "00-0035228",
           "player": "Kyler Murray",
           "team": "MIN",
@@ -204,7 +195,7 @@
           "teamGames": 10
         },
         {
-          "rank": 22,
+          "rank": 21,
           "playerId": "00-0036389",
           "player": "Jalen Hurts",
           "team": "PHI",
@@ -213,7 +204,7 @@
           "teamGames": 11
         },
         {
-          "rank": 23,
+          "rank": 22,
           "playerId": "00-0038128",
           "player": "Malik Willis",
           "team": "MIA",
@@ -222,12 +213,21 @@
           "teamGames": 10
         },
         {
-          "rank": 24,
+          "rank": 23,
           "playerId": "00-0033119",
           "player": "Jacoby Brissett",
           "team": "BAL",
           "value": -0.019,
           "plays": 420,
+          "teamGames": 11
+        },
+        {
+          "rank": 24,
+          "playerId": "00-0039732",
+          "player": "Bo Nix",
+          "team": "DEN",
+          "value": -0.029,
+          "plays": 387,
           "teamGames": 11
         },
         {
@@ -273,7 +273,7 @@
           "team": "PIT",
           "value": -0.049,
           "plays": 395,
-          "teamGames": 10
+          "teamGames": 11
         },
         {
           "rank": 30,
@@ -379,16 +379,7 @@
           "teamGames": 10
         },
         {
-          "rank": 7,
-          "playerId": "00-0041496",
-          "player": "Jonah Coleman",
-          "team": "DEN",
-          "value": 0.077,
-          "plays": 71,
-          "teamGames": 10
-        },
-        {
-          "rank": 9,
+          "rank": 8,
           "playerId": "00-0040236",
           "player": "Kyle Monangai",
           "team": "CHI",
@@ -397,16 +388,7 @@
           "teamGames": 11
         },
         {
-          "rank": 10,
-          "playerId": "00-0037228",
-          "player": "Jaylen Warren",
-          "team": "PIT",
-          "value": 0.039,
-          "plays": 135,
-          "teamGames": 10
-        },
-        {
-          "rank": 11,
+          "rank": 9,
           "playerId": "00-0041013",
           "player": "Emmett Johnson",
           "team": "KC",
@@ -415,7 +397,7 @@
           "teamGames": 11
         },
         {
-          "rank": 12,
+          "rank": 10,
           "playerId": "00-0039361",
           "player": "Bucky Irving",
           "team": "TB",
@@ -424,7 +406,7 @@
           "teamGames": 10
         },
         {
-          "rank": 13,
+          "rank": 11,
           "playerId": "00-0038542",
           "player": "Bijan Robinson",
           "team": "ATL",
@@ -433,7 +415,7 @@
           "teamGames": 10
         },
         {
-          "rank": 14,
+          "rank": 12,
           "playerId": "00-0039794",
           "player": "Braelon Allen",
           "team": "NYJ",
@@ -442,7 +424,16 @@
           "teamGames": 11
         },
         {
-          "rank": 15,
+          "rank": 12,
+          "playerId": "00-0041496",
+          "player": "Jonah Coleman",
+          "team": "DEN",
+          "value": 0.014,
+          "plays": 86,
+          "teamGames": 11
+        },
+        {
+          "rank": 14,
           "playerId": "00-0036997",
           "player": "Javonte Williams",
           "team": "DAL",
@@ -451,7 +442,7 @@
           "teamGames": 12
         },
         {
-          "rank": 16,
+          "rank": 15,
           "playerId": "00-0037256",
           "player": "Rachaad White",
           "team": "WAS",
@@ -460,7 +451,7 @@
           "teamGames": 10
         },
         {
-          "rank": 17,
+          "rank": 16,
           "playerId": "00-0036919",
           "player": "Kenny Gainwell",
           "team": "TB",
@@ -469,7 +460,7 @@
           "teamGames": 10
         },
         {
-          "rank": 18,
+          "rank": 17,
           "playerId": "00-0035261",
           "player": "Tony Pollard",
           "team": "TEN",
@@ -478,12 +469,21 @@
           "teamGames": 10
         },
         {
-          "rank": 19,
+          "rank": 18,
           "playerId": "00-0037840",
           "player": "Kyren Williams",
           "team": "LAR",
           "value": -0.009,
           "plays": 151,
+          "teamGames": 11
+        },
+        {
+          "rank": 19,
+          "playerId": "00-0037228",
+          "player": "Jaylen Warren",
+          "team": "PIT",
+          "value": -0.015,
+          "plays": 155,
           "teamGames": 11
         },
         {
@@ -551,6 +551,15 @@
         },
         {
           "rank": 27,
+          "playerId": "00-0036139",
+          "player": "Rico Dowdle",
+          "team": "PIT",
+          "value": -0.058,
+          "plays": 67,
+          "teamGames": 11
+        },
+        {
+          "rank": 28,
           "playerId": "00-0036223",
           "player": "Jonathan Taylor",
           "team": "IND",
@@ -559,7 +568,7 @@
           "teamGames": 11
         },
         {
-          "rank": 28,
+          "rank": 29,
           "playerId": "00-0037263",
           "player": "Tyler Allgeier",
           "team": "ARI",
@@ -568,7 +577,7 @@
           "teamGames": 11
         },
         {
-          "rank": 29,
+          "rank": 30,
           "playerId": "00-0038120",
           "player": "Breece Hall",
           "team": "NYJ",
@@ -577,7 +586,7 @@
           "teamGames": 11
         },
         {
-          "rank": 30,
+          "rank": 31,
           "playerId": "00-0033293",
           "player": "Aaron Jones",
           "team": "MIN",
@@ -586,7 +595,7 @@
           "teamGames": 10
         },
         {
-          "rank": 30,
+          "rank": 31,
           "playerId": "00-0034844",
           "player": "Saquon Barkley",
           "team": "PHI",
@@ -595,7 +604,7 @@
           "teamGames": 11
         },
         {
-          "rank": 32,
+          "rank": 33,
           "playerId": "00-0040583",
           "player": "Woody Marks",
           "team": "HOU",
@@ -604,7 +613,7 @@
           "teamGames": 10
         },
         {
-          "rank": 33,
+          "rank": 34,
           "playerId": "00-0041027",
           "player": "Jeremiyah Love",
           "team": "ARI",
@@ -613,7 +622,7 @@
           "teamGames": 11
         },
         {
-          "rank": 34,
+          "rank": 35,
           "playerId": "00-0038597",
           "player": "Chase Brown",
           "team": "CIN",
@@ -622,7 +631,7 @@
           "teamGames": 10
         },
         {
-          "rank": 35,
+          "rank": 36,
           "playerId": "00-0038797",
           "player": "Emanuel Wilson",
           "team": "SEA",
@@ -631,7 +640,7 @@
           "teamGames": 10
         },
         {
-          "rank": 36,
+          "rank": 37,
           "playerId": "00-0037525",
           "player": "Jordan Mason",
           "team": "MIN",
@@ -640,7 +649,7 @@
           "teamGames": 10
         },
         {
-          "rank": 36,
+          "rank": 37,
           "playerId": "00-0040666",
           "player": "Omarion Hampton",
           "team": "LAC",
@@ -649,7 +658,7 @@
           "teamGames": 10
         },
         {
-          "rank": 38,
+          "rank": 39,
           "playerId": "00-0040878",
           "player": "Mike Washington Jr.",
           "team": "LV",
@@ -658,7 +667,7 @@
           "teamGames": 11
         },
         {
-          "rank": 39,
+          "rank": 40,
           "playerId": "00-0040715",
           "player": "Cam Skattebo",
           "team": "NYG",
@@ -667,7 +676,7 @@
           "teamGames": 10
         },
         {
-          "rank": 40,
+          "rank": 41,
           "playerId": "00-0040556",
           "player": "Corey Kiner",
           "team": "NE",
@@ -676,16 +685,16 @@
           "teamGames": 10
         },
         {
-          "rank": 41,
+          "rank": 42,
           "playerId": "00-0036158",
           "player": "J.K. Dobbins",
           "team": "DEN",
           "value": -0.131,
           "plays": 99,
-          "teamGames": 10
+          "teamGames": 11
         },
         {
-          "rank": 42,
+          "rank": 43,
           "playerId": "00-0040784",
           "player": "Quinshon Judkins",
           "team": "CLE",
@@ -694,7 +703,7 @@
           "teamGames": 10
         },
         {
-          "rank": 43,
+          "rank": 44,
           "playerId": "00-0035685",
           "player": "David Montgomery",
           "team": "HOU",
@@ -703,7 +712,7 @@
           "teamGames": 10
         },
         {
-          "rank": 44,
+          "rank": 45,
           "playerId": "00-0040122",
           "player": "Ashton Jeanty",
           "team": "LV",
