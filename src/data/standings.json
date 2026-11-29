@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "throughWeek": 12,
-  "updated": "2026-11-27T23:01:02Z",
+  "updated": "2026-11-29T21:10:00Z",
   "teams": [
     {
       "team": "BUF",
@@ -594,35 +594,35 @@
       "streak": "L1",
       "divisionRank": 2,
       "conferenceRank": 5,
-      "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "divisionTiebreak": "head_to_head",
+      "conferenceTiebreak": "division_order"
     },
     {
       "team": "MIN",
       "conference": "NFC",
       "division": "NFC North",
-      "wins": 7,
+      "wins": 8,
       "losses": 3,
       "ties": 0,
-      "pct": 0.7,
-      "pointsFor": 186,
-      "pointsAgainst": 161,
-      "diff": 25,
+      "pct": 0.727,
+      "pointsFor": 214,
+      "pointsAgainst": 175,
+      "diff": 39,
       "divisionRecord": [
         3,
         1,
         0
       ],
       "conferenceRecord": [
-        5,
+        6,
         2,
         0
       ],
-      "streak": "L1",
+      "streak": "W1",
       "divisionRank": 3,
       "conferenceRank": 6,
-      "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "divisionTiebreak": "head_to_head",
+      "conferenceTiebreak": "division_order"
     },
     {
       "team": "GB",
@@ -702,34 +702,7 @@
       "streak": "L2",
       "divisionRank": 2,
       "conferenceRank": 13,
-      "divisionTiebreak": "head_to_head",
-      "conferenceTiebreak": "division_order"
-    },
-    {
-      "team": "ATL",
-      "conference": "NFC",
-      "division": "NFC South",
-      "wins": 3,
-      "losses": 7,
-      "ties": 0,
-      "pct": 0.3,
-      "pointsFor": 201,
-      "pointsAgainst": 258,
-      "diff": -57,
-      "divisionRecord": [
-        1,
-        2,
-        0
-      ],
-      "conferenceRecord": [
-        3,
-        3,
-        0
-      ],
-      "streak": "L3",
-      "divisionRank": 3,
-      "conferenceRank": 14,
-      "divisionTiebreak": "head_to_head",
+      "divisionTiebreak": "division_record",
       "conferenceTiebreak": "division_order"
     },
     {
@@ -754,10 +727,37 @@
         0
       ],
       "streak": "L2",
+      "divisionRank": 3,
+      "conferenceRank": 14,
+      "divisionTiebreak": "division_record",
+      "conferenceTiebreak": "division_order"
+    },
+    {
+      "team": "ATL",
+      "conference": "NFC",
+      "division": "NFC South",
+      "wins": 3,
+      "losses": 8,
+      "ties": 0,
+      "pct": 0.273,
+      "pointsFor": 215,
+      "pointsAgainst": 286,
+      "diff": -71,
+      "divisionRecord": [
+        1,
+        2,
+        0
+      ],
+      "conferenceRecord": [
+        3,
+        4,
+        0
+      ],
+      "streak": "L4",
       "divisionRank": 4,
       "conferenceRank": 15,
-      "divisionTiebreak": "head_to_head",
-      "conferenceTiebreak": "division_order"
+      "divisionTiebreak": null,
+      "conferenceTiebreak": "conference_record"
     },
     {
       "team": "SF",
