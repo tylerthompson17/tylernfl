@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "throughWeek": 12,
-  "updated": "2026-11-30T00:17:17Z",
+  "updated": "2026-11-30T00:31:06Z",
   "teams": [
     {
       "team": "BUF",
@@ -466,24 +466,24 @@
       "team": "WAS",
       "conference": "NFC",
       "division": "NFC East",
-      "wins": 4,
+      "wins": 5,
       "losses": 5,
       "ties": 1,
-      "pct": 0.45,
-      "pointsFor": 218,
-      "pointsAgainst": 243,
-      "diff": -25,
+      "pct": 0.5,
+      "pointsFor": 245,
+      "pointsAgainst": 260,
+      "diff": -15,
       "divisionRecord": [
         2,
         2,
         1
       ],
       "conferenceRecord": [
-        3,
+        4,
         4,
         1
       ],
-      "streak": "W2",
+      "streak": "W3",
       "divisionRank": 2,
       "conferenceRank": 10,
       "divisionTiebreak": null,
@@ -730,7 +730,7 @@
       "divisionRank": 3,
       "conferenceRank": 14,
       "divisionTiebreak": "head_to_head",
-      "conferenceTiebreak": "conference_record"
+      "conferenceTiebreak": "division_order"
     },
     {
       "team": "NO",
@@ -755,9 +755,9 @@
       ],
       "streak": "L3",
       "divisionRank": 4,
-      "conferenceRank": 16,
+      "conferenceRank": 15,
       "divisionTiebreak": "head_to_head",
-      "conferenceTiebreak": null
+      "conferenceTiebreak": "division_order"
     },
     {
       "team": "SF",
@@ -845,12 +845,12 @@
       "conference": "NFC",
       "division": "NFC West",
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "pct": 0.273,
-      "pointsFor": 191,
-      "pointsAgainst": 323,
-      "diff": -132,
+      "pct": 0.25,
+      "pointsFor": 208,
+      "pointsAgainst": 350,
+      "diff": -142,
       "divisionRecord": [
         1,
         4,
@@ -858,14 +858,14 @@
       ],
       "conferenceRecord": [
         2,
-        6,
+        7,
         0
       ],
-      "streak": "L3",
+      "streak": "L4",
       "divisionRank": 4,
-      "conferenceRank": 15,
+      "conferenceRank": 16,
       "divisionTiebreak": null,
-      "conferenceTiebreak": "conference_record"
+      "conferenceTiebreak": null
     }
   ]
 }
