@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "throughWeek": 12,
-  "updated": "2026-11-28T17:51:44Z",
+  "updated": "2026-12-01T13:00:23Z",
   "metrics": [
     {
       "key": "off_epa",
@@ -87,139 +87,139 @@
   "teams": [
     {
       "abbr": "ARI",
-      "games": 11,
+      "games": 12,
       "values": {
         "off_epa": {
-          "value": -0.036,
-          "rank": 23,
-          "n": 720
+          "value": -0.05,
+          "rank": 25,
+          "n": 783
         },
         "off_success": {
-          "value": 0.435,
-          "rank": 16,
-          "n": 720
+          "value": 0.441,
+          "rank": 14,
+          "n": 783
         },
         "off_third_down": {
-          "value": 0.365,
-          "rank": 23,
-          "n": 156
+          "value": 0.373,
+          "rank": 17,
+          "n": 169
         },
         "off_red_zone": {
-          "value": 0.444,
-          "rank": 29,
-          "n": 36
+          "value": 0.462,
+          "rank": 28,
+          "n": 39
         },
         "def_epa": {
-          "value": 0.122,
-          "rank": 31,
-          "n": 704
+          "value": 0.109,
+          "rank": 30,
+          "n": 761
         },
         "def_success": {
-          "value": 0.463,
-          "rank": 23,
-          "n": 704
+          "value": 0.459,
+          "rank": 22,
+          "n": 761
         },
         "def_third_down": {
           "value": 0.436,
-          "rank": 23,
-          "n": 133
+          "rank": 24,
+          "n": 149
         },
         "def_red_zone": {
-          "value": 0.675,
-          "rank": 25,
-          "n": 40
+          "value": 0.659,
+          "rank": 24,
+          "n": 44
         }
       }
     },
     {
       "abbr": "ATL",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": -0.068,
-          "rank": 29,
-          "n": 619
+          "value": -0.067,
+          "rank": 27,
+          "n": 681
         },
         "off_success": {
-          "value": 0.43,
-          "rank": 20,
-          "n": 619
+          "value": 0.432,
+          "rank": 18,
+          "n": 681
         },
         "off_third_down": {
-          "value": 0.344,
-          "rank": 28,
-          "n": 122
-        },
-        "off_red_zone": {
-          "value": 0.548,
-          "rank": 20,
-          "n": 31
-        },
-        "def_epa": {
-          "value": 0.035,
-          "rank": 18,
-          "n": 663
-        },
-        "def_success": {
-          "value": 0.454,
-          "rank": 20,
-          "n": 663
-        },
-        "def_third_down": {
-          "value": 0.415,
-          "rank": 19,
+          "value": 0.348,
+          "rank": 26,
           "n": 135
         },
+        "off_red_zone": {
+          "value": 0.576,
+          "rank": 17,
+          "n": 33
+        },
+        "def_epa": {
+          "value": 0.034,
+          "rank": 20,
+          "n": 723
+        },
+        "def_success": {
+          "value": 0.458,
+          "rank": 21,
+          "n": 723
+        },
+        "def_third_down": {
+          "value": 0.403,
+          "rank": 20,
+          "n": 144
+        },
         "def_red_zone": {
-          "value": 0.676,
-          "rank": 26,
-          "n": 37
+          "value": 0.683,
+          "rank": 27,
+          "n": 41
         }
       }
     },
     {
       "abbr": "BAL",
-      "games": 11,
+      "games": 12,
       "values": {
         "off_epa": {
-          "value": 0.005,
-          "rank": 17,
-          "n": 683
+          "value": 0.01,
+          "rank": 14,
+          "n": 744
         },
         "off_success": {
-          "value": 0.455,
-          "rank": 11,
-          "n": 683
+          "value": 0.452,
+          "rank": 13,
+          "n": 744
         },
         "off_third_down": {
-          "value": 0.383,
-          "rank": 16,
-          "n": 133
+          "value": 0.366,
+          "rank": 19,
+          "n": 145
         },
         "off_red_zone": {
-          "value": 0.588,
-          "rank": 15,
-          "n": 34
+          "value": 0.553,
+          "rank": 20,
+          "n": 38
         },
         "def_epa": {
           "value": 0.031,
-          "rank": 17,
-          "n": 693
+          "rank": 19,
+          "n": 769
         },
         "def_success": {
-          "value": 0.456,
-          "rank": 21,
-          "n": 693
+          "value": 0.454,
+          "rank": 19,
+          "n": 769
         },
         "def_third_down": {
-          "value": 0.368,
-          "rank": 9,
-          "n": 144
+          "value": 0.377,
+          "rank": 13,
+          "n": 162
         },
         "def_red_zone": {
-          "value": 0.61,
+          "value": 0.591,
           "rank": 19,
-          "n": 41
+          "n": 44
         }
       }
     },
@@ -239,17 +239,17 @@
         },
         "off_third_down": {
           "value": 0.442,
-          "rank": 6,
+          "rank": 5,
           "n": 138
         },
         "off_red_zone": {
           "value": 0.614,
-          "rank": 13,
+          "rank": 14,
           "n": 44
         },
         "def_epa": {
           "value": -0.01,
-          "rank": 12,
+          "rank": 13,
           "n": 710
         },
         "def_success": {
@@ -264,54 +264,54 @@
         },
         "def_red_zone": {
           "value": 0.556,
-          "rank": 13,
+          "rank": 11,
           "n": 36
         }
       }
     },
     {
       "abbr": "CAR",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": 0.031,
-          "rank": 11,
-          "n": 688
+          "value": 0.054,
+          "rank": 10,
+          "n": 749
         },
         "off_success": {
-          "value": 0.436,
+          "value": 0.437,
           "rank": 15,
-          "n": 688
+          "n": 749
         },
         "off_third_down": {
-          "value": 0.368,
-          "rank": 22,
-          "n": 133
+          "value": 0.366,
+          "rank": 19,
+          "n": 142
         },
         "off_red_zone": {
-          "value": 0.632,
-          "rank": 12,
-          "n": 38
+          "value": 0.659,
+          "rank": 5,
+          "n": 44
         },
         "def_epa": {
-          "value": 0.036,
-          "rank": 19,
-          "n": 677
+          "value": 0.037,
+          "rank": 21,
+          "n": 747
         },
         "def_success": {
-          "value": 0.442,
-          "rank": 15,
-          "n": 677
+          "value": 0.446,
+          "rank": 17,
+          "n": 747
         },
         "def_third_down": {
           "value": 0.462,
-          "rank": 30,
-          "n": 130
+          "rank": 31,
+          "n": 145
         },
         "def_red_zone": {
-          "value": 0.759,
+          "value": 0.75,
           "rank": 32,
-          "n": 29
+          "n": 32
         }
       }
     },
@@ -321,7 +321,7 @@
       "values": {
         "off_epa": {
           "value": 0.047,
-          "rank": 10,
+          "rank": 11,
           "n": 782
         },
         "off_success": {
@@ -341,7 +341,7 @@
         },
         "def_epa": {
           "value": -0.022,
-          "rank": 8,
+          "rank": 9,
           "n": 637
         },
         "def_success": {
@@ -356,95 +356,95 @@
         },
         "def_red_zone": {
           "value": 0.562,
-          "rank": 14,
+          "rank": 12,
           "n": 32
         }
       }
     },
     {
       "abbr": "CIN",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": 0.156,
+          "value": 0.148,
           "rank": 2,
-          "n": 620
+          "n": 677
         },
         "off_success": {
-          "value": 0.516,
-          "rank": 2,
-          "n": 620
+          "value": 0.505,
+          "rank": 3,
+          "n": 677
         },
         "off_third_down": {
           "value": 0.5,
           "rank": 2,
-          "n": 116
+          "n": 128
         },
         "off_red_zone": {
-          "value": 0.718,
-          "rank": 3,
-          "n": 39
+          "value": 0.698,
+          "rank": 4,
+          "n": 43
         },
         "def_epa": {
-          "value": 0.015,
+          "value": 0.01,
           "rank": 16,
-          "n": 645
+          "n": 715
         },
         "def_success": {
-          "value": 0.464,
-          "rank": 24,
-          "n": 645
+          "value": 0.455,
+          "rank": 20,
+          "n": 715
         },
         "def_third_down": {
-          "value": 0.444,
-          "rank": 25,
-          "n": 124
+          "value": 0.435,
+          "rank": 23,
+          "n": 138
         },
         "def_red_zone": {
-          "value": 0.382,
-          "rank": 3,
-          "n": 34
+          "value": 0.368,
+          "rank": 2,
+          "n": 38
         }
       }
     },
     {
       "abbr": "CLE",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": -0.037,
-          "rank": 24,
-          "n": 644
+          "value": -0.031,
+          "rank": 23,
+          "n": 710
         },
         "off_success": {
-          "value": 0.425,
-          "rank": 23,
-          "n": 644
+          "value": 0.428,
+          "rank": 22,
+          "n": 710
         },
         "off_third_down": {
-          "value": 0.356,
-          "rank": 25,
-          "n": 135
+          "value": 0.351,
+          "rank": 24,
+          "n": 148
         },
         "off_red_zone": {
-          "value": 0.429,
+          "value": 0.433,
           "rank": 30,
-          "n": 28
+          "n": 30
         },
         "def_epa": {
-          "value": -0.007,
-          "rank": 14,
-          "n": 650
+          "value": -0.013,
+          "rank": 10,
+          "n": 701
         },
         "def_success": {
-          "value": 0.423,
-          "rank": 9,
-          "n": 650
+          "value": 0.418,
+          "rank": 7,
+          "n": 701
         },
         "def_third_down": {
-          "value": 0.381,
-          "rank": 12,
-          "n": 139
+          "value": 0.373,
+          "rank": 11,
+          "n": 153
         },
         "def_red_zone": {
           "value": 0.515,
@@ -484,17 +484,17 @@
         },
         "def_success": {
           "value": 0.489,
-          "rank": 29,
+          "rank": 30,
           "n": 792
         },
         "def_third_down": {
           "value": 0.463,
-          "rank": 31,
+          "rank": 32,
           "n": 149
         },
         "def_red_zone": {
           "value": 0.651,
-          "rank": 22,
+          "rank": 23,
           "n": 43
         }
       }
@@ -515,27 +515,27 @@
         },
         "off_third_down": {
           "value": 0.331,
-          "rank": 31,
+          "rank": 32,
           "n": 139
         },
         "off_red_zone": {
           "value": 0.656,
-          "rank": 8,
+          "rank": 9,
           "n": 32
         },
         "def_epa": {
           "value": -0.011,
-          "rank": 11,
+          "rank": 12,
           "n": 753
         },
         "def_success": {
           "value": 0.414,
-          "rank": 5,
+          "rank": 4,
           "n": 753
         },
         "def_third_down": {
           "value": 0.42,
-          "rank": 21,
+          "rank": 22,
           "n": 162
         },
         "def_red_zone": {
@@ -556,7 +556,7 @@
         },
         "off_success": {
           "value": 0.509,
-          "rank": 3,
+          "rank": 2,
           "n": 731
         },
         "off_third_down": {
@@ -566,12 +566,12 @@
         },
         "off_red_zone": {
           "value": 0.659,
-          "rank": 6,
+          "rank": 5,
           "n": 44
         },
         "def_epa": {
           "value": 0.077,
-          "rank": 27,
+          "rank": 28,
           "n": 743
         },
         "def_success": {
@@ -581,12 +581,12 @@
         },
         "def_third_down": {
           "value": 0.45,
-          "rank": 27,
+          "rank": 29,
           "n": 149
         },
         "def_red_zone": {
           "value": 0.667,
-          "rank": 24,
+          "rank": 25,
           "n": 39
         }
       }
@@ -602,12 +602,12 @@
         },
         "off_success": {
           "value": 0.409,
-          "rank": 27,
+          "rank": 28,
           "n": 684
         },
         "off_third_down": {
           "value": 0.365,
-          "rank": 23,
+          "rank": 21,
           "n": 137
         },
         "off_red_zone": {
@@ -622,12 +622,12 @@
         },
         "def_success": {
           "value": 0.461,
-          "rank": 22,
+          "rank": 23,
           "n": 753
         },
         "def_third_down": {
           "value": 0.437,
-          "rank": 24,
+          "rank": 25,
           "n": 151
         },
         "def_red_zone": {
@@ -639,139 +639,139 @@
     },
     {
       "abbr": "HOU",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": 0.062,
+          "value": 0.059,
           "rank": 9,
-          "n": 652
+          "n": 728
         },
         "off_success": {
           "value": 0.433,
-          "rank": 18,
-          "n": 652
+          "rank": 17,
+          "n": 728
         },
         "off_third_down": {
-          "value": 0.403,
+          "value": 0.408,
           "rank": 11,
-          "n": 129
+          "n": 147
         },
         "off_red_zone": {
-          "value": 0.647,
-          "rank": 10,
-          "n": 34
+          "value": 0.622,
+          "rank": 13,
+          "n": 37
         },
         "def_epa": {
-          "value": 0.003,
+          "value": 0.008,
           "rank": 15,
-          "n": 648
+          "n": 709
         },
         "def_success": {
-          "value": 0.417,
-          "rank": 7,
-          "n": 648
+          "value": 0.416,
+          "rank": 6,
+          "n": 709
         },
         "def_third_down": {
-          "value": 0.371,
-          "rank": 10,
-          "n": 132
+          "value": 0.354,
+          "rank": 9,
+          "n": 144
         },
         "def_red_zone": {
-          "value": 0.63,
-          "rank": 20,
-          "n": 27
+          "value": 0.581,
+          "rank": 16,
+          "n": 31
         }
       }
     },
     {
       "abbr": "IND",
-      "games": 11,
+      "games": 12,
       "values": {
         "off_epa": {
-          "value": -0.11,
+          "value": -0.099,
           "rank": 31,
-          "n": 698
+          "n": 762
         },
         "off_success": {
-          "value": 0.413,
-          "rank": 25,
-          "n": 698
+          "value": 0.412,
+          "rank": 27,
+          "n": 762
         },
         "off_third_down": {
-          "value": 0.34,
-          "rank": 29,
-          "n": 144
+          "value": 0.338,
+          "rank": 30,
+          "n": 154
         },
         "off_red_zone": {
-          "value": 0.593,
-          "rank": 14,
-          "n": 27
+          "value": 0.586,
+          "rank": 15,
+          "n": 29
         },
         "def_epa": {
-          "value": 0.043,
-          "rank": 21,
-          "n": 687
+          "value": 0.048,
+          "rank": 22,
+          "n": 741
         },
         "def_success": {
-          "value": 0.431,
+          "value": 0.435,
           "rank": 12,
-          "n": 687
+          "n": 741
         },
         "def_third_down": {
-          "value": 0.346,
-          "rank": 8,
-          "n": 133
+          "value": 0.331,
+          "rank": 7,
+          "n": 142
         },
         "def_red_zone": {
-          "value": 0.607,
-          "rank": 18,
-          "n": 28
+          "value": 0.581,
+          "rank": 16,
+          "n": 31
         }
       }
     },
     {
       "abbr": "JAX",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": 0.097,
+          "value": 0.103,
           "rank": 7,
-          "n": 626
+          "n": 684
         },
         "off_success": {
-          "value": 0.47,
+          "value": 0.471,
           "rank": 9,
-          "n": 626
+          "n": 684
         },
         "off_third_down": {
-          "value": 0.452,
-          "rank": 5,
-          "n": 126
+          "value": 0.437,
+          "rank": 6,
+          "n": 135
         },
         "off_red_zone": {
-          "value": 0.559,
+          "value": 0.575,
           "rank": 18,
-          "n": 34
+          "n": 40
         },
         "def_epa": {
-          "value": -0.08,
+          "value": -0.073,
           "rank": 4,
-          "n": 613
+          "n": 683
         },
         "def_success": {
-          "value": 0.411,
-          "rank": 4,
-          "n": 613
+          "value": 0.419,
+          "rank": 8,
+          "n": 683
         },
         "def_third_down": {
-          "value": 0.317,
+          "value": 0.326,
           "rank": 3,
-          "n": 120
+          "n": 135
         },
         "def_red_zone": {
-          "value": 0.462,
+          "value": 0.5,
           "rank": 6,
-          "n": 26
+          "n": 28
         }
       }
     },
@@ -806,12 +806,12 @@
         },
         "def_success": {
           "value": 0.414,
-          "rank": 5,
+          "rank": 4,
           "n": 725
         },
         "def_third_down": {
           "value": 0.383,
-          "rank": 14,
+          "rank": 15,
           "n": 154
         },
         "def_red_zone": {
@@ -823,47 +823,47 @@
     },
     {
       "abbr": "LAC",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": -0.118,
+          "value": -0.129,
           "rank": 32,
-          "n": 644
+          "n": 716
         },
         "off_success": {
-          "value": 0.402,
+          "value": 0.398,
           "rank": 30,
-          "n": 644
+          "n": 716
         },
         "off_third_down": {
-          "value": 0.353,
-          "rank": 26,
-          "n": 139
+          "value": 0.342,
+          "rank": 29,
+          "n": 152
         },
         "off_red_zone": {
-          "value": 0.52,
-          "rank": 22,
-          "n": 25
+          "value": 0.5,
+          "rank": 24,
+          "n": 28
         },
         "def_epa": {
-          "value": 0.046,
-          "rank": 22,
-          "n": 626
+          "value": 0.057,
+          "rank": 25,
+          "n": 680
         },
         "def_success": {
-          "value": 0.452,
-          "rank": 18,
-          "n": 626
+          "value": 0.462,
+          "rank": 25,
+          "n": 680
         },
         "def_third_down": {
-          "value": 0.393,
+          "value": 0.394,
           "rank": 16,
-          "n": 122
+          "n": 132
         },
         "def_red_zone": {
-          "value": 0.55,
-          "rank": 11,
-          "n": 40
+          "value": 0.6,
+          "rank": 20,
+          "n": 45
         }
       }
     },
@@ -883,12 +883,12 @@
         },
         "off_third_down": {
           "value": 0.431,
-          "rank": 9,
+          "rank": 7,
           "n": 137
         },
         "off_red_zone": {
           "value": 0.659,
-          "rank": 6,
+          "rank": 5,
           "n": 44
         },
         "def_epa": {
@@ -915,323 +915,323 @@
     },
     {
       "abbr": "LV",
-      "games": 11,
+      "games": 12,
       "values": {
         "off_epa": {
-          "value": 0.012,
-          "rank": 14,
-          "n": 702
+          "value": 0.005,
+          "rank": 17,
+          "n": 753
         },
         "off_success": {
-          "value": 0.434,
-          "rank": 17,
-          "n": 702
+          "value": 0.429,
+          "rank": 21,
+          "n": 753
         },
         "off_third_down": {
-          "value": 0.435,
-          "rank": 7,
-          "n": 147
+          "value": 0.422,
+          "rank": 9,
+          "n": 161
         },
         "off_red_zone": {
           "value": 0.525,
-          "rank": 21,
+          "rank": 22,
           "n": 40
         },
         "def_epa": {
-          "value": 0.086,
-          "rank": 28,
-          "n": 720
+          "value": 0.081,
+          "rank": 29,
+          "n": 786
         },
         "def_success": {
-          "value": 0.504,
+          "value": 0.5,
           "rank": 32,
-          "n": 720
+          "n": 786
         },
         "def_third_down": {
-          "value": 0.455,
+          "value": 0.442,
           "rank": 28,
-          "n": 134
+          "n": 147
         },
         "def_red_zone": {
-          "value": 0.727,
+          "value": 0.717,
           "rank": 30,
-          "n": 44
+          "n": 46
         }
       }
     },
     {
       "abbr": "MIA",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": -0.063,
-          "rank": 27,
-          "n": 600
+          "value": -0.075,
+          "rank": 29,
+          "n": 672
         },
         "off_success": {
-          "value": 0.387,
+          "value": 0.382,
           "rank": 31,
-          "n": 600
+          "n": 672
         },
         "off_third_down": {
-          "value": 0.373,
-          "rank": 20,
-          "n": 126
+          "value": 0.345,
+          "rank": 28,
+          "n": 139
         },
         "off_red_zone": {
-          "value": 0.458,
-          "rank": 27,
-          "n": 24
+          "value": 0.462,
+          "rank": 28,
+          "n": 26
         },
         "def_epa": {
-          "value": 0.06,
-          "rank": 25,
-          "n": 609
+          "value": 0.051,
+          "rank": 24,
+          "n": 661
         },
         "def_success": {
-          "value": 0.481,
-          "rank": 28,
-          "n": 609
+          "value": 0.475,
+          "rank": 27,
+          "n": 661
         },
         "def_third_down": {
-          "value": 0.464,
-          "rank": 32,
-          "n": 125
+          "value": 0.439,
+          "rank": 27,
+          "n": 139
         },
         "def_red_zone": {
-          "value": 0.59,
-          "rank": 15,
-          "n": 39
+          "value": 0.571,
+          "rank": 13,
+          "n": 42
         }
       }
     },
     {
       "abbr": "MIN",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": -0.088,
+          "value": -0.078,
           "rank": 30,
-          "n": 604
+          "n": 664
         },
         "off_success": {
-          "value": 0.409,
-          "rank": 27,
-          "n": 604
+          "value": 0.417,
+          "rank": 25,
+          "n": 664
         },
         "off_third_down": {
-          "value": 0.37,
-          "rank": 21,
-          "n": 138
+          "value": 0.361,
+          "rank": 23,
+          "n": 147
         },
         "off_red_zone": {
-          "value": 0.458,
-          "rank": 27,
-          "n": 24
+          "value": 0.5,
+          "rank": 24,
+          "n": 28
         },
         "def_epa": {
-          "value": -0.086,
+          "value": -0.084,
           "rank": 1,
-          "n": 606
+          "n": 668
         },
         "def_success": {
-          "value": 0.389,
+          "value": 0.395,
           "rank": 2,
-          "n": 606
+          "n": 668
         },
         "def_third_down": {
-          "value": 0.32,
-          "rank": 5,
-          "n": 128
+          "value": 0.326,
+          "rank": 3,
+          "n": 141
         },
         "def_red_zone": {
-          "value": 0.375,
-          "rank": 2,
-          "n": 24
+          "value": 0.423,
+          "rank": 3,
+          "n": 26
         }
       }
     },
     {
       "abbr": "NE",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": 0.026,
+          "value": 0.04,
           "rank": 12,
-          "n": 628
+          "n": 682
         },
         "off_success": {
-          "value": 0.454,
-          "rank": 12,
-          "n": 628
+          "value": 0.463,
+          "rank": 10,
+          "n": 682
         },
         "off_third_down": {
-          "value": 0.393,
+          "value": 0.394,
           "rank": 14,
-          "n": 122
+          "n": 132
         },
         "off_red_zone": {
-          "value": 0.577,
-          "rank": 17,
-          "n": 26
+          "value": 0.645,
+          "rank": 10,
+          "n": 31
         },
         "def_epa": {
-          "value": 0.054,
-          "rank": 24,
-          "n": 624
+          "value": 0.025,
+          "rank": 18,
+          "n": 696
         },
         "def_success": {
-          "value": 0.45,
-          "rank": 17,
-          "n": 624
+          "value": 0.441,
+          "rank": 16,
+          "n": 696
         },
         "def_third_down": {
-          "value": 0.398,
-          "rank": 17,
-          "n": 123
+          "value": 0.382,
+          "rank": 14,
+          "n": 136
         },
         "def_red_zone": {
-          "value": 0.594,
-          "rank": 17,
-          "n": 32
+          "value": 0.571,
+          "rank": 13,
+          "n": 35
         }
       }
     },
     {
       "abbr": "NO",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": -0.028,
+          "value": -0.029,
           "rank": 22,
-          "n": 682
+          "n": 752
         },
         "off_success": {
-          "value": 0.428,
-          "rank": 21,
-          "n": 682
+          "value": 0.423,
+          "rank": 24,
+          "n": 752
         },
         "off_third_down": {
-          "value": 0.434,
+          "value": 0.428,
           "rank": 8,
-          "n": 145
+          "n": 159
         },
         "off_red_zone": {
-          "value": 0.71,
-          "rank": 4,
-          "n": 31
+          "value": 0.657,
+          "rank": 8,
+          "n": 35
         },
         "def_epa": {
-          "value": 0.049,
+          "value": 0.05,
           "rank": 23,
-          "n": 653
+          "n": 710
         },
         "def_success": {
-          "value": 0.467,
-          "rank": 25,
-          "n": 653
+          "value": 0.461,
+          "rank": 23,
+          "n": 710
         },
         "def_third_down": {
-          "value": 0.448,
-          "rank": 26,
-          "n": 134
+          "value": 0.452,
+          "rank": 30,
+          "n": 146
         },
         "def_red_zone": {
-          "value": 0.553,
-          "rank": 12,
-          "n": 38
+          "value": 0.548,
+          "rank": 10,
+          "n": 42
         }
       }
     },
     {
       "abbr": "NYG",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": 0.011,
-          "rank": 15,
-          "n": 672
+          "value": 0.019,
+          "rank": 13,
+          "n": 726
         },
         "off_success": {
-          "value": 0.427,
-          "rank": 22,
-          "n": 672
+          "value": 0.431,
+          "rank": 19,
+          "n": 726
         },
         "off_third_down": {
-          "value": 0.383,
-          "rank": 16,
-          "n": 141
+          "value": 0.367,
+          "rank": 18,
+          "n": 150
         },
         "off_red_zone": {
-          "value": 0.655,
-          "rank": 9,
-          "n": 29
+          "value": 0.625,
+          "rank": 12,
+          "n": 32
         },
         "def_epa": {
-          "value": -0.008,
-          "rank": 13,
-          "n": 637
+          "value": -0.005,
+          "rank": 14,
+          "n": 701
         },
         "def_success": {
-          "value": 0.43,
+          "value": 0.428,
           "rank": 11,
-          "n": 637
+          "n": 701
         },
         "def_third_down": {
-          "value": 0.382,
-          "rank": 13,
-          "n": 131
+          "value": 0.376,
+          "rank": 12,
+          "n": 141
         },
         "def_red_zone": {
-          "value": 0.654,
-          "rank": 23,
-          "n": 26
+          "value": 0.643,
+          "rank": 22,
+          "n": 28
         }
       }
     },
     {
       "abbr": "NYJ",
-      "games": 11,
+      "games": 12,
       "values": {
         "off_epa": {
-          "value": 0.013,
-          "rank": 13,
-          "n": 674
+          "value": 0.008,
+          "rank": 15,
+          "n": 726
         },
         "off_success": {
-          "value": 0.467,
+          "value": 0.463,
           "rank": 10,
-          "n": 674
+          "n": 726
         },
         "off_third_down": {
-          "value": 0.38,
-          "rank": 18,
-          "n": 137
+          "value": 0.364,
+          "rank": 22,
+          "n": 151
         },
         "off_red_zone": {
-          "value": 0.424,
+          "value": 0.417,
           "rank": 31,
-          "n": 33
+          "n": 36
         },
         "def_epa": {
-          "value": 0.091,
-          "rank": 29,
-          "n": 701
+          "value": 0.066,
+          "rank": 27,
+          "n": 773
         },
         "def_success": {
-          "value": 0.494,
-          "rank": 30,
-          "n": 701
+          "value": 0.48,
+          "rank": 29,
+          "n": 773
         },
         "def_third_down": {
-          "value": 0.429,
-          "rank": 22,
-          "n": 133
+          "value": 0.397,
+          "rank": 18,
+          "n": 146
         },
         "def_red_zone": {
-          "value": 0.692,
-          "rank": 28,
-          "n": 39
+          "value": 0.683,
+          "rank": 27,
+          "n": 41
         }
       }
     },
@@ -1241,7 +1241,7 @@
       "values": {
         "off_epa": {
           "value": -0.067,
-          "rank": 28,
+          "rank": 27,
           "n": 676
         },
         "off_success": {
@@ -1251,12 +1251,12 @@
         },
         "off_third_down": {
           "value": 0.351,
-          "rank": 27,
+          "rank": 24,
           "n": 151
         },
         "off_red_zone": {
           "value": 0.708,
-          "rank": 5,
+          "rank": 3,
           "n": 24
         },
         "def_epa": {
@@ -1266,17 +1266,17 @@
         },
         "def_success": {
           "value": 0.438,
-          "rank": 14,
+          "rank": 15,
           "n": 763
         },
         "def_third_down": {
           "value": 0.402,
-          "rank": 18,
+          "rank": 19,
           "n": 164
         },
         "def_red_zone": {
           "value": 0.59,
-          "rank": 15,
+          "rank": 18,
           "n": 39
         }
       }
@@ -1287,17 +1287,17 @@
       "values": {
         "off_epa": {
           "value": -0.017,
-          "rank": 21,
+          "rank": 20,
           "n": 695
         },
         "off_success": {
           "value": 0.413,
-          "rank": 25,
+          "rank": 26,
           "n": 695
         },
         "off_third_down": {
           "value": 0.377,
-          "rank": 19,
+          "rank": 16,
           "n": 146
         },
         "off_red_zone": {
@@ -1307,7 +1307,7 @@
         },
         "def_epa": {
           "value": -0.051,
-          "rank": 7,
+          "rank": 6,
           "n": 689
         },
         "def_success": {
@@ -1317,7 +1317,7 @@
         },
         "def_third_down": {
           "value": 0.329,
-          "rank": 6,
+          "rank": 5,
           "n": 140
         },
         "def_red_zone": {
@@ -1329,114 +1329,22 @@
     },
     {
       "abbr": "SEA",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": -0.012,
-          "rank": 19,
-          "n": 637
+          "value": -0.02,
+          "rank": 21,
+          "n": 703
         },
         "off_success": {
-          "value": 0.44,
-          "rank": 14,
-          "n": 637
-        },
-        "off_third_down": {
-          "value": 0.394,
-          "rank": 13,
-          "n": 127
-        },
-        "off_red_zone": {
-          "value": 0.5,
-          "rank": 24,
-          "n": 32
-        },
-        "def_epa": {
-          "value": -0.068,
-          "rank": 6,
-          "n": 608
-        },
-        "def_success": {
-          "value": 0.385,
-          "rank": 1,
-          "n": 608
-        },
-        "def_third_down": {
-          "value": 0.319,
-          "rank": 4,
-          "n": 138
-        },
-        "def_red_zone": {
-          "value": 0.696,
-          "rank": 29,
-          "n": 23
-        }
-      }
-    },
-    {
-      "abbr": "SF",
-      "games": 10,
-      "values": {
-        "off_epa": {
-          "value": 0.196,
-          "rank": 1,
-          "n": 599
-        },
-        "off_success": {
-          "value": 0.534,
-          "rank": 1,
-          "n": 599
-        },
-        "off_third_down": {
-          "value": 0.514,
-          "rank": 1,
-          "n": 109
-        },
-        "off_red_zone": {
-          "value": 0.848,
-          "rank": 1,
-          "n": 33
-        },
-        "def_epa": {
-          "value": -0.016,
-          "rank": 9,
-          "n": 657
-        },
-        "def_success": {
-          "value": 0.443,
+          "value": 0.434,
           "rank": 16,
-          "n": 657
-        },
-        "def_third_down": {
-          "value": 0.418,
-          "rank": 20,
-          "n": 134
-        },
-        "def_red_zone": {
-          "value": 0.516,
-          "rank": 9,
-          "n": 31
-        }
-      }
-    },
-    {
-      "abbr": "TB",
-      "games": 10,
-      "values": {
-        "off_epa": {
-          "value": -0.06,
-          "rank": 26,
-          "n": 651
-        },
-        "off_success": {
-          "value": 0.419,
-          "rank": 24,
-          "n": 651
+          "n": 703
         },
         "off_third_down": {
-          "value": 0.384,
-          "rank": 15,
-          "n": 138
+          "value": 0.397,
+          "rank": 13,
+          "n": 141
         },
         "off_red_zone": {
           "value": 0.5,
@@ -1444,116 +1352,208 @@
           "n": 34
         },
         "def_epa": {
-          "value": -0.077,
+          "value": -0.065,
           "rank": 5,
-          "n": 594
+          "n": 670
         },
         "def_success": {
-          "value": 0.436,
-          "rank": 13,
-          "n": 594
+          "value": 0.387,
+          "rank": 1,
+          "n": 670
         },
         "def_third_down": {
-          "value": 0.371,
-          "rank": 10,
-          "n": 124
+          "value": 0.329,
+          "rank": 5,
+          "n": 152
         },
         "def_red_zone": {
-          "value": 0.519,
-          "rank": 10,
+          "value": 0.667,
+          "rank": 25,
           "n": 27
         }
       }
     },
     {
-      "abbr": "TEN",
-      "games": 10,
+      "abbr": "SF",
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": -0.042,
-          "rank": 25,
-          "n": 595
+          "value": 0.175,
+          "rank": 1,
+          "n": 661
         },
         "off_success": {
-          "value": 0.45,
-          "rank": 13,
-          "n": 595
+          "value": 0.522,
+          "rank": 1,
+          "n": 661
         },
         "off_third_down": {
-          "value": 0.339,
-          "rank": 30,
-          "n": 115
+          "value": 0.504,
+          "rank": 1,
+          "n": 123
         },
         "off_red_zone": {
-          "value": 0.517,
-          "rank": 23,
-          "n": 29
+          "value": 0.811,
+          "rank": 1,
+          "n": 37
         },
         "def_epa": {
-          "value": 0.117,
-          "rank": 30,
-          "n": 690
+          "value": -0.023,
+          "rank": 8,
+          "n": 723
         },
         "def_success": {
-          "value": 0.496,
-          "rank": 31,
-          "n": 690
+          "value": 0.437,
+          "rank": 13,
+          "n": 723
         },
         "def_third_down": {
-          "value": 0.455,
-          "rank": 28,
-          "n": 121
+          "value": 0.419,
+          "rank": 21,
+          "n": 148
         },
         "def_red_zone": {
-          "value": 0.69,
+          "value": 0.515,
+          "rank": 7,
+          "n": 33
+        }
+      }
+    },
+    {
+      "abbr": "TB",
+      "games": 11,
+      "values": {
+        "off_epa": {
+          "value": -0.051,
+          "rank": 26,
+          "n": 721
+        },
+        "off_success": {
+          "value": 0.426,
+          "rank": 23,
+          "n": 721
+        },
+        "off_third_down": {
+          "value": 0.392,
+          "rank": 15,
+          "n": 153
+        },
+        "off_red_zone": {
+          "value": 0.514,
+          "rank": 23,
+          "n": 37
+        },
+        "def_epa": {
+          "value": -0.041,
+          "rank": 7,
+          "n": 655
+        },
+        "def_success": {
+          "value": 0.437,
+          "rank": 13,
+          "n": 655
+        },
+        "def_third_down": {
+          "value": 0.368,
+          "rank": 10,
+          "n": 133
+        },
+        "def_red_zone": {
+          "value": 0.576,
+          "rank": 15,
+          "n": 33
+        }
+      }
+    },
+    {
+      "abbr": "TEN",
+      "games": 11,
+      "values": {
+        "off_epa": {
+          "value": -0.038,
+          "rank": 24,
+          "n": 665
+        },
+        "off_success": {
+          "value": 0.454,
+          "rank": 12,
+          "n": 665
+        },
+        "off_third_down": {
+          "value": 0.346,
           "rank": 27,
-          "n": 42
+          "n": 130
+        },
+        "off_red_zone": {
+          "value": 0.548,
+          "rank": 21,
+          "n": 31
+        },
+        "def_epa": {
+          "value": 0.121,
+          "rank": 31,
+          "n": 748
+        },
+        "def_success": {
+          "value": 0.495,
+          "rank": 31,
+          "n": 748
+        },
+        "def_third_down": {
+          "value": 0.438,
+          "rank": 26,
+          "n": 130
+        },
+        "def_red_zone": {
+          "value": 0.688,
+          "rank": 29,
+          "n": 48
         }
       }
     },
     {
       "abbr": "WAS",
-      "games": 10,
+      "games": 11,
       "values": {
         "off_epa": {
-          "value": 0.003,
+          "value": -0.002,
           "rank": 18,
-          "n": 646
+          "n": 703
         },
         "off_success": {
-          "value": 0.433,
-          "rank": 18,
-          "n": 646
+          "value": 0.431,
+          "rank": 19,
+          "n": 703
         },
         "off_third_down": {
-          "value": 0.323,
-          "rank": 32,
-          "n": 130
+          "value": 0.336,
+          "rank": 31,
+          "n": 146
         },
         "off_red_zone": {
           "value": 0.5,
           "rank": 24,
-          "n": 26
+          "n": 30
         },
         "def_epa": {
-          "value": 0.041,
-          "rank": 20,
-          "n": 653
+          "value": 0.019,
+          "rank": 17,
+          "n": 716
         },
         "def_success": {
-          "value": 0.472,
+          "value": 0.475,
           "rank": 27,
-          "n": 653
+          "n": 716
         },
         "def_third_down": {
-          "value": 0.388,
-          "rank": 15,
-          "n": 134
+          "value": 0.395,
+          "rank": 17,
+          "n": 147
         },
         "def_red_zone": {
-          "value": 0.727,
-          "rank": 30,
-          "n": 33
+          "value": 0.722,
+          "rank": 31,
+          "n": 36
         }
       }
     }

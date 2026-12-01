@@ -135,20 +135,38 @@
       "player": "Bucky Irving",
       "team": "TB",
       "position": "RB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": true,
       "values": {
-        "games": 10,
-        "carries": 185,
-        "rushing_yards": 893,
-        "rushing_tds": 8,
-        "rushing_first_downs": 45,
+        "games": 11,
+        "carries": 200,
+        "rushing_yards": 1037,
+        "rushing_tds": 10,
+        "rushing_first_downs": 52,
         "rushing_fumbles_lost": 1,
+        "rush_ypc": 5.2
+      }
+    },
+    {
+      "rank": 5,
+      "playerId": "00-0036555",
+      "player": "Chuba Hubbard",
+      "team": "CAR",
+      "position": "RB",
+      "teamGames": 11,
+      "qualified": true,
+      "values": {
+        "games": 11,
+        "carries": 213,
+        "rushing_yards": 1029,
+        "rushing_tds": 12,
+        "rushing_first_downs": 61,
+        "rushing_fumbles_lost": 0,
         "rush_ypc": 4.8
       }
     },
     {
-      "rank": 4,
+      "rank": 6,
       "playerId": "00-0036223",
       "player": "Jonathan Taylor",
       "team": "IND",
@@ -166,7 +184,7 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "playerId": "00-0032764",
       "player": "Derrick Henry",
       "team": "BAL",
@@ -184,7 +202,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "playerId": "00-0038134",
       "player": "Kenneth Walker III",
       "team": "KC",
@@ -202,7 +220,7 @@
       }
     },
     {
-      "rank": 8,
+      "rank": 9,
       "playerId": "00-0036997",
       "player": "Javonte Williams",
       "team": "DAL",
@@ -217,24 +235,6 @@
         "rushing_first_downs": 48,
         "rushing_fumbles_lost": 0,
         "rush_ypc": 4.0
-      }
-    },
-    {
-      "rank": 9,
-      "playerId": "00-0036555",
-      "player": "Chuba Hubbard",
-      "team": "CAR",
-      "position": "RB",
-      "teamGames": 10,
-      "qualified": true,
-      "values": {
-        "games": 10,
-        "carries": 188,
-        "rushing_yards": 831,
-        "rushing_tds": 9,
-        "rushing_first_downs": 51,
-        "rushing_fumbles_lost": 0,
-        "rush_ypc": 4.4
       }
     },
     {
@@ -473,6 +473,24 @@
     },
     {
       "rank": 23,
+      "playerId": "00-0040122",
+      "player": "Ashton Jeanty",
+      "team": "LV",
+      "position": "RB",
+      "teamGames": 12,
+      "qualified": true,
+      "values": {
+        "games": 12,
+        "carries": 149,
+        "rushing_yards": 501,
+        "rushing_tds": 1,
+        "rushing_first_downs": 21,
+        "rushing_fumbles_lost": 0,
+        "rush_ypc": 3.4
+      }
+    },
+    {
+      "rank": 24,
       "playerId": "00-0037263",
       "player": "Tyler Allgeier",
       "team": "ARI",
@@ -490,7 +508,7 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 25,
       "playerId": "00-0038597",
       "player": "Chase Brown",
       "team": "CIN",
@@ -508,37 +526,19 @@
       }
     },
     {
-      "rank": 25,
-      "playerId": "00-0040122",
-      "player": "Ashton Jeanty",
-      "team": "LV",
-      "position": "RB",
-      "teamGames": 11,
-      "qualified": true,
-      "values": {
-        "games": 11,
-        "carries": 134,
-        "rushing_yards": 459,
-        "rushing_tds": 1,
-        "rushing_first_downs": 18,
-        "rushing_fumbles_lost": 0,
-        "rush_ypc": 3.4
-      }
-    },
-    {
       "rank": 26,
       "playerId": "00-0040784",
       "player": "Quinshon Judkins",
       "team": "CLE",
       "position": "RB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": true,
       "values": {
-        "games": 9,
-        "carries": 126,
-        "rushing_yards": 423,
+        "games": 10,
+        "carries": 138,
+        "rushing_yards": 465,
         "rushing_tds": 4,
-        "rushing_first_downs": 22,
+        "rushing_first_downs": 25,
         "rushing_fumbles_lost": 0,
         "rush_ypc": 3.4
       }
@@ -671,6 +671,24 @@
     },
     {
       "rank": 34,
+      "playerId": "00-0040878",
+      "player": "Mike Washington Jr.",
+      "team": "LV",
+      "position": "RB",
+      "teamGames": 12,
+      "qualified": true,
+      "values": {
+        "games": 12,
+        "carries": 97,
+        "rushing_yards": 359,
+        "rushing_tds": 1,
+        "rushing_first_downs": 15,
+        "rushing_fumbles_lost": 0,
+        "rush_ypc": 3.7
+      }
+    },
+    {
+      "rank": 35,
       "playerId": "00-0040236",
       "player": "Kyle Monangai",
       "team": "CHI",
@@ -688,7 +706,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 36,
       "playerId": "00-0034975",
       "player": "Justice Hill",
       "team": "BAL",
@@ -703,24 +721,6 @@
         "rushing_first_downs": 15,
         "rushing_fumbles_lost": 1,
         "rush_ypc": 7.1
-      }
-    },
-    {
-      "rank": 36,
-      "playerId": "00-0040878",
-      "player": "Mike Washington Jr.",
-      "team": "LV",
-      "position": "RB",
-      "teamGames": 11,
-      "qualified": true,
-      "values": {
-        "games": 11,
-        "carries": 88,
-        "rushing_yards": 340,
-        "rushing_tds": 1,
-        "rushing_first_downs": 14,
-        "rushing_fumbles_lost": 0,
-        "rush_ypc": 3.9
       }
     },
     {
@@ -801,10 +801,10 @@
       "player": "Kenny Gainwell",
       "team": "TB",
       "position": "RB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": true,
       "values": {
-        "games": 10,
+        "games": 11,
         "carries": 67,
         "rushing_yards": 321,
         "rushing_tds": 0,
@@ -869,6 +869,24 @@
     },
     {
       "rank": 45,
+      "playerId": "00-0033537",
+      "player": "Deshaun Watson",
+      "team": "CLE",
+      "position": "QB",
+      "teamGames": 11,
+      "qualified": false,
+      "values": {
+        "games": 10,
+        "carries": 63,
+        "rushing_yards": 292,
+        "rushing_tds": 2,
+        "rushing_first_downs": 17,
+        "rushing_fumbles_lost": 1,
+        "rush_ypc": 4.6
+      }
+    },
+    {
+      "rank": 45,
       "playerId": "00-0041125",
       "player": "Seth McGowan",
       "team": "IND",
@@ -886,7 +904,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 47,
       "playerId": "00-0037256",
       "player": "Rachaad White",
       "team": "WAS",
@@ -904,7 +922,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 48,
       "playerId": "00-0036139",
       "player": "Rico Dowdle",
       "team": "PIT",
@@ -922,7 +940,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 49,
       "playerId": "00-0033526",
       "player": "Samaje Perine",
       "team": "CIN",
@@ -940,7 +958,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 50,
       "playerId": "00-0035685",
       "player": "David Montgomery",
       "team": "HOU",
@@ -958,7 +976,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 51,
       "playerId": "00-0037157",
       "player": "Bam Knight",
       "team": "ARI",
@@ -976,7 +994,7 @@
       }
     },
     {
-      "rank": 51,
+      "rank": 52,
       "playerId": "00-0036355",
       "player": "Justin Herbert",
       "team": "LAC",
@@ -994,7 +1012,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0041027",
       "player": "Jeremiyah Love",
       "team": "ARI",
@@ -1009,24 +1027,6 @@
         "rushing_first_downs": 10,
         "rushing_fumbles_lost": 0,
         "rush_ypc": 3.5
-      }
-    },
-    {
-      "rank": 53,
-      "playerId": "00-0033537",
-      "player": "Deshaun Watson",
-      "team": "CLE",
-      "position": "QB",
-      "teamGames": 10,
-      "qualified": false,
-      "values": {
-        "games": 9,
-        "carries": 59,
-        "rushing_yards": 266,
-        "rushing_tds": 2,
-        "rushing_first_downs": 17,
-        "rushing_fumbles_lost": 1,
-        "rush_ypc": 4.5
       }
     },
     {
@@ -1499,6 +1499,24 @@
     },
     {
       "rank": 80,
+      "playerId": "00-0034855",
+      "player": "Baker Mayfield",
+      "team": "TB",
+      "position": "QB",
+      "teamGames": 11,
+      "qualified": false,
+      "values": {
+        "games": 8,
+        "carries": 25,
+        "rushing_yards": 136,
+        "rushing_tds": 1,
+        "rushing_first_downs": 8,
+        "rushing_fumbles_lost": 1,
+        "rush_ypc": 5.4
+      }
+    },
+    {
+      "rank": 81,
       "playerId": "00-0032104",
       "player": "Ameer Abdullah",
       "team": "JAX",
@@ -1516,7 +1534,7 @@
       }
     },
     {
-      "rank": 81,
+      "rank": 82,
       "playerId": "00-0039732",
       "player": "Bo Nix",
       "team": "DEN",
@@ -1534,7 +1552,7 @@
       }
     },
     {
-      "rank": 82,
+      "rank": 83,
       "playerId": "00-0039040",
       "player": "De'Von Achane",
       "team": "MIA",
@@ -1552,12 +1570,12 @@
       }
     },
     {
-      "rank": 83,
+      "rank": 84,
       "playerId": "00-0041251",
       "player": "Jalon Daniels",
       "team": "TB",
       "position": "QB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
         "games": 5,
@@ -1570,7 +1588,7 @@
       }
     },
     {
-      "rank": 84,
+      "rank": 85,
       "playerId": "00-0036442",
       "player": "Joe Burrow",
       "team": "CIN",
@@ -1588,7 +1606,7 @@
       }
     },
     {
-      "rank": 85,
+      "rank": 86,
       "playerId": "00-0039373",
       "player": "Audric Estime",
       "team": "NO",
@@ -1606,7 +1624,7 @@
       }
     },
     {
-      "rank": 86,
+      "rank": 87,
       "playerId": "00-0039299",
       "player": "George Holani",
       "team": "SEA",
@@ -1624,7 +1642,7 @@
       }
     },
     {
-      "rank": 86,
+      "rank": 87,
       "playerId": "00-0039923",
       "player": "J.J. McCarthy",
       "team": "NYG",
@@ -1639,24 +1657,6 @@
         "rushing_first_downs": 6,
         "rushing_fumbles_lost": 0,
         "rush_ypc": 4.7
-      }
-    },
-    {
-      "rank": 88,
-      "playerId": "00-0034855",
-      "player": "Baker Mayfield",
-      "team": "TB",
-      "position": "QB",
-      "teamGames": 10,
-      "qualified": false,
-      "values": {
-        "games": 7,
-        "carries": 23,
-        "rushing_yards": 116,
-        "rushing_tds": 1,
-        "rushing_first_downs": 7,
-        "rushing_fumbles_lost": 1,
-        "rush_ypc": 5.0
       }
     },
     {
@@ -1931,6 +1931,24 @@
     },
     {
       "rank": 104,
+      "playerId": "00-0040162",
+      "player": "Dylan Sampson",
+      "team": "CLE",
+      "position": "RB",
+      "teamGames": 11,
+      "qualified": false,
+      "values": {
+        "games": 6,
+        "carries": 22,
+        "rushing_yards": 90,
+        "rushing_tds": 0,
+        "rushing_first_downs": 2,
+        "rushing_fumbles_lost": 0,
+        "rush_ypc": 4.1
+      }
+    },
+    {
+      "rank": 105,
       "playerId": "00-0040730",
       "player": "RJ Harvey",
       "team": "DEN",
@@ -1948,7 +1966,7 @@
       }
     },
     {
-      "rank": 105,
+      "rank": 106,
       "playerId": "00-0041326",
       "player": "CJ Donaldson",
       "team": "NO",
@@ -1966,7 +1984,7 @@
       }
     },
     {
-      "rank": 105,
+      "rank": 106,
       "playerId": "00-0039398",
       "player": "Joe Milton III",
       "team": "PHI",
@@ -1984,7 +2002,7 @@
       }
     },
     {
-      "rank": 107,
+      "rank": 108,
       "playerId": "00-0038705",
       "player": "Emari Demercado",
       "team": "HOU",
@@ -2002,7 +2020,7 @@
       }
     },
     {
-      "rank": 107,
+      "rank": 108,
       "playerId": "00-0035700",
       "player": "Josh Jacobs",
       "team": "GB",
@@ -2020,39 +2038,21 @@
       }
     },
     {
-      "rank": 107,
+      "rank": 108,
       "playerId": "00-0038951",
       "player": "Sean Tucker",
       "team": "TB",
       "position": "RB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 5,
+        "games": 6,
         "carries": 15,
         "rushing_yards": 80,
         "rushing_tds": 2,
         "rushing_first_downs": 4,
         "rushing_fumbles_lost": 0,
         "rush_ypc": 5.3
-      }
-    },
-    {
-      "rank": 110,
-      "playerId": "00-0040162",
-      "player": "Dylan Sampson",
-      "team": "CLE",
-      "position": "RB",
-      "teamGames": 10,
-      "qualified": false,
-      "values": {
-        "games": 5,
-        "carries": 19,
-        "rushing_yards": 79,
-        "rushing_tds": 0,
-        "rushing_first_downs": 1,
-        "rushing_fumbles_lost": 0,
-        "rush_ypc": 4.2
       }
     },
     {
@@ -2097,7 +2097,7 @@
       "player": "Jaleel McLaughlin",
       "team": "CLE",
       "position": "RB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
         "games": 5,
@@ -2219,6 +2219,24 @@
     },
     {
       "rank": 120,
+      "playerId": "00-0041562",
+      "player": "Fernando Mendoza",
+      "team": "LV",
+      "position": "QB",
+      "teamGames": 12,
+      "qualified": false,
+      "values": {
+        "games": 4,
+        "carries": 19,
+        "rushing_yards": 57,
+        "rushing_tds": 1,
+        "rushing_first_downs": 6,
+        "rushing_fumbles_lost": 0,
+        "rush_ypc": 3.0
+      }
+    },
+    {
+      "rank": 121,
       "playerId": "00-0030565",
       "player": "Geno Smith",
       "team": "NYJ",
@@ -2236,7 +2254,7 @@
       }
     },
     {
-      "rank": 121,
+      "rank": 122,
       "playerId": "00-0039384",
       "player": "Tyrone Tracy Jr.",
       "team": "NYG",
@@ -2254,7 +2272,7 @@
       }
     },
     {
-      "rank": 122,
+      "rank": 123,
       "playerId": "00-0040691",
       "player": "Jaxson Dart",
       "team": "NYG",
@@ -2272,7 +2290,7 @@
       }
     },
     {
-      "rank": 123,
+      "rank": 124,
       "playerId": "00-0037410",
       "player": "Jashaun Corbin",
       "team": "DAL",
@@ -2290,7 +2308,7 @@
       }
     },
     {
-      "rank": 124,
+      "rank": 125,
       "playerId": "00-0023459",
       "player": "Aaron Rodgers",
       "team": "PIT",
@@ -2308,7 +2326,7 @@
       }
     },
     {
-      "rank": 124,
+      "rank": 125,
       "playerId": "00-0036567",
       "player": "Elijah Mitchell",
       "team": "PHI",
@@ -2326,7 +2344,7 @@
       }
     },
     {
-      "rank": 126,
+      "rank": 127,
       "playerId": "00-0040179",
       "player": "DJ Giddens",
       "team": "IND",
@@ -2344,7 +2362,7 @@
       }
     },
     {
-      "rank": 127,
+      "rank": 128,
       "playerId": "00-0035704",
       "player": "Drew Lock",
       "team": "SEA",
@@ -2362,7 +2380,7 @@
       }
     },
     {
-      "rank": 127,
+      "rank": 128,
       "playerId": "00-0039874",
       "player": "Jaylen Wright",
       "team": "MIA",
@@ -2380,7 +2398,7 @@
       }
     },
     {
-      "rank": 127,
+      "rank": 128,
       "playerId": "00-0038409",
       "player": "Lew Nichols III",
       "team": "PIT",
@@ -2398,7 +2416,7 @@
       }
     },
     {
-      "rank": 127,
+      "rank": 128,
       "playerId": "00-0039880",
       "player": "Malik Washington",
       "team": "MIA",
@@ -2416,7 +2434,7 @@
       }
     },
     {
-      "rank": 127,
+      "rank": 128,
       "playerId": "00-0038496",
       "player": "Xavier Gipson",
       "team": "NYG",
@@ -2434,33 +2452,15 @@
       }
     },
     {
-      "rank": 132,
-      "playerId": "00-0041562",
-      "player": "Fernando Mendoza",
-      "team": "LV",
-      "position": "QB",
-      "teamGames": 11,
-      "qualified": false,
-      "values": {
-        "games": 3,
-        "carries": 11,
-        "rushing_yards": 47,
-        "rushing_tds": 1,
-        "rushing_first_downs": 5,
-        "rushing_fumbles_lost": 0,
-        "rush_ypc": 4.3
-      }
-    },
-    {
       "rank": 133,
       "playerId": "00-0039150",
       "player": "Bryce Young",
       "team": "CAR",
       "position": "QB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 10,
+        "games": 11,
         "carries": 14,
         "rushing_yards": 46,
         "rushing_tds": 1,
@@ -2506,25 +2506,7 @@
       }
     },
     {
-      "rank": 135,
-      "playerId": "00-0040644",
-      "player": "Trevor Etienne",
-      "team": "CAR",
-      "position": "RB",
-      "teamGames": 10,
-      "qualified": false,
-      "values": {
-        "games": 6,
-        "carries": 19,
-        "rushing_yards": 45,
-        "rushing_tds": 0,
-        "rushing_first_downs": 2,
-        "rushing_fumbles_lost": 0,
-        "rush_ypc": 2.4
-      }
-    },
-    {
-      "rank": 137,
+      "rank": 136,
       "playerId": "00-0039798",
       "player": "Isaiah Davis",
       "team": "NYJ",
@@ -2542,12 +2524,30 @@
       }
     },
     {
+      "rank": 136,
+      "playerId": "00-0041547",
+      "player": "KC Concepcion",
+      "team": "CLE",
+      "position": "WR",
+      "teamGames": 11,
+      "qualified": false,
+      "values": {
+        "games": 11,
+        "carries": 12,
+        "rushing_yards": 44,
+        "rushing_tds": 1,
+        "rushing_first_downs": 3,
+        "rushing_fumbles_lost": 0,
+        "rush_ypc": 3.7
+      }
+    },
+    {
       "rank": 138,
       "playerId": "00-0036265",
       "player": "AJ Dillon",
       "team": "CAR",
       "position": "RB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
         "games": 4,
@@ -2579,38 +2579,38 @@
     },
     {
       "rank": 138,
-      "playerId": "00-0041547",
-      "player": "KC Concepcion",
-      "team": "CLE",
-      "position": "WR",
-      "teamGames": 10,
-      "qualified": false,
-      "values": {
-        "games": 10,
-        "carries": 11,
-        "rushing_yards": 43,
-        "rushing_tds": 1,
-        "rushing_first_downs": 3,
-        "rushing_fumbles_lost": 0,
-        "rush_ypc": 3.9
-      }
-    },
-    {
-      "rank": 138,
       "playerId": "00-0040466",
       "player": "Raheim Sanders",
       "team": "CLE",
       "position": "RB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 5,
+        "games": 6,
         "carries": 9,
         "rushing_yards": 43,
         "rushing_tds": 0,
         "rushing_first_downs": 1,
         "rushing_fumbles_lost": 0,
         "rush_ypc": 4.8
+      }
+    },
+    {
+      "rank": 141,
+      "playerId": "00-0040644",
+      "player": "Trevor Etienne",
+      "team": "CAR",
+      "position": "RB",
+      "teamGames": 11,
+      "qualified": false,
+      "values": {
+        "games": 7,
+        "carries": 21,
+        "rushing_yards": 42,
+        "rushing_tds": 0,
+        "rushing_first_downs": 2,
+        "rushing_fumbles_lost": 0,
+        "rush_ypc": 2.0
       }
     },
     {
@@ -2763,7 +2763,7 @@
       "player": "Kenny Pickett",
       "team": "CAR",
       "position": "QB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
         "games": 3,
@@ -2907,10 +2907,10 @@
       "player": "Chris Godwin Jr.",
       "team": "TB",
       "position": "WR",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 10,
+        "games": 11,
         "carries": 4,
         "rushing_yards": 30,
         "rushing_tds": 0,
@@ -2943,7 +2943,7 @@
       "player": "Jonathon Brooks",
       "team": "CAR",
       "position": "RB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
         "games": 2,
@@ -3051,10 +3051,10 @@
       "player": "Shedeur Sanders",
       "team": "CLE",
       "position": "QB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 3,
+        "games": 4,
         "carries": 10,
         "rushing_yards": 28,
         "rushing_tds": 0,
@@ -3267,10 +3267,10 @@
       "player": "Anthony Tyus III",
       "team": "CAR",
       "position": "RB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 7,
+        "games": 8,
         "carries": 3,
         "rushing_yards": 23,
         "rushing_tds": 1,
@@ -3393,10 +3393,10 @@
       "player": "Tez Johnson",
       "team": "TB",
       "position": "WR",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 10,
+        "games": 11,
         "carries": 3,
         "rushing_yards": 20,
         "rushing_tds": 0,
@@ -3825,10 +3825,10 @@
       "player": "Emeka Egbuka",
       "team": "TB",
       "position": "WR",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 8,
+        "games": 9,
         "carries": 3,
         "rushing_yards": 12,
         "rushing_tds": 1,
@@ -4077,10 +4077,10 @@
       "player": "Dylan Laube",
       "team": "LV",
       "position": "RB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
-        "games": 11,
+        "games": 12,
         "carries": 5,
         "rushing_yards": 9,
         "rushing_tds": 1,
@@ -4761,7 +4761,7 @@
       "player": "Brock Bowers",
       "team": "LV",
       "position": "TE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 8,
@@ -4905,7 +4905,7 @@
       "player": "Michael Burton",
       "team": "CLE",
       "position": "FB",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
         "games": 3,
@@ -4923,10 +4923,10 @@
       "player": "Michael Mayer",
       "team": "LV",
       "position": "TE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
-        "games": 11,
+        "games": 12,
         "carries": 1,
         "rushing_yards": 2,
         "rushing_tds": 0,
@@ -5031,10 +5031,10 @@
       "player": "Mitchell Evans",
       "team": "CAR",
       "position": "TE",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 10,
+        "games": 11,
         "carries": 1,
         "rushing_yards": 1,
         "rushing_tds": 0,
@@ -5135,14 +5135,32 @@
     },
     {
       "rank": 280,
+      "playerId": "00-0037304",
+      "player": "Connor Heyward",
+      "team": "LV",
+      "position": "FB",
+      "teamGames": 12,
+      "qualified": false,
+      "values": {
+        "games": 11,
+        "carries": 6,
+        "rushing_yards": 0,
+        "rushing_tds": 0,
+        "rushing_first_downs": 3,
+        "rushing_fumbles_lost": 0,
+        "rush_ypc": 0.0
+      }
+    },
+    {
+      "rank": 280,
       "playerId": "00-0034721",
       "player": "Corey Bojorquez",
       "team": "CLE",
       "position": "P",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 10,
+        "games": 11,
         "carries": 1,
         "rushing_yards": 0,
         "rushing_tds": 0,
@@ -5193,10 +5211,10 @@
       "player": "Jalen Coker",
       "team": "CAR",
       "position": "WR",
-      "teamGames": 10,
+      "teamGames": 11,
       "qualified": false,
       "values": {
-        "games": 9,
+        "games": 10,
         "carries": 2,
         "rushing_yards": 0,
         "rushing_tds": 0,
@@ -5224,25 +5242,7 @@
       }
     },
     {
-      "rank": 287,
-      "playerId": "00-0037304",
-      "player": "Connor Heyward",
-      "team": "LV",
-      "position": "FB",
-      "teamGames": 11,
-      "qualified": false,
-      "values": {
-        "games": 10,
-        "carries": 5,
-        "rushing_yards": -2,
-        "rushing_tds": 0,
-        "rushing_first_downs": 3,
-        "rushing_fumbles_lost": 0,
-        "rush_ypc": -0.4
-      }
-    },
-    {
-      "rank": 287,
+      "rank": 288,
       "playerId": "00-0036898",
       "player": "Davis Mills",
       "team": "HOU",
@@ -5260,7 +5260,7 @@
       }
     },
     {
-      "rank": 287,
+      "rank": 288,
       "playerId": "00-0033949",
       "player": "Joshua Dobbs",
       "team": "DET",
@@ -5278,7 +5278,7 @@
       }
     },
     {
-      "rank": 287,
+      "rank": 288,
       "playerId": "00-0028118",
       "player": "Tyrod Taylor",
       "team": "GB",
@@ -5311,6 +5311,24 @@
         "rushing_first_downs": 0,
         "rushing_fumbles_lost": 0,
         "rush_ypc": -1.0
+      }
+    },
+    {
+      "rank": 291,
+      "playerId": "00-0040663",
+      "player": "Harold Fannin Jr.",
+      "team": "CLE",
+      "position": "TE",
+      "teamGames": 11,
+      "qualified": false,
+      "values": {
+        "games": 11,
+        "carries": 1,
+        "rushing_yards": -3,
+        "rushing_tds": 0,
+        "rushing_first_downs": 0,
+        "rushing_fumbles_lost": 0,
+        "rush_ypc": -3.0
       }
     },
     {
@@ -5350,7 +5368,7 @@
       }
     },
     {
-      "rank": 294,
+      "rank": 295,
       "playerId": "00-0040867",
       "player": "Makai Lemon",
       "team": "PHI",
@@ -5368,7 +5386,7 @@
       }
     },
     {
-      "rank": 295,
+      "rank": 296,
       "playerId": "00-0036358",
       "player": "CeeDee Lamb",
       "team": "DAL",
@@ -5386,15 +5404,15 @@
       }
     },
     {
-      "rank": 295,
+      "rank": 296,
       "playerId": "00-0038563",
       "player": "Tre Tucker",
       "team": "LV",
       "position": "WR",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
-        "games": 11,
+        "games": 12,
         "carries": 2,
         "rushing_yards": -6,
         "rushing_tds": 0,
@@ -5404,7 +5422,7 @@
       }
     },
     {
-      "rank": 297,
+      "rank": 298,
       "playerId": "00-0034577",
       "player": "Kyle Allen",
       "team": "BUF",
@@ -5422,15 +5440,15 @@
       }
     },
     {
-      "rank": 298,
+      "rank": 299,
       "playerId": "00-0040894",
       "player": "Malik Benson",
       "team": "LV",
       "position": "WR",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
-        "games": 7,
+        "games": 8,
         "carries": 1,
         "rushing_yards": -8,
         "rushing_tds": 0,
@@ -5440,7 +5458,7 @@
       }
     },
     {
-      "rank": 299,
+      "rank": 300,
       "playerId": "00-0036322",
       "player": "Justin Jefferson",
       "team": "MIN",
