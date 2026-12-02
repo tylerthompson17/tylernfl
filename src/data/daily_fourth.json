@@ -1,91 +1,33 @@
 {
-  "date": "2026-12-01",
-  "number": 38,
+  "date": "2026-12-02",
+  "number": 39,
   "season": 2026,
   "modelVersion": "nfl4th-ecb7293",
   "closeMargin": 0.02,
   "plays": [
     {
-      "key": "2026_11_JAX_NYG:264",
-      "gameId": "2026_11_JAX_NYG",
-      "week": 11,
-      "away": "JAX",
-      "home": "NYG",
+      "key": "2026_08_IND_JAX:1176",
+      "gameId": "2026_08_IND_JAX",
+      "week": 8,
+      "away": "IND",
+      "home": "JAX",
       "offense": "JAX",
-      "defense": "NYG",
+      "defense": "IND",
       "coach": "Liam Coen",
-      "quarter": 1,
-      "clock": 722,
-      "distance": 20,
-      "yardline100": 24,
-      "scoreDiff": 0,
-      "timeoutsOffense": 3,
-      "timeoutsDefense": 3,
-      "wp": {
-        "go": 0.7128,
-        "punt": null,
-        "field goal": 0.73415
-      },
-      "call": "field goal",
-      "margin": 0.02135,
-      "close": false,
-      "asOf": {
-        "season": 2026,
-        "week": 7
-      },
-      "nfl4th": {
-        "wp": {
-          "go": 0.71139,
-          "punt": null,
-          "field goal": 0.73415
-        },
-        "call": "field goal",
-        "margin": 0.02275
-      },
-      "teamCall": "field goal",
-      "coachWpLost": 0.0,
-      "result": "Made a 42-yard field goal",
-      "description": "(12:02) 39-C.Little 42 yard field goal is GOOD, Center-46-R.Matiscik, Holder-9-L.Cooke.",
-      "next": {
-        "converted": false,
-        "drive": {
-          "team": "NYG",
-          "startYardline100": 74,
-          "plays": 3,
-          "yards": -9,
-          "result": "punt"
-        },
-        "ended": null,
-        "final": {
-          "away": 18,
-          "home": 23,
-          "overtime": false
-        }
-      }
-    },
-    {
-      "key": "2026_09_BUF_MIN:1170",
-      "gameId": "2026_09_BUF_MIN",
-      "week": 9,
-      "away": "BUF",
-      "home": "MIN",
-      "offense": "MIN",
-      "defense": "BUF",
-      "coach": "Kevin O'Connell",
       "quarter": 2,
-      "clock": 812,
-      "distance": 10,
-      "yardline100": 55,
-      "scoreDiff": -3,
+      "clock": 656,
+      "distance": 5,
+      "yardline100": 77,
+      "scoreDiff": 7,
       "timeoutsOffense": 3,
       "timeoutsDefense": 3,
       "wp": {
-        "go": 0.31077,
-        "punt": 0.32071,
+        "go": 0.89559,
+        "punt": 0.89585,
         "field goal": null
       },
       "call": "punt",
-      "margin": 0.00994,
+      "margin": 0.00026,
       "close": true,
       "asOf": {
         "season": 2026,
@@ -93,36 +35,94 @@
       },
       "nfl4th": {
         "wp": {
-          "go": 0.30521,
-          "punt": 0.32145,
+          "go": 0.89341,
+          "punt": 0.89503,
           "field goal": null
         },
         "call": "punt",
-        "margin": 0.01624
+        "margin": 0.00162
       },
       "teamCall": "punt",
       "coachWpLost": 0.0,
-      "result": "Punted 42 yards",
-      "description": "(13:32) 19-B.Thorson punts 42 yards to BUF 13, Center-42-A.DePaola, fair catch by 19-G.Dortch.",
+      "result": "Punted 55 yards",
+      "description": "(10:56) 9-L.Cooke punts 55 yards to IND 22, Center-46-R.Matiscik. 2-J.Downs to IND 42 for 20 yards (25-R.Lane; 47-D.Gardeck).",
       "next": {
         "converted": false,
         "drive": {
-          "team": "BUF",
-          "startYardline100": 87,
-          "plays": 3,
-          "yards": -3,
-          "result": "punt"
+          "team": "IND",
+          "startYardline100": 58,
+          "plays": 4,
+          "yards": 8,
+          "result": "turnover"
         },
         "ended": null,
         "final": {
-          "away": 23,
-          "home": 6,
+          "away": 7,
+          "home": 42,
           "overtime": false
         }
       }
     },
     {
-      "key": "2026_12_GB_LA:764",
+      "key": "2026_12_KC_BUF:244",
+      "gameId": "2026_12_KC_BUF",
+      "week": 12,
+      "away": "KC",
+      "home": "BUF",
+      "offense": "BUF",
+      "defense": "KC",
+      "coach": "Joe Brady",
+      "quarter": 1,
+      "clock": 662,
+      "distance": 7,
+      "yardline100": 42,
+      "scoreDiff": 0,
+      "timeoutsOffense": 3,
+      "timeoutsDefense": 3,
+      "wp": {
+        "go": 0.5645,
+        "punt": 0.54394,
+        "field goal": 0.51535
+      },
+      "call": "go",
+      "margin": 0.02056,
+      "close": false,
+      "asOf": {
+        "season": 2026,
+        "week": 7
+      },
+      "nfl4th": {
+        "wp": {
+          "go": 0.55897,
+          "punt": 0.54401,
+          "field goal": 0.51535
+        },
+        "call": "go",
+        "margin": 0.01496
+      },
+      "teamCall": "punt",
+      "coachWpLost": 0.02056,
+      "result": "Punted 42 yards",
+      "description": "(11:02) 39-T.Doman punts 42 yards to end zone, Center-69-R.Ferguson, Touchback.",
+      "next": {
+        "converted": false,
+        "drive": {
+          "team": "KC",
+          "startYardline100": 80,
+          "plays": 3,
+          "yards": 7,
+          "result": "punt"
+        },
+        "ended": null,
+        "final": {
+          "away": 10,
+          "home": 13,
+          "overtime": false
+        }
+      }
+    },
+    {
+      "key": "2026_12_GB_LA:344",
       "gameId": "2026_12_GB_LA",
       "week": 12,
       "away": "GB",
@@ -131,19 +131,19 @@
       "defense": "GB",
       "coach": "Sean McVay",
       "quarter": 1,
-      "clock": 195,
-      "distance": 13,
-      "yardline100": 23,
-      "scoreDiff": 3,
+      "clock": 599,
+      "distance": 3,
+      "yardline100": 25,
+      "scoreDiff": 0,
       "timeoutsOffense": 3,
       "timeoutsDefense": 3,
       "wp": {
-        "go": 0.66632,
+        "go": 0.6313,
         "punt": null,
-        "field goal": 0.69957
+        "field goal": 0.60107
       },
-      "call": "field goal",
-      "margin": 0.03325,
+      "call": "go",
+      "margin": 0.03023,
       "close": false,
       "asOf": {
         "season": 2026,
@@ -151,25 +151,25 @@
       },
       "nfl4th": {
         "wp": {
-          "go": 0.66228,
+          "go": 0.62452,
           "punt": null,
-          "field goal": 0.69957
+          "field goal": 0.60107
         },
-        "call": "field goal",
-        "margin": 0.0373
+        "call": "go",
+        "margin": 0.02346
       },
       "teamCall": "field goal",
-      "coachWpLost": 0.0,
-      "result": "Made a 41-yard field goal",
-      "description": "(3:15) 19-B.McManus 41 yard field goal is GOOD, Center-49-J.Cardona, Holder-42-E.Evans.",
+      "coachWpLost": 0.03023,
+      "result": "Made a 43-yard field goal",
+      "description": "(9:59) 19-B.McManus 43 yard field goal is GOOD, Center-49-J.Cardona, Holder-42-E.Evans.",
       "next": {
         "converted": false,
         "drive": {
           "team": "GB",
-          "startYardline100": 69,
-          "plays": 6,
-          "yards": 33,
-          "result": "field goal"
+          "startYardline100": 74,
+          "plays": 5,
+          "yards": 28,
+          "result": "turnover"
         },
         "ended": null,
         "final": {
@@ -180,28 +180,28 @@
       }
     },
     {
-      "key": "2026_11_TB_DET:2225",
-      "gameId": "2026_11_TB_DET",
-      "week": 11,
-      "away": "TB",
+      "key": "2026_12_CHI_DET:1264",
+      "gameId": "2026_12_CHI_DET",
+      "week": 12,
+      "away": "CHI",
       "home": "DET",
-      "offense": "TB",
+      "offense": "CHI",
       "defense": "DET",
-      "coach": "Todd Bowles",
-      "quarter": 3,
-      "clock": 731,
-      "distance": 1,
-      "yardline100": 71,
-      "scoreDiff": -3,
+      "coach": "Ben Johnson",
+      "quarter": 2,
+      "clock": 656,
+      "distance": 13,
+      "yardline100": 22,
+      "scoreDiff": -10,
       "timeoutsOffense": 3,
       "timeoutsDefense": 3,
       "wp": {
-        "go": 0.3325,
-        "punt": 0.29501,
-        "field goal": null
+        "go": 0.31047,
+        "punt": null,
+        "field goal": 0.34665
       },
-      "call": "go",
-      "margin": 0.03749,
+      "call": "field goal",
+      "margin": 0.03618,
       "close": false,
       "asOf": {
         "season": 2026,
@@ -209,57 +209,57 @@
       },
       "nfl4th": {
         "wp": {
-          "go": 0.33269,
-          "punt": 0.2961,
-          "field goal": null
+          "go": 0.30731,
+          "punt": null,
+          "field goal": 0.34665
         },
-        "call": "go",
-        "margin": 0.03659
+        "call": "field goal",
+        "margin": 0.03934
       },
-      "teamCall": "punt",
-      "coachWpLost": 0.03749,
-      "result": "Punted 54 yards",
-      "description": "(12:11) 9-R.Dixon punts 54 yards to DET 17, Center-86-E.Deckers, downed by TB-86-E.Deckers.",
+      "teamCall": "field goal",
+      "coachWpLost": 0.0,
+      "result": "Made a 40-yard field goal",
+      "description": "(10:56) 8-C.Santos 40 yard field goal is GOOD, Center-46-S.Daly, Holder-19-T.Taylor.",
       "next": {
         "converted": false,
         "drive": {
           "team": "DET",
-          "startYardline100": 83,
-          "plays": 6,
-          "yards": 83,
-          "result": "touchdown"
+          "startYardline100": 71,
+          "plays": 4,
+          "yards": 10,
+          "result": "punt"
         },
         "ended": null,
         "final": {
-          "away": 21,
-          "home": 31,
+          "away": 39,
+          "home": 35,
           "overtime": false
         }
       }
     },
     {
-      "key": "2026_12_SEA_SF:1567",
-      "gameId": "2026_12_SEA_SF",
-      "week": 12,
-      "away": "SEA",
-      "home": "SF",
-      "offense": "SF",
-      "defense": "SEA",
-      "coach": "Kyle Shanahan",
-      "quarter": 2,
-      "clock": 355,
-      "distance": 4,
-      "yardline100": 40,
-      "scoreDiff": -4,
+      "key": "2026_11_CIN_WAS:3966",
+      "gameId": "2026_11_CIN_WAS",
+      "week": 11,
+      "away": "CIN",
+      "home": "WAS",
+      "offense": "CIN",
+      "defense": "WAS",
+      "coach": "Zac Taylor",
+      "quarter": 4,
+      "clock": 50,
+      "distance": 14,
+      "yardline100": 37,
+      "scoreDiff": -2,
       "timeoutsOffense": 2,
-      "timeoutsDefense": 3,
+      "timeoutsDefense": 0,
       "wp": {
-        "go": 0.31537,
-        "punt": 0.29383,
-        "field goal": 0.2817
+        "go": 0.31271,
+        "punt": 0.23077,
+        "field goal": 0.52556
       },
-      "call": "go",
-      "margin": 0.02154,
+      "call": "field goal",
+      "margin": 0.21285,
       "close": false,
       "asOf": {
         "season": 2026,
@@ -267,37 +267,47 @@
       },
       "nfl4th": {
         "wp": {
-          "go": 0.30906,
-          "punt": 0.29378,
-          "field goal": 0.2817
+          "go": 0.30298,
+          "punt": 0.23075,
+          "field goal": 0.52556
         },
-        "call": "go",
-        "margin": 0.01528
+        "call": "field goal",
+        "margin": 0.22259
       },
       "teamCall": "field goal",
-      "coachWpLost": 0.03367,
-      "result": "Missed a 58-yard field goal",
-      "description": "(5:55) 18-E.Pineiro 58 yard field goal is No Good, Short, Center-46-J.Weeks, Holder-15-C.Waitman.",
+      "coachWpLost": 0.0,
+      "result": "Made a 56-yard field goal",
+      "description": "(:50) 2-E.McPherson 56 yard field goal is GOOD, Center-46-W.Wagner, Holder-8-R.Rehkow.",
       "next": {
         "converted": false,
         "drive": {
-          "team": "SEA",
-          "startYardline100": 52,
-          "plays": 3,
-          "yards": 52,
-          "result": "touchdown"
+          "team": "WAS",
+          "startYardline100": 72,
+          "plays": 5,
+          "yards": 64,
+          "result": "field goal"
         },
         "ended": null,
         "final": {
-          "away": 17,
-          "home": 20,
+          "away": 20,
+          "home": 22,
           "overtime": false
         }
       }
     }
   ],
-  "coachWpLost": 0.07116,
+  "coachWpLost": 0.05079,
   "history": [
+    {
+      "date": "2026-12-02",
+      "keys": [
+        "2026_08_IND_JAX:1176",
+        "2026_12_KC_BUF:244",
+        "2026_12_GB_LA:344",
+        "2026_12_CHI_DET:1264",
+        "2026_11_CIN_WAS:3966"
+      ]
+    },
     {
       "date": "2026-12-01",
       "keys": [
@@ -496,16 +506,6 @@
         "2026_07_NYG_HOU:2521",
         "2026_09_CLE_NO:3880",
         "2026_09_DEN_CAR:322"
-      ]
-    },
-    {
-      "date": "2026-11-10",
-      "keys": [
-        "2026_09_CLE_NO:3462",
-        "2026_09_NYG_PHI:2338",
-        "2026_07_GB_DET:3282",
-        "2026_08_LV_NYJ:213",
-        "2026_07_IND_MIN:494"
       ]
     }
   ]
