@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "ATL",
   "week": 13,
-  "updated": "2026-12-02T07:20:57Z",
+  "updated": "2026-12-03T12:06:31Z",
   "groups": [
     {
       "key": "offense",
@@ -18,6 +18,21 @@
     }
   ],
   "players": [
+    {
+      "gsisId": "00-0035710",
+      "name": "Daniel Jones",
+      "slug": "daniel-jones",
+      "number": 6,
+      "position": "QB",
+      "group": "offense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 77,
+      "weight": 230,
+      "age": 29,
+      "experience": 7,
+      "college": "Duke"
+    },
     {
       "gsisId": "00-0039917",
       "name": "Michael Penix Jr.",
@@ -47,21 +62,6 @@
       "age": 39,
       "experience": 15,
       "college": "TCU"
-    },
-    {
-      "gsisId": "00-0035710",
-      "name": "Daniel Jones",
-      "slug": "daniel-jones",
-      "number": 17,
-      "position": "QB",
-      "group": "offense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 77,
-      "weight": 230,
-      "age": 29,
-      "experience": 7,
-      "college": "Duke"
     },
     {
       "gsisId": "00-0041194",
@@ -572,21 +572,6 @@
       "age": 32,
       "experience": 9,
       "college": "Tennessee-Chattanooga"
-    },
-    {
-      "gsisId": "00-0040401",
-      "name": "Gus Hartwig",
-      "slug": "gus-hartwig",
-      "number": 66,
-      "position": "C",
-      "group": "offense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 77,
-      "weight": 315,
-      "age": 24,
-      "experience": 1,
-      "college": "Purdue"
     },
     {
       "gsisId": "00-0033945",
@@ -1117,7 +1102,7 @@
       "gsisId": "00-0036956",
       "name": "Darren Hall",
       "slug": "darren-hall",
-      "number": 36,
+      "number": 35,
       "position": "FS",
       "group": "defense",
       "status": "DEV",
