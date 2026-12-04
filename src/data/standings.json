@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "throughWeek": 12,
-  "updated": "2026-12-01T13:00:23Z",
+  "throughWeek": 13,
+  "updated": "2026-12-04T04:16:14Z",
   "teams": [
     {
       "team": "BUF",
@@ -134,9 +134,9 @@
       ],
       "streak": "W1",
       "divisionRank": 1,
-      "conferenceRank": 3,
+      "conferenceRank": 4,
       "divisionTiebreak": null,
-      "conferenceTiebreak": "conference_record"
+      "conferenceTiebreak": null
     },
     {
       "team": "PIT",
@@ -242,9 +242,9 @@
       ],
       "streak": "W1",
       "divisionRank": 1,
-      "conferenceRank": 2,
+      "conferenceRank": 3,
       "divisionTiebreak": null,
-      "conferenceTiebreak": "conference_record"
+      "conferenceTiebreak": "head_to_head_sweep"
     },
     {
       "team": "HOU",
@@ -328,6 +328,33 @@
       "conferenceTiebreak": null
     },
     {
+      "team": "KC",
+      "conference": "AFC",
+      "division": "AFC West",
+      "wins": 9,
+      "losses": 3,
+      "ties": 0,
+      "pct": 0.75,
+      "pointsFor": 298,
+      "pointsAgainst": 186,
+      "diff": 112,
+      "divisionRecord": [
+        3,
+        1,
+        0
+      ],
+      "conferenceRecord": [
+        6,
+        2,
+        0
+      ],
+      "streak": "W1",
+      "divisionRank": 1,
+      "conferenceRank": 2,
+      "divisionTiebreak": null,
+      "conferenceTiebreak": null
+    },
+    {
       "team": "DEN",
       "conference": "AFC",
       "division": "AFC West",
@@ -349,36 +376,9 @@
         0
       ],
       "streak": "L1",
-      "divisionRank": 1,
-      "conferenceRank": 4,
-      "divisionTiebreak": "common_games",
-      "conferenceTiebreak": null
-    },
-    {
-      "team": "KC",
-      "conference": "AFC",
-      "division": "AFC West",
-      "wins": 8,
-      "losses": 3,
-      "ties": 0,
-      "pct": 0.727,
-      "pointsFor": 281,
-      "pointsAgainst": 176,
-      "diff": 105,
-      "divisionRecord": [
-        3,
-        1,
-        0
-      ],
-      "conferenceRecord": [
-        6,
-        2,
-        0
-      ],
-      "streak": "L1",
       "divisionRank": 2,
       "conferenceRank": 5,
-      "divisionTiebreak": "common_games",
+      "divisionTiebreak": null,
       "conferenceTiebreak": null
     },
     {
@@ -791,12 +791,12 @@
       "conference": "NFC",
       "division": "NFC West",
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "pct": 0.636,
-      "pointsFor": 274,
-      "pointsAgainst": 200,
-      "diff": 74,
+      "pct": 0.583,
+      "pointsFor": 284,
+      "pointsAgainst": 217,
+      "diff": 67,
       "divisionRecord": [
         1,
         2,
@@ -807,7 +807,7 @@
         2,
         0
       ],
-      "streak": "W5",
+      "streak": "L1",
       "divisionRank": 2,
       "conferenceRank": 7,
       "divisionTiebreak": null,
