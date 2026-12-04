@@ -2,7 +2,7 @@
   "key": "defense",
   "label": "Defense",
   "season": 2026,
-  "throughWeek": 12,
+  "throughWeek": 13,
   "primary": "def_sacks",
   "qualifier": {
     "column": "games",
@@ -235,6 +235,26 @@
     },
     {
       "rank": 7,
+      "playerId": "00-0037192",
+      "player": "George Karlaftis",
+      "team": "KC",
+      "position": "DE",
+      "teamGames": 12,
+      "qualified": true,
+      "values": {
+        "games": 12,
+        "def_tackles_solo": 20,
+        "def_tackle_assists": 22,
+        "def_tackles_for_loss": 14,
+        "def_sacks": 9.0,
+        "def_qb_hits": 29,
+        "def_interceptions": 1,
+        "def_pass_defended": 11,
+        "def_fumbles_forced": 2
+      }
+    },
+    {
+      "rank": 7,
       "playerId": "00-0035643",
       "player": "Jeffery Simmons",
       "team": "CHI",
@@ -274,7 +294,7 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "playerId": "00-0035402",
       "player": "Carl Granderson",
       "team": "NO",
@@ -294,7 +314,7 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "playerId": "00-0040574",
       "player": "Elijah Ponder",
       "team": "NE",
@@ -314,7 +334,7 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "playerId": "00-0034163",
       "player": "Jacob Martin",
       "team": "TEN",
@@ -334,7 +354,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 14,
       "playerId": "00-0039924",
       "player": "Dallas Turner",
       "team": "MIN",
@@ -350,26 +370,6 @@
         "def_qb_hits": 22,
         "def_interceptions": 0,
         "def_pass_defended": 3,
-        "def_fumbles_forced": 2
-      }
-    },
-    {
-      "rank": 13,
-      "playerId": "00-0037192",
-      "player": "George Karlaftis",
-      "team": "KC",
-      "position": "DE",
-      "teamGames": 11,
-      "qualified": true,
-      "values": {
-        "games": 11,
-        "def_tackles_solo": 18,
-        "def_tackle_assists": 21,
-        "def_tackles_for_loss": 12,
-        "def_sacks": 8.0,
-        "def_qb_hits": 26,
-        "def_interceptions": 1,
-        "def_pass_defended": 11,
         "def_fumbles_forced": 2
       }
     },
@@ -439,15 +439,15 @@
       "player": "Byron Young",
       "team": "LAR",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
-        "def_tackles_solo": 20,
+        "games": 12,
+        "def_tackles_solo": 21,
         "def_tackle_assists": 22,
-        "def_tackles_for_loss": 9,
+        "def_tackles_for_loss": 11,
         "def_sacks": 6.5,
-        "def_qb_hits": 13,
+        "def_qb_hits": 14,
         "def_interceptions": 0,
         "def_pass_defended": 1,
         "def_fumbles_forced": 1
@@ -655,6 +655,26 @@
     },
     {
       "rank": 28,
+      "playerId": "00-0032762",
+      "player": "Chris Jones",
+      "team": "KC",
+      "position": "DE",
+      "teamGames": 12,
+      "qualified": true,
+      "values": {
+        "games": 10,
+        "def_tackles_solo": 11,
+        "def_tackle_assists": 14,
+        "def_tackles_for_loss": 5,
+        "def_sacks": 5.5,
+        "def_qb_hits": 11,
+        "def_interceptions": 0,
+        "def_pass_defended": 4,
+        "def_fumbles_forced": 0
+      }
+    },
+    {
+      "rank": 28,
       "playerId": "00-0031364",
       "player": "Jadeveon Clowney",
       "team": "HOU",
@@ -734,7 +754,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "00-0039840",
       "player": "Austin Booker",
       "team": "CHI",
@@ -754,7 +774,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "00-0039309",
       "player": "Byron Murphy II",
       "team": "SEA",
@@ -774,7 +794,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "00-0040579",
       "player": "Carson Schwesinger",
       "team": "CLE",
@@ -794,7 +814,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "00-0039911",
       "player": "Chop Robinson",
       "team": "MIA",
@@ -814,7 +834,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "00-0040158",
       "player": "David Walker",
       "team": "TB",
@@ -834,7 +854,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "00-0039047",
       "player": "Derick Hall",
       "team": "SEA",
@@ -854,7 +874,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "00-0035683",
       "player": "Dexter Lawrence",
       "team": "CIN",
@@ -874,7 +894,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "00-0033336",
       "player": "Eric Wilson",
       "team": "MIN",
@@ -894,7 +914,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "00-0035763",
       "player": "Malcolm Roach",
       "team": "DEN",
@@ -914,7 +934,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "00-0036942",
       "player": "Osa Odighizuwa",
       "team": "SF",
@@ -934,7 +954,7 @@
       }
     },
     {
-      "rank": 33,
+      "rank": 34,
       "playerId": "00-0035248",
       "player": "Zach Allen",
       "team": "DEN",
@@ -954,7 +974,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "playerId": "00-0040255",
       "player": "Adin Huntington",
       "team": "CLE",
@@ -974,7 +994,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "playerId": "00-0041509",
       "player": "Arvell Reese",
       "team": "NYG",
@@ -994,7 +1014,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "playerId": "00-0035276",
       "player": "Blake Cashman",
       "team": "MIN",
@@ -1014,7 +1034,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "playerId": "00-0036981",
       "player": "Christian Barmore",
       "team": "NE",
@@ -1034,7 +1054,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "playerId": "00-0036934",
       "player": "Jaelan Phillips",
       "team": "CAR",
@@ -1054,7 +1074,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "playerId": "00-0035642",
       "player": "Josh Hines-Allen",
       "team": "JAX",
@@ -1074,7 +1094,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "playerId": "00-0039148",
       "player": "Keion White",
       "team": "SF",
@@ -1094,7 +1114,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "playerId": "00-0031576",
       "player": "Za'Darius Smith",
       "team": "ATL",
@@ -1114,7 +1134,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0040677",
       "player": "Abdul Carter",
       "team": "NYG",
@@ -1134,7 +1154,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0031565",
       "player": "Danielle Hunter",
       "team": "HOU",
@@ -1154,7 +1174,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0040725",
       "player": "Donovan Ezeiruaku",
       "team": "DAL",
@@ -1174,7 +1194,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0038574",
       "player": "Isaiah McGuire",
       "team": "CLE",
@@ -1194,7 +1214,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0033523",
       "player": "Jonathan Allen",
       "team": "CIN",
@@ -1214,7 +1234,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0034381",
       "player": "Josh Sweat",
       "team": "ARI",
@@ -1234,7 +1254,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0036159",
       "player": "Joshua Uche",
       "team": "MIA",
@@ -1254,7 +1274,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0039431",
       "player": "Jowon Briggs",
       "team": "NYJ",
@@ -1274,7 +1294,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0036286",
       "player": "K'Lavon Chaisson",
       "team": "WAS",
@@ -1294,7 +1314,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0036479",
       "player": "Kwity Paye",
       "team": "LV",
@@ -1314,7 +1334,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0038111",
       "player": "Kyler Gordon",
       "team": "CHI",
@@ -1334,7 +1354,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0039340",
       "player": "Laiatu Latu",
       "team": "IND",
@@ -1354,7 +1374,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0038127",
       "player": "Logan Hall",
       "team": "HOU",
@@ -1374,7 +1394,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0040685",
       "player": "Mason Graham",
       "team": "CLE",
@@ -1394,7 +1414,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0035647",
       "player": "Montez Sweat",
       "team": "CHI",
@@ -1414,7 +1434,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0038577",
       "player": "Nick Herbig",
       "team": "PIT",
@@ -1434,7 +1454,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0032759",
       "player": "Sheldon Rankins",
       "team": "HOU",
@@ -1454,7 +1474,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0039142",
       "player": "Will McDonald IV",
       "team": "NYJ",
@@ -1474,7 +1494,7 @@
       }
     },
     {
-      "rank": 52,
+      "rank": 53,
       "playerId": "00-0039068",
       "player": "Yaya Diaby",
       "team": "TB",
@@ -1494,7 +1514,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 72,
       "playerId": "00-0033890",
       "player": "Budda Baker",
       "team": "ARI",
@@ -1514,7 +1534,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 72,
       "playerId": "00-0027969",
       "player": "Cameron Heyward",
       "team": "PIT",
@@ -1534,27 +1554,7 @@
       }
     },
     {
-      "rank": 71,
-      "playerId": "00-0032762",
-      "player": "Chris Jones",
-      "team": "KC",
-      "position": "DE",
-      "teamGames": 11,
-      "qualified": true,
-      "values": {
-        "games": 9,
-        "def_tackles_solo": 9,
-        "def_tackle_assists": 13,
-        "def_tackles_for_loss": 3,
-        "def_sacks": 3.5,
-        "def_qb_hits": 7,
-        "def_interceptions": 0,
-        "def_pass_defended": 4,
-        "def_fumbles_forced": 0
-      }
-    },
-    {
-      "rank": 71,
+      "rank": 72,
       "playerId": "00-0040978",
       "player": "Ethan Burke",
       "team": "BAL",
@@ -1574,7 +1574,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 72,
       "playerId": "00-0041569",
       "player": "Gabe Jacas",
       "team": "NE",
@@ -1594,7 +1594,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 72,
       "playerId": "00-0038778",
       "player": "Jalen Redmond",
       "team": "MIN",
@@ -1614,7 +1614,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 72,
       "playerId": "00-0037310",
       "player": "James Houston",
       "team": "DAL",
@@ -1634,7 +1634,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 72,
       "playerId": "00-0037083",
       "player": "Kingsley Enagbare",
       "team": "NYJ",
@@ -1654,7 +1654,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 72,
       "playerId": "00-0036989",
       "player": "Malcolm Koonce",
       "team": "LV",
@@ -1674,7 +1674,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 72,
       "playerId": "00-0036323",
       "player": "Patrick Queen",
       "team": "PIT",
@@ -1694,7 +1694,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 72,
       "playerId": "00-0041036",
       "player": "TJ Parker",
       "team": "BUF",
@@ -1714,7 +1714,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 72,
       "playerId": "00-0038505",
       "player": "Tavius Robinson",
       "team": "BAL",
@@ -1759,12 +1759,12 @@
       "player": "Ashton Gillotte",
       "team": "KC",
       "position": "DE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
-        "def_tackles_solo": 18,
-        "def_tackle_assists": 17,
+        "games": 12,
+        "def_tackles_solo": 20,
+        "def_tackle_assists": 19,
         "def_tackles_for_loss": 7,
         "def_sacks": 3.0,
         "def_qb_hits": 4,
@@ -2059,11 +2059,11 @@
       "player": "Myles Garrett",
       "team": "LAR",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
-        "games": 3,
-        "def_tackles_solo": 6,
+        "games": 4,
+        "def_tackles_solo": 7,
         "def_tackle_assists": 0,
         "def_tackles_for_loss": 4,
         "def_sacks": 3.0,
@@ -2199,12 +2199,12 @@
       "player": "Braden Fiske",
       "team": "LAR",
       "position": "DE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
-        "def_tackles_solo": 14,
-        "def_tackle_assists": 10,
+        "games": 12,
+        "def_tackles_solo": 16,
+        "def_tackle_assists": 13,
         "def_tackles_for_loss": 4,
         "def_sacks": 2.5,
         "def_qb_hits": 8,
@@ -2959,11 +2959,11 @@
       "player": "Josaiah Stewart",
       "team": "LAR",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 10,
-        "def_tackles_solo": 7,
+        "games": 11,
+        "def_tackles_solo": 8,
         "def_tackle_assists": 20,
         "def_tackles_for_loss": 4,
         "def_sacks": 2.0,
@@ -3239,12 +3239,12 @@
       "player": "Omar Speights",
       "team": "LAR",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
-        "def_tackles_solo": 30,
-        "def_tackle_assists": 20,
+        "games": 12,
+        "def_tackles_solo": 31,
+        "def_tackle_assists": 22,
         "def_tackles_for_loss": 5,
         "def_sacks": 2.0,
         "def_qb_hits": 2,
@@ -3499,12 +3499,12 @@
       "player": "Wesley Bailey",
       "team": "LAR",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 9,
-        "def_tackles_solo": 6,
-        "def_tackle_assists": 10,
+        "games": 10,
+        "def_tackles_solo": 8,
+        "def_tackle_assists": 11,
         "def_tackles_for_loss": 1,
         "def_sacks": 2.0,
         "def_qb_hits": 2,
@@ -3559,12 +3559,12 @@
       "player": "Aaron Donald",
       "team": "LAR",
       "position": "DE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 9,
-        "def_tackles_solo": 8,
-        "def_tackle_assists": 8,
+        "games": 10,
+        "def_tackles_solo": 10,
+        "def_tackle_assists": 9,
         "def_tackles_for_loss": 5,
         "def_sacks": 1.5,
         "def_qb_hits": 4,
@@ -4439,12 +4439,12 @@
       "player": "Chamarri Conner",
       "team": "KC",
       "position": "DB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 8,
-        "def_tackles_solo": 17,
-        "def_tackle_assists": 24,
+        "games": 9,
+        "def_tackles_solo": 20,
+        "def_tackle_assists": 28,
         "def_tackles_for_loss": 1,
         "def_sacks": 1.0,
         "def_qb_hits": 1,
@@ -4899,13 +4899,13 @@
       "player": "Felix Anudike-Uzomah",
       "team": "KC",
       "position": "DE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 10,
-        "def_tackles_solo": 10,
+        "games": 11,
+        "def_tackles_solo": 11,
         "def_tackle_assists": 10,
-        "def_tackles_for_loss": 3,
+        "def_tackles_for_loss": 4,
         "def_sacks": 1.0,
         "def_qb_hits": 6,
         "def_interceptions": 0,
@@ -5919,13 +5919,13 @@
       "player": "Nick Bolton",
       "team": "KC",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
-        "def_tackles_solo": 52,
-        "def_tackle_assists": 54,
-        "def_tackles_for_loss": 7,
+        "games": 12,
+        "def_tackles_solo": 56,
+        "def_tackle_assists": 61,
+        "def_tackles_for_loss": 8,
         "def_sacks": 1.0,
         "def_qb_hits": 2,
         "def_interceptions": 0,
@@ -5959,17 +5959,17 @@
       "player": "Nohl Williams",
       "team": "KC",
       "position": "CB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
+        "games": 12,
         "def_tackles_solo": 23,
-        "def_tackle_assists": 20,
+        "def_tackle_assists": 22,
         "def_tackles_for_loss": 5,
         "def_sacks": 1.0,
         "def_qb_hits": 2,
         "def_interceptions": 3,
-        "def_pass_defended": 14,
+        "def_pass_defended": 15,
         "def_fumbles_forced": 0
       }
     },
@@ -6059,7 +6059,7 @@
       "player": "R Mason Thomas",
       "team": "KC",
       "position": "DE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 9,
@@ -6259,7 +6259,7 @@
       "player": "Shaun Dolac",
       "team": "LAR",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 7,
@@ -6559,12 +6559,12 @@
       "player": "Tyler Davis",
       "team": "LAR",
       "position": "DE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 10,
-        "def_tackles_solo": 10,
-        "def_tackle_assists": 15,
+        "games": 11,
+        "def_tackles_solo": 13,
+        "def_tackle_assists": 17,
         "def_tackles_for_loss": 2,
         "def_sacks": 1.0,
         "def_qb_hits": 2,
@@ -7279,17 +7279,17 @@
       "player": "Kamren Kinchens",
       "team": "LAR",
       "position": "SAF",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 9,
-        "def_tackles_solo": 20,
-        "def_tackle_assists": 21,
+        "games": 10,
+        "def_tackles_solo": 24,
+        "def_tackle_assists": 22,
         "def_tackles_for_loss": 0,
         "def_sacks": 0.5,
         "def_qb_hits": 1,
-        "def_interceptions": 1,
-        "def_pass_defended": 5,
+        "def_interceptions": 2,
+        "def_pass_defended": 6,
         "def_fumbles_forced": 0
       }
     },
@@ -7339,7 +7339,7 @@
       "player": "Mansoor Delane",
       "team": "KC",
       "position": "CB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 8,
@@ -7479,7 +7479,7 @@
       "player": "Peter Woods",
       "team": "KC",
       "position": "DT",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 6,
@@ -7619,12 +7619,12 @@
       "player": "Xavier Nwankpa",
       "team": "KC",
       "position": "SAF",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 6,
+        "games": 7,
         "def_tackles_solo": 6,
-        "def_tackle_assists": 7,
+        "def_tackle_assists": 8,
         "def_tackles_for_loss": 0,
         "def_sacks": 0.5,
         "def_qb_hits": 1,
@@ -7999,7 +7999,7 @@
       "player": "Alaric Jackson",
       "team": "LAR",
       "position": "OT",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 5,
@@ -8119,12 +8119,12 @@
       "player": "Alohi Gilman",
       "team": "KC",
       "position": "SAF",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
+        "games": 12,
         "def_tackles_solo": 18,
-        "def_tackle_assists": 26,
+        "def_tackle_assists": 28,
         "def_tackles_for_loss": 2,
         "def_sacks": 0,
         "def_qb_hits": 0,
@@ -8259,11 +8259,11 @@
       "player": "Andrew Armstrong",
       "team": "KC",
       "position": "WR",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 7,
-        "def_tackles_solo": 3,
+        "games": 8,
+        "def_tackles_solo": 4,
         "def_tackle_assists": 5,
         "def_tackles_for_loss": 0,
         "def_sacks": 0,
@@ -9199,7 +9199,7 @@
       "player": "Ben VanSumeren",
       "team": "KC",
       "position": "RB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 2,
@@ -9319,7 +9319,7 @@
       "player": "Blake Grupe",
       "team": "LAR",
       "position": "K",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 1,
@@ -10019,12 +10019,12 @@
       "player": "Bryson Eason",
       "team": "KC",
       "position": "DT",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
-        "games": 4,
+        "games": 5,
         "def_tackles_solo": 1,
-        "def_tackle_assists": 3,
+        "def_tackle_assists": 4,
         "def_tackles_for_loss": 0,
         "def_sacks": 0,
         "def_qb_hits": 0,
@@ -11299,17 +11299,17 @@
       "player": "Christian Roland-Wallace",
       "team": "KC",
       "position": "CB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 10,
-        "def_tackles_solo": 20,
+        "games": 11,
+        "def_tackles_solo": 22,
         "def_tackle_assists": 15,
         "def_tackles_for_loss": 3,
         "def_sacks": 0,
         "def_qb_hits": 0,
         "def_interceptions": 0,
-        "def_pass_defended": 2,
+        "def_pass_defended": 3,
         "def_fumbles_forced": 0
       }
     },
@@ -11539,10 +11539,10 @@
       "player": "Colby Parkinson",
       "team": "LAR",
       "position": "TE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 9,
+        "games": 10,
         "def_tackles_solo": 1,
         "def_tackle_assists": 0,
         "def_tackles_for_loss": 0,
@@ -11559,7 +11559,7 @@
       "player": "Cole Christiansen",
       "team": "KC",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 2,
@@ -11819,12 +11819,12 @@
       "player": "Cooper McDonald",
       "team": "KC",
       "position": "LB",
-      "teamGames": 11,
-      "qualified": false,
+      "teamGames": 12,
+      "qualified": true,
       "values": {
-        "games": 5,
-        "def_tackles_solo": 2,
-        "def_tackle_assists": 8,
+        "games": 6,
+        "def_tackles_solo": 3,
+        "def_tackle_assists": 10,
         "def_tackles_for_loss": 0,
         "def_sacks": 0,
         "def_qb_hits": 0,
@@ -12499,7 +12499,7 @@
       "player": "Darryl Peterson III",
       "team": "LAR",
       "position": "OLB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 1,
@@ -12519,7 +12519,7 @@
       "player": "Davante Adams",
       "team": "LAR",
       "position": "WR",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 6,
@@ -12619,7 +12619,7 @@
       "player": "Davis Allen",
       "team": "LAR",
       "position": "TE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 10,
@@ -12819,7 +12819,7 @@
       "player": "Dean Connors",
       "team": "LAR",
       "position": "RB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 3,
@@ -13299,7 +13299,7 @@
       "player": "Desjuan Johnson",
       "team": "LAR",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 6,
@@ -13619,17 +13619,17 @@
       "player": "Drue Tranquill",
       "team": "KC",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
-        "def_tackles_solo": 48,
-        "def_tackle_assists": 42,
+        "games": 12,
+        "def_tackles_solo": 54,
+        "def_tackle_assists": 47,
         "def_tackles_for_loss": 5,
         "def_sacks": 0,
         "def_qb_hits": 1,
         "def_interceptions": 0,
-        "def_pass_defended": 2,
+        "def_pass_defended": 3,
         "def_fumbles_forced": 0
       }
     },
@@ -14039,17 +14039,17 @@
       "player": "Emmanuel Forbes",
       "team": "LAR",
       "position": "CB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 9,
-        "def_tackles_solo": 13,
-        "def_tackle_assists": 6,
+        "games": 10,
+        "def_tackles_solo": 15,
+        "def_tackle_assists": 7,
         "def_tackles_for_loss": 1,
         "def_sacks": 0,
         "def_qb_hits": 0,
         "def_interceptions": 1,
-        "def_pass_defended": 6,
+        "def_pass_defended": 7,
         "def_fumbles_forced": 0
       }
     },
@@ -14079,11 +14079,11 @@
       "player": "Emmett Johnson",
       "team": "KC",
       "position": "RB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
-        "def_tackles_solo": 1,
+        "games": 12,
+        "def_tackles_solo": 2,
         "def_tackle_assists": 4,
         "def_tackles_for_loss": 0,
         "def_sacks": 0,
@@ -14279,10 +14279,10 @@
       "player": "Ethan Evans",
       "team": "LAR",
       "position": "P",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
+        "games": 12,
         "def_tackles_solo": 2,
         "def_tackle_assists": 0,
         "def_tackles_for_loss": 0,
@@ -14679,7 +14679,7 @@
       "player": "Grant Stuard",
       "team": "LAR",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 5,
@@ -14779,7 +14779,7 @@
       "player": "Harrison Butker",
       "team": "KC",
       "position": "K",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 11,
@@ -14799,7 +14799,7 @@
       "player": "Harrison Mevis",
       "team": "LAR",
       "position": "K",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 5,
@@ -15399,12 +15399,12 @@
       "player": "Jack Cochrane",
       "team": "KC",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
+        "games": 12,
         "def_tackles_solo": 11,
-        "def_tackle_assists": 24,
+        "def_tackle_assists": 25,
         "def_tackles_for_loss": 1,
         "def_sacks": 0,
         "def_qb_hits": 0,
@@ -15699,10 +15699,10 @@
       "player": "Jaden Hicks",
       "team": "KC",
       "position": "SAF",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
+        "games": 12,
         "def_tackles_solo": 20,
         "def_tackle_assists": 18,
         "def_tackles_for_loss": 1,
@@ -15739,7 +15739,7 @@
       "player": "Jadon Canady",
       "team": "KC",
       "position": "CB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 7,
@@ -15859,12 +15859,12 @@
       "player": "Jake Briningstool",
       "team": "KC",
       "position": "TE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 8,
+        "games": 9,
         "def_tackles_solo": 3,
-        "def_tackle_assists": 7,
+        "def_tackle_assists": 8,
         "def_tackles_for_loss": 0,
         "def_sacks": 0,
         "def_qb_hits": 0,
@@ -16119,7 +16119,7 @@
       "player": "Jalen Royals",
       "team": "KC",
       "position": "WR",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 11,
@@ -16439,7 +16439,7 @@
       "player": "James Winchester",
       "team": "KC",
       "position": "LS",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 1,
@@ -16859,7 +16859,7 @@
       "player": "Jaydn Ott",
       "team": "KC",
       "position": "RB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 4,
@@ -16899,7 +16899,7 @@
       "player": "Jaylen McCollough",
       "team": "LAR",
       "position": "SAF",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 9,
@@ -16939,7 +16939,7 @@
       "player": "Jaylen Watson",
       "team": "LAR",
       "position": "CB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 7,
@@ -17079,7 +17079,7 @@
       "player": "Jaylon Moore",
       "team": "KC",
       "position": "OT",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 4,
@@ -17099,7 +17099,7 @@
       "player": "Jeffrey Bassa",
       "team": "KC",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 10,
@@ -17459,11 +17459,11 @@
       "player": "Joe Cardona",
       "team": "LAR",
       "position": "LS",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
-        "games": 2,
-        "def_tackles_solo": 1,
+        "games": 3,
+        "def_tackles_solo": 2,
         "def_tackle_assists": 1,
         "def_tackles_for_loss": 0,
         "def_sacks": 0,
@@ -18039,7 +18039,7 @@
       "player": "Jordan Whittington",
       "team": "LAR",
       "position": "WR",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 6,
@@ -18219,10 +18219,10 @@
       "player": "Josh Downs",
       "team": "KC",
       "position": "WR",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 12,
+        "games": 13,
         "def_tackles_solo": 1,
         "def_tackle_assists": 0,
         "def_tackles_for_loss": 0,
@@ -18339,17 +18339,17 @@
       "player": "Josh Wallace",
       "team": "LAR",
       "position": "CB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 10,
-        "def_tackles_solo": 27,
-        "def_tackle_assists": 11,
+        "games": 11,
+        "def_tackles_solo": 30,
+        "def_tackle_assists": 13,
         "def_tackles_for_loss": 1,
         "def_sacks": 0,
         "def_qb_hits": 0,
         "def_interceptions": 1,
-        "def_pass_defended": 5,
+        "def_pass_defended": 7,
         "def_fumbles_forced": 0
       }
     },
@@ -18879,12 +18879,12 @@
       "player": "Kam Curl",
       "team": "LAR",
       "position": "SAF",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
-        "def_tackles_solo": 29,
-        "def_tackle_assists": 20,
+        "games": 12,
+        "def_tackles_solo": 31,
+        "def_tackle_assists": 24,
         "def_tackles_for_loss": 3,
         "def_sacks": 0,
         "def_qb_hits": 0,
@@ -19619,12 +19619,12 @@
       "player": "Khyiris Tonga",
       "team": "KC",
       "position": "DT",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
+        "games": 12,
         "def_tackles_solo": 8,
-        "def_tackle_assists": 16,
+        "def_tackle_assists": 17,
         "def_tackles_for_loss": 1,
         "def_sacks": 0,
         "def_qb_hits": 0,
@@ -19739,12 +19739,12 @@
       "player": "Kobie Turner",
       "team": "LAR",
       "position": "DE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 7,
+        "games": 8,
         "def_tackles_solo": 8,
-        "def_tackle_assists": 17,
+        "def_tackle_assists": 19,
         "def_tackles_for_loss": 0,
         "def_sacks": 0,
         "def_qb_hits": 1,
@@ -19759,10 +19759,10 @@
       "player": "Konata Mumpfield",
       "team": "LAR",
       "position": "WR",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 10,
+        "games": 11,
         "def_tackles_solo": 2,
         "def_tackle_assists": 0,
         "def_tackles_for_loss": 0,
@@ -19819,11 +19819,11 @@
       "player": "Kristian Fulton",
       "team": "KC",
       "position": "CB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 9,
-        "def_tackles_solo": 10,
+        "games": 10,
+        "def_tackles_solo": 11,
         "def_tackle_assists": 9,
         "def_tackles_for_loss": 1,
         "def_sacks": 0,
@@ -19979,10 +19979,10 @@
       "player": "Kyren Williams",
       "team": "LAR",
       "position": "RB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
+        "games": 12,
         "def_tackles_solo": 1,
         "def_tackle_assists": 0,
         "def_tackles_for_loss": 0,
@@ -19999,7 +19999,7 @@
       "player": "L'Jarius Sneed",
       "team": "KC",
       "position": "CB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 6,
@@ -20059,7 +20059,7 @@
       "player": "Larrell Murchison",
       "team": "LAR",
       "position": "DT",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 4,
@@ -20799,12 +20799,12 @@
       "player": "Marcus Harris",
       "team": "KC",
       "position": "DT",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
-        "games": 2,
-        "def_tackles_solo": 0,
-        "def_tackle_assists": 2,
+        "games": 3,
+        "def_tackles_solo": 1,
+        "def_tackle_assists": 5,
         "def_tackles_for_loss": 0,
         "def_sacks": 0,
         "def_qb_hits": 0,
@@ -21159,12 +21159,12 @@
       "player": "Maximus Pulley",
       "team": "LAR",
       "position": "SAF",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
-        "games": 3,
-        "def_tackles_solo": 2,
-        "def_tackle_assists": 3,
+        "games": 4,
+        "def_tackles_solo": 3,
+        "def_tackle_assists": 4,
         "def_tackles_for_loss": 0,
         "def_sacks": 0,
         "def_qb_hits": 0,
@@ -21239,7 +21239,7 @@
       "player": "Melvin Smith Jr.",
       "team": "KC",
       "position": "DB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 1,
@@ -21819,12 +21819,12 @@
       "player": "Nate Landman",
       "team": "LAR",
       "position": "LB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 10,
-        "def_tackles_solo": 39,
-        "def_tackle_assists": 32,
+        "games": 11,
+        "def_tackles_solo": 41,
+        "def_tackle_assists": 35,
         "def_tackles_for_loss": 3,
         "def_sacks": 0,
         "def_qb_hits": 1,
@@ -22139,10 +22139,10 @@
       "player": "Noah Gray",
       "team": "KC",
       "position": "TE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
+        "games": 12,
         "def_tackles_solo": 0,
         "def_tackle_assists": 2,
         "def_tackles_for_loss": 0,
@@ -22459,7 +22459,7 @@
       "player": "Pepe Williams",
       "team": "LAR",
       "position": "CB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 2,
@@ -22519,7 +22519,7 @@
       "player": "Poona Ford",
       "team": "LAR",
       "position": "DT",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 5,
@@ -22539,7 +22539,7 @@
       "player": "Puka Nacua",
       "team": "LAR",
       "position": "WR",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 7,
@@ -22599,17 +22599,17 @@
       "player": "Quentin Lake",
       "team": "LAR",
       "position": "SAF",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
-        "def_tackles_solo": 39,
-        "def_tackle_assists": 30,
-        "def_tackles_for_loss": 0,
+        "games": 12,
+        "def_tackles_solo": 48,
+        "def_tackle_assists": 33,
+        "def_tackles_for_loss": 1,
         "def_sacks": 0,
         "def_qb_hits": 0,
-        "def_interceptions": 3,
-        "def_pass_defended": 13,
+        "def_interceptions": 4,
+        "def_pass_defended": 14,
         "def_fumbles_forced": 2
       }
     },
@@ -23959,7 +23959,7 @@
       "player": "Steve Avila",
       "team": "LAR",
       "position": "G",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 2,
@@ -24259,7 +24259,7 @@
       "player": "Tanner Ingle",
       "team": "LAR",
       "position": "SAF",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 2,
@@ -24895,6 +24895,26 @@
     },
     {
       "rank": 380,
+      "playerId": "00-0030506",
+      "player": "Travis Kelce",
+      "team": "KC",
+      "position": "TE",
+      "teamGames": 12,
+      "qualified": true,
+      "values": {
+        "games": 12,
+        "def_tackles_solo": 1,
+        "def_tackle_assists": 0,
+        "def_tackles_for_loss": 0,
+        "def_sacks": 0,
+        "def_qb_hits": 0,
+        "def_interceptions": 0,
+        "def_pass_defended": 0,
+        "def_fumbles_forced": 0
+      }
+    },
+    {
+      "rank": 380,
       "playerId": "00-0038563",
       "player": "Tre Tucker",
       "team": "LV",
@@ -24959,17 +24979,17 @@
       "player": "Trent McDuffie",
       "team": "LAR",
       "position": "CB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 8,
-        "def_tackles_solo": 21,
-        "def_tackle_assists": 8,
+        "games": 9,
+        "def_tackles_solo": 25,
+        "def_tackle_assists": 10,
         "def_tackles_for_loss": 3,
         "def_sacks": 0,
         "def_qb_hits": 0,
         "def_interceptions": 2,
-        "def_pass_defended": 9,
+        "def_pass_defended": 10,
         "def_fumbles_forced": 0
       }
     },
@@ -25259,7 +25279,7 @@
       "player": "Ty Hamilton",
       "team": "LAR",
       "position": "DT",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 6,
@@ -25519,10 +25539,10 @@
       "player": "Tyler Higbee",
       "team": "LAR",
       "position": "TE",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 10,
+        "games": 11,
         "def_tackles_solo": 0,
         "def_tackle_assists": 1,
         "def_tackles_for_loss": 0,
@@ -25859,7 +25879,7 @@
       "player": "Warren McClendon Jr.",
       "team": "LAR",
       "position": "OT",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
         "games": 6,
@@ -26099,10 +26119,10 @@
       "player": "Xavier Smith",
       "team": "LAR",
       "position": "WR",
-      "teamGames": 11,
-      "qualified": false,
+      "teamGames": 12,
+      "qualified": true,
       "values": {
-        "games": 5,
+        "games": 6,
         "def_tackles_solo": 0,
         "def_tackle_assists": 1,
         "def_tackles_for_loss": 0,
@@ -26139,10 +26159,10 @@
       "player": "Xavier Worthy",
       "team": "KC",
       "position": "WR",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
+        "games": 12,
         "def_tackles_solo": 1,
         "def_tackle_assists": 0,
         "def_tackles_for_loss": 0,

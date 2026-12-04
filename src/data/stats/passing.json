@@ -2,7 +2,7 @@
   "key": "passing",
   "label": "Passing",
   "season": 2026,
-  "throughWeek": 12,
+  "throughWeek": 13,
   "primary": "passing_yards",
   "qualifier": {
     "column": "attempts",
@@ -135,6 +135,26 @@
     },
     {
       "rank": 3,
+      "playerId": "00-0033873",
+      "player": "Patrick Mahomes",
+      "team": "KC",
+      "position": "QB",
+      "teamGames": 12,
+      "qualified": true,
+      "values": {
+        "games": 12,
+        "completions": 270,
+        "attempts": 409,
+        "passing_yards": 3198,
+        "passing_tds": 22,
+        "passing_interceptions": 6,
+        "sacks_suffered": 14,
+        "cmp_pct": 0.66,
+        "pass_ypa": 7.8
+      }
+    },
+    {
+      "rank": 4,
       "playerId": "00-0036264",
       "player": "Jordan Love",
       "team": "GB",
@@ -154,7 +174,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "playerId": "00-0033106",
       "player": "Jared Goff",
       "team": "DET",
@@ -174,7 +194,7 @@
       }
     },
     {
-      "rank": 5,
+      "rank": 6,
       "playerId": "00-0039163",
       "player": "C.J. Stroud",
       "team": "HOU",
@@ -194,7 +214,7 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "playerId": "00-0029604",
       "player": "Kirk Cousins",
       "team": "MIN",
@@ -214,7 +234,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "playerId": "00-0039150",
       "player": "Bryce Young",
       "team": "CAR",
@@ -234,27 +254,27 @@
       }
     },
     {
-      "rank": 8,
-      "playerId": "00-0033873",
-      "player": "Patrick Mahomes",
-      "team": "KC",
+      "rank": 9,
+      "playerId": "00-0026498",
+      "player": "Matthew Stafford",
+      "team": "LAR",
       "position": "QB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": true,
       "values": {
-        "games": 11,
-        "completions": 242,
-        "attempts": 366,
-        "passing_yards": 2883,
-        "passing_tds": 22,
-        "passing_interceptions": 4,
-        "sacks_suffered": 14,
-        "cmp_pct": 0.661,
-        "pass_ypa": 7.9
+        "games": 12,
+        "completions": 278,
+        "attempts": 417,
+        "passing_yards": 2889,
+        "passing_tds": 20,
+        "passing_interceptions": 11,
+        "sacks_suffered": 19,
+        "cmp_pct": 0.667,
+        "pass_ypa": 6.9
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
       "playerId": "00-0036971",
       "player": "Trevor Lawrence",
       "team": "JAX",
@@ -271,26 +291,6 @@
         "sacks_suffered": 18,
         "cmp_pct": 0.656,
         "pass_ypa": 8.4
-      }
-    },
-    {
-      "rank": 10,
-      "playerId": "00-0026498",
-      "player": "Matthew Stafford",
-      "team": "LAR",
-      "position": "QB",
-      "teamGames": 11,
-      "qualified": true,
-      "values": {
-        "games": 11,
-        "completions": 264,
-        "attempts": 395,
-        "passing_yards": 2763,
-        "passing_tds": 19,
-        "passing_interceptions": 11,
-        "sacks_suffered": 16,
-        "cmp_pct": 0.668,
-        "pass_ypa": 7.0
       }
     },
     {
@@ -1479,7 +1479,7 @@
       "player": "Stetson Bennett",
       "team": "LAR",
       "position": "QB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 1,
@@ -1719,7 +1719,7 @@
       "player": "Justin Fields",
       "team": "KC",
       "position": "QB",
-      "teamGames": 11,
+      "teamGames": 12,
       "qualified": false,
       "values": {
         "games": 3,
