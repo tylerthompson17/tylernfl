@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "SEA",
   "week": 13,
-  "updated": "2026-12-03T12:06:31Z",
+  "updated": "2026-12-05T18:30:23Z",
   "groups": [
     {
       "key": "offense",
@@ -49,21 +49,6 @@
       "college": "Alabama"
     },
     {
-      "gsisId": "00-0038658",
-      "name": "Adrian Martinez",
-      "slug": "adrian-martinez",
-      "number": 9,
-      "position": "QB",
-      "group": "offense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 74,
-      "weight": 225,
-      "age": 26,
-      "experience": 3,
-      "college": "Kansas State; Nebraska"
-    },
-    {
       "gsisId": "00-0034869",
       "name": "Sam Darnold",
       "slug": "sam-darnold",
@@ -77,6 +62,21 @@
       "age": 29,
       "experience": 8,
       "college": "USC"
+    },
+    {
+      "gsisId": "00-0033319",
+      "name": "Nick Mullens",
+      "slug": "nick-mullens",
+      "number": 17,
+      "position": "QB",
+      "group": "offense",
+      "status": "ACT",
+      "statusLabel": "Active",
+      "heightInches": 73,
+      "weight": 210,
+      "age": 31,
+      "experience": 9,
+      "college": "Southern Mississippi"
     },
     {
       "gsisId": "00-0041512",
@@ -1159,6 +1159,21 @@
       "college": "Notre Dame"
     },
     {
+      "gsisId": "00-0039488",
+      "name": "Mark Perry",
+      "slug": "mark-perry",
+      "number": 34,
+      "position": "SS",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 72,
+      "weight": 215,
+      "age": 25,
+      "experience": 2,
+      "college": "TCU"
+    },
+    {
       "gsisId": "00-0031492",
       "name": "Jason Myers",
       "slug": "jason-myers",
@@ -1195,8 +1210,8 @@
       "number": 41,
       "position": "LS",
       "group": "specialists",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 74,
       "weight": 255,
       "age": 28,
@@ -1207,7 +1222,7 @@
       "gsisId": "00-0035757",
       "name": "Jacob Bobenmoyer",
       "slug": "jacob-bobenmoyer",
-      "number": 48,
+      "number": 46,
       "position": "LS",
       "group": "specialists",
       "status": "DEV",
