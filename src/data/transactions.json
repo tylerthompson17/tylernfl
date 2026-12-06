@@ -3,7 +3,7 @@
   "week": 13,
   "movesWeek": 13,
   "comparedToWeek": 12,
-  "updated": "2026-12-05T18:30:23Z",
+  "updated": "2026-12-06T18:20:50Z",
   "categories": [
     {
       "key": "game-status",
@@ -1220,6 +1220,20 @@
       "priority": 370
     },
     {
+      "playerId": "00-0037364",
+      "player": "Arron Mosby",
+      "position": "OLB",
+      "team": "GB",
+      "fromTeam": null,
+      "type": "released",
+      "practiceSquad": true,
+      "note": "Released from practice squad",
+      "category": "practice-squad",
+      "snapShare": 0.03,
+      "starter": false,
+      "priority": 370
+    },
+    {
       "playerId": "00-0041242",
       "player": "Jack Dingle",
       "position": "ILB",
@@ -1258,6 +1272,20 @@
       "note": "Released from practice squad",
       "category": "practice-squad",
       "snapShare": 0.21,
+      "starter": false,
+      "priority": 370
+    },
+    {
+      "playerId": "00-0041234",
+      "player": "Geno VanDeMark",
+      "position": "C",
+      "team": "NYG",
+      "fromTeam": null,
+      "type": "released",
+      "practiceSquad": true,
+      "note": "Released from practice squad",
+      "category": "practice-squad",
+      "snapShare": null,
       "starter": false,
       "priority": 370
     },
@@ -1404,6 +1432,20 @@
       "priority": 0
     },
     {
+      "playerId": "00-0040738",
+      "player": "Demetrius Knight Jr.",
+      "team": "CIN",
+      "position": "LB",
+      "status": "Out",
+      "injury": "Knee",
+      "practice": "Limited",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.79,
+      "starter": true,
+      "priority": 0
+    },
+    {
       "playerId": "00-0033876",
       "player": "Derek Barnett",
       "team": "CLE",
@@ -1428,6 +1470,76 @@
       "category": "game-status",
       "gamePlayed": false,
       "snapShare": 0.19,
+      "starter": false,
+      "priority": 100
+    },
+    {
+      "playerId": "00-0038041",
+      "player": "Jake Ferguson",
+      "team": "DAL",
+      "position": "TE",
+      "status": "Out",
+      "injury": "Knee",
+      "practice": "Did not practice",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.54,
+      "starter": true,
+      "priority": 0
+    },
+    {
+      "playerId": "00-0039062",
+      "player": "Jonathan Mingo",
+      "team": "DAL",
+      "position": "WR",
+      "status": "Out",
+      "injury": "Ankle",
+      "practice": "Did not practice",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.23,
+      "starter": false,
+      "priority": 100
+    },
+    {
+      "playerId": "00-0037801",
+      "player": "KaVontae Turpin",
+      "team": "DAL",
+      "position": "WR",
+      "status": "Out",
+      "injury": "Toe",
+      "practice": "Did not practice",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.15,
+      "starter": false,
+      "priority": 100
+    },
+    {
+      "playerId": "00-0040880",
+      "player": "LT Overton",
+      "team": "DAL",
+      "position": "DT",
+      "status": "Out",
+      "injury": "Shoulder",
+      "practice": "Did not practice",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.28,
+      "starter": false,
+      "priority": 100
+    },
+    {
+      "playerId": "00-0038731",
+      "player": "TJ Bass",
+      "team": "DAL",
+      "position": "G",
+      "status": "Out",
+      "injury": "Knee",
+      "practice": "Did not practice",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.33,
       "starter": false,
       "priority": 100
     },
@@ -1458,6 +1570,20 @@
       "snapShare": 0.29,
       "starter": false,
       "priority": 100
+    },
+    {
+      "playerId": "00-0037197",
+      "player": "Isiah Pacheco",
+      "team": "DET",
+      "position": "RB",
+      "status": "Out",
+      "injury": "Back",
+      "practice": "Full",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.51,
+      "starter": true,
+      "priority": 0
     },
     {
       "playerId": "00-0037289",
@@ -1992,6 +2118,62 @@
       "priority": 100
     },
     {
+      "playerId": "00-0037812",
+      "player": "Abraham Lucas",
+      "team": "SEA",
+      "position": "T",
+      "status": "Out",
+      "injury": "Ankle",
+      "practice": "Did not practice",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.9,
+      "starter": true,
+      "priority": 0
+    },
+    {
+      "playerId": "00-0039020",
+      "player": "Anthony Bradford",
+      "team": "SEA",
+      "position": "G",
+      "status": "Out",
+      "injury": "Knee",
+      "practice": "Did not practice",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.84,
+      "starter": true,
+      "priority": 0
+    },
+    {
+      "playerId": "00-0041512",
+      "player": "Jadarian Price",
+      "team": "SEA",
+      "position": "RB",
+      "status": "Out",
+      "injury": "Knee",
+      "practice": "Did not practice",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.36,
+      "starter": false,
+      "priority": 100
+    },
+    {
+      "playerId": "00-0032387",
+      "player": "Jarran Reed",
+      "team": "SEA",
+      "position": "DT",
+      "status": "Out",
+      "injury": "Toe",
+      "practice": "Did not practice",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.48,
+      "starter": false,
+      "priority": 100
+    },
+    {
       "playerId": "00-0035719",
       "player": "Deebo Samuel Sr.",
       "team": "SF",
@@ -2440,20 +2622,6 @@
       "priority": 2
     },
     {
-      "playerId": "00-0040738",
-      "player": "Demetrius Knight Jr.",
-      "team": "CIN",
-      "position": "LB",
-      "status": "Questionable",
-      "injury": "Knee",
-      "practice": "Limited",
-      "category": "game-status",
-      "gamePlayed": false,
-      "snapShare": 0.79,
-      "starter": true,
-      "priority": 2
-    },
-    {
       "playerId": "00-0036442",
       "player": "Joe Burrow",
       "team": "CIN",
@@ -2496,16 +2664,30 @@
       "priority": 2
     },
     {
-      "playerId": "00-0040663",
-      "player": "Harold Fannin Jr.",
-      "team": "CLE",
-      "position": "TE",
+      "playerId": "00-0041537",
+      "player": "Malachi Lawrence",
+      "team": "DAL",
+      "position": "LB",
       "status": "Questionable",
-      "injury": "Concussion",
+      "injury": "Ankle",
+      "practice": "Full",
+      "category": "game-status",
+      "gamePlayed": false,
+      "snapShare": 0.4,
+      "starter": false,
+      "priority": 102
+    },
+    {
+      "playerId": "00-0040007",
+      "player": "Tyler Booker",
+      "team": "DAL",
+      "position": "G",
+      "status": "Questionable",
+      "injury": "Ankle",
       "practice": "Limited",
       "category": "game-status",
       "gamePlayed": false,
-      "snapShare": 0.87,
+      "snapShare": 0.93,
       "starter": true,
       "priority": 2
     },
@@ -2559,20 +2741,6 @@
       "status": "Questionable",
       "injury": "Ankle",
       "practice": "Did not practice",
-      "category": "game-status",
-      "gamePlayed": false,
-      "snapShare": 0.51,
-      "starter": true,
-      "priority": 2
-    },
-    {
-      "playerId": "00-0037197",
-      "player": "Isiah Pacheco",
-      "team": "DET",
-      "position": "RB",
-      "status": "Questionable",
-      "injury": "Back",
-      "practice": "Full",
       "category": "game-status",
       "gamePlayed": false,
       "snapShare": 0.51,
@@ -3208,20 +3376,6 @@
       "snapShare": 0.75,
       "starter": true,
       "priority": 2
-    },
-    {
-      "playerId": "00-0041396",
-      "player": "Gennings Dunker",
-      "team": "PIT",
-      "position": "G",
-      "status": "Questionable",
-      "injury": "Knee",
-      "practice": "Full",
-      "category": "game-status",
-      "gamePlayed": false,
-      "snapShare": null,
-      "starter": false,
-      "priority": 102
     },
     {
       "playerId": "00-0036252",
@@ -3952,6 +4106,20 @@
       "priority": 282
     },
     {
+      "playerId": "00-0040663",
+      "player": "Harold Fannin Jr.",
+      "team": "CLE",
+      "position": "TE",
+      "status": null,
+      "injury": "Concussion",
+      "practice": "Limited",
+      "category": "practice-report",
+      "gamePlayed": false,
+      "snapShare": 0.87,
+      "starter": true,
+      "priority": 281
+    },
+    {
       "playerId": "00-0036407",
       "player": "Jerry Jeudy",
       "team": "CLE",
@@ -4014,12 +4182,12 @@
       "position": "WR",
       "status": null,
       "injury": "Illness",
-      "practice": "Did not practice",
+      "practice": "Full",
       "category": "practice-report",
       "gamePlayed": false,
       "snapShare": 0.09,
       "starter": false,
-      "priority": 380
+      "priority": 382
     },
     {
       "playerId": "00-0040875",
@@ -4050,76 +4218,6 @@
       "priority": 382
     },
     {
-      "playerId": "00-0038041",
-      "player": "Jake Ferguson",
-      "team": "DAL",
-      "position": "TE",
-      "status": null,
-      "injury": "Knee",
-      "practice": "Did not practice",
-      "category": "practice-report",
-      "gamePlayed": false,
-      "snapShare": 0.54,
-      "starter": true,
-      "priority": 280
-    },
-    {
-      "playerId": "00-0039062",
-      "player": "Jonathan Mingo",
-      "team": "DAL",
-      "position": "WR",
-      "status": null,
-      "injury": "Ankle",
-      "practice": "Did not practice",
-      "category": "practice-report",
-      "gamePlayed": false,
-      "snapShare": 0.23,
-      "starter": false,
-      "priority": 380
-    },
-    {
-      "playerId": "00-0037801",
-      "player": "KaVontae Turpin",
-      "team": "DAL",
-      "position": "WR",
-      "status": null,
-      "injury": "Toe",
-      "practice": "Did not practice",
-      "category": "practice-report",
-      "gamePlayed": false,
-      "snapShare": 0.15,
-      "starter": false,
-      "priority": 380
-    },
-    {
-      "playerId": "00-0040880",
-      "player": "LT Overton",
-      "team": "DAL",
-      "position": "DT",
-      "status": null,
-      "injury": "Shoulder",
-      "practice": "Did not practice",
-      "category": "practice-report",
-      "gamePlayed": false,
-      "snapShare": 0.28,
-      "starter": false,
-      "priority": 380
-    },
-    {
-      "playerId": "00-0041537",
-      "player": "Malachi Lawrence",
-      "team": "DAL",
-      "position": "LB",
-      "status": null,
-      "injury": "Ankle",
-      "practice": "Full",
-      "category": "practice-report",
-      "gamePlayed": false,
-      "snapShare": 0.4,
-      "starter": false,
-      "priority": 382
-    },
-    {
       "playerId": "00-0035227",
       "player": "P.J. Locke",
       "team": "DAL",
@@ -4140,40 +4238,12 @@
       "position": "DT",
       "status": null,
       "injury": "Ribs",
-      "practice": "Limited",
+      "practice": "Full",
       "category": "practice-report",
       "gamePlayed": false,
       "snapShare": 0.59,
       "starter": true,
-      "priority": 281
-    },
-    {
-      "playerId": "00-0038731",
-      "player": "TJ Bass",
-      "team": "DAL",
-      "position": "G",
-      "status": null,
-      "injury": "Knee",
-      "practice": "Did not practice",
-      "category": "practice-report",
-      "gamePlayed": false,
-      "snapShare": 0.33,
-      "starter": false,
-      "priority": 380
-    },
-    {
-      "playerId": "00-0040007",
-      "player": "Tyler Booker",
-      "team": "DAL",
-      "position": "G",
-      "status": null,
-      "injury": "Ankle",
-      "practice": "Limited",
-      "category": "practice-report",
-      "gamePlayed": false,
-      "snapShare": 0.93,
-      "starter": true,
-      "priority": 281
+      "priority": 282
     },
     {
       "playerId": "00-0034348",
@@ -5450,6 +5520,20 @@
       "priority": 280
     },
     {
+      "playerId": "00-0041396",
+      "player": "Gennings Dunker",
+      "team": "PIT",
+      "position": "G",
+      "status": null,
+      "injury": "Knee",
+      "practice": "Full",
+      "category": "practice-report",
+      "gamePlayed": false,
+      "snapShare": null,
+      "starter": false,
+      "priority": 382
+    },
+    {
       "playerId": "00-0033055",
       "player": "Jalen Ramsey",
       "team": "PIT",
@@ -5492,46 +5576,18 @@
       "priority": 282
     },
     {
-      "playerId": "00-0037812",
-      "player": "Abraham Lucas",
-      "team": "SEA",
-      "position": "T",
-      "status": null,
-      "injury": "Ankle",
-      "practice": "Did not practice",
-      "category": "practice-report",
-      "gamePlayed": false,
-      "snapShare": 0.9,
-      "starter": true,
-      "priority": 280
-    },
-    {
-      "playerId": "00-0039020",
-      "player": "Anthony Bradford",
-      "team": "SEA",
-      "position": "G",
-      "status": null,
-      "injury": "Knee",
-      "practice": "Did not practice",
-      "category": "practice-report",
-      "gamePlayed": false,
-      "snapShare": 0.84,
-      "starter": true,
-      "priority": 280
-    },
-    {
       "playerId": "00-0033908",
       "player": "Cooper Kupp",
       "team": "SEA",
       "position": "WR",
       "status": null,
       "injury": "Hip",
-      "practice": "Did not practice",
+      "practice": "Limited",
       "category": "practice-report",
       "gamePlayed": false,
       "snapShare": 0.74,
       "starter": true,
-      "priority": 280
+      "priority": 281
     },
     {
       "playerId": "00-0031411",
@@ -5540,12 +5596,12 @@
       "position": "LB",
       "status": null,
       "injury": "Shoulder",
-      "practice": "Limited",
+      "practice": "Full",
       "category": "practice-report",
       "gamePlayed": false,
       "snapShare": 0.64,
       "starter": true,
-      "priority": 281
+      "priority": 282
     },
     {
       "playerId": "00-0039047",
@@ -5582,40 +5638,12 @@
       "position": "LB",
       "status": null,
       "injury": "Knee",
-      "practice": "Limited",
+      "practice": "Full",
       "category": "practice-report",
       "gamePlayed": false,
       "snapShare": 1.0,
       "starter": true,
-      "priority": 281
-    },
-    {
-      "playerId": "00-0041512",
-      "player": "Jadarian Price",
-      "team": "SEA",
-      "position": "RB",
-      "status": null,
-      "injury": "Knee",
-      "practice": "Did not practice",
-      "category": "practice-report",
-      "gamePlayed": false,
-      "snapShare": 0.36,
-      "starter": false,
-      "priority": 380
-    },
-    {
-      "playerId": "00-0032387",
-      "player": "Jarran Reed",
-      "team": "SEA",
-      "position": "DT",
-      "status": null,
-      "injury": "Toe",
-      "practice": "Did not practice",
-      "category": "practice-report",
-      "gamePlayed": false,
-      "snapShare": 0.48,
-      "starter": false,
-      "priority": 380
+      "priority": 282
     },
     {
       "playerId": "00-0038543",
@@ -5638,12 +5666,12 @@
       "position": "DT",
       "status": null,
       "injury": "Stinger",
-      "practice": "Limited",
+      "practice": "Full",
       "category": "practice-report",
       "gamePlayed": false,
       "snapShare": 0.7,
       "starter": true,
-      "priority": 281
+      "priority": 282
     },
     {
       "playerId": "00-0034342",
@@ -5694,12 +5722,12 @@
       "position": "LB",
       "status": null,
       "injury": "Ankle",
-      "practice": "Limited",
+      "practice": "Full",
       "category": "practice-report",
       "gamePlayed": false,
       "snapShare": 0.49,
       "starter": false,
-      "priority": 381
+      "priority": 382
     },
     {
       "playerId": "00-0039165",
