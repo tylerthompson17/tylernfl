@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "throughWeek": 13,
-  "updated": "2026-12-07T00:39:50Z",
+  "updated": "2026-12-07T04:20:21Z",
   "teams": [
     {
       "team": "BUF",
@@ -112,6 +112,33 @@
       "conferenceTiebreak": null
     },
     {
+      "team": "PIT",
+      "conference": "AFC",
+      "division": "AFC North",
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "pct": 0.667,
+      "pointsFor": 254,
+      "pointsAgainst": 216,
+      "diff": 38,
+      "divisionRecord": [
+        2,
+        2,
+        0
+      ],
+      "conferenceRecord": [
+        5,
+        3,
+        0
+      ],
+      "streak": "W2",
+      "divisionRank": 1,
+      "conferenceRank": 4,
+      "divisionTiebreak": "common_games",
+      "conferenceTiebreak": null
+    },
+    {
       "team": "CIN",
       "conference": "AFC",
       "division": "AFC North",
@@ -133,36 +160,9 @@
         0
       ],
       "streak": "L1",
-      "divisionRank": 1,
-      "conferenceRank": 4,
-      "divisionTiebreak": null,
-      "conferenceTiebreak": null
-    },
-    {
-      "team": "PIT",
-      "conference": "AFC",
-      "division": "AFC North",
-      "wins": 7,
-      "losses": 4,
-      "ties": 0,
-      "pct": 0.636,
-      "pointsFor": 241,
-      "pointsAgainst": 206,
-      "diff": 35,
-      "divisionRecord": [
-        2,
-        2,
-        0
-      ],
-      "conferenceRecord": [
-        4,
-        3,
-        0
-      ],
-      "streak": "W1",
       "divisionRank": 2,
       "conferenceRank": 6,
-      "divisionTiebreak": null,
+      "divisionTiebreak": "common_games",
       "conferenceTiebreak": null
     },
     {
@@ -244,19 +244,19 @@
       "divisionRank": 1,
       "conferenceRank": 3,
       "divisionTiebreak": null,
-      "conferenceTiebreak": "head_to_head_sweep"
+      "conferenceTiebreak": "conference_record"
     },
     {
       "team": "HOU",
       "conference": "AFC",
       "division": "AFC South",
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pct": 0.455,
-      "pointsFor": 285,
-      "pointsAgainst": 245,
-      "diff": 40,
+      "pct": 0.417,
+      "pointsFor": 295,
+      "pointsAgainst": 258,
+      "diff": 37,
       "divisionRecord": [
         3,
         1,
@@ -264,14 +264,14 @@
       ],
       "conferenceRecord": [
         5,
-        4,
+        5,
         0
       ],
-      "streak": "W2",
+      "streak": "L1",
       "divisionRank": 2,
       "conferenceRank": 9,
       "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "conferenceTiebreak": "strength_of_victory"
     },
     {
       "team": "IND",
