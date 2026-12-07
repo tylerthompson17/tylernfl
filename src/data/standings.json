@@ -1,30 +1,30 @@
 {
   "season": 2026,
   "throughWeek": 13,
-  "updated": "2026-12-07T00:20:50Z",
+  "updated": "2026-12-07T00:39:50Z",
   "teams": [
     {
       "team": "BUF",
       "conference": "AFC",
       "division": "AFC East",
       "wins": 10,
-      "losses": 1,
+      "losses": 2,
       "ties": 0,
-      "pct": 0.909,
-      "pointsFor": 326,
-      "pointsAgainst": 218,
-      "diff": 108,
+      "pct": 0.833,
+      "pointsFor": 350,
+      "pointsAgainst": 244,
+      "diff": 106,
       "divisionRecord": [
         2,
-        1,
+        2,
         0
       ],
       "conferenceRecord": [
         7,
-        1,
+        2,
         0
       ],
-      "streak": "W7",
+      "streak": "L1",
       "divisionRank": 1,
       "conferenceRank": 1,
       "divisionTiebreak": null,
@@ -34,28 +34,28 @@
       "team": "NE",
       "conference": "AFC",
       "division": "AFC East",
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "pct": 0.545,
-      "pointsFor": 256,
-      "pointsAgainst": 252,
-      "diff": 4,
+      "pct": 0.583,
+      "pointsFor": 282,
+      "pointsAgainst": 276,
+      "diff": 6,
       "divisionRecord": [
-        3,
+        4,
         0,
         0
       ],
       "conferenceRecord": [
-        6,
+        7,
         1,
         0
       ],
-      "streak": "W1",
+      "streak": "W2",
       "divisionRank": 2,
-      "conferenceRank": 8,
+      "conferenceRank": 7,
       "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "conferenceTiebreak": "conference_record"
     },
     {
       "team": "NYJ",
@@ -188,7 +188,7 @@
       ],
       "streak": "W1",
       "divisionRank": 3,
-      "conferenceRank": 7,
+      "conferenceRank": 8,
       "divisionTiebreak": null,
       "conferenceTiebreak": null
     },
@@ -594,35 +594,35 @@
       "streak": "W1",
       "divisionRank": 2,
       "conferenceRank": 5,
-      "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "divisionTiebreak": "head_to_head",
+      "conferenceTiebreak": "division_order"
     },
     {
       "team": "MIN",
       "conference": "NFC",
       "division": "NFC North",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0,
-      "pct": 0.727,
-      "pointsFor": 214,
-      "pointsAgainst": 175,
-      "diff": 39,
+      "pct": 0.75,
+      "pointsFor": 244,
+      "pointsAgainst": 192,
+      "diff": 52,
       "divisionRecord": [
         3,
         1,
         0
       ],
       "conferenceRecord": [
-        6,
+        7,
         2,
         0
       ],
-      "streak": "W1",
+      "streak": "W2",
       "divisionRank": 3,
       "conferenceRank": 6,
-      "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "divisionTiebreak": "head_to_head",
+      "conferenceTiebreak": "division_order"
     },
     {
       "team": "GB",
@@ -656,12 +656,12 @@
       "conference": "NFC",
       "division": "NFC South",
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pct": 0.545,
-      "pointsFor": 292,
-      "pointsAgainst": 289,
-      "diff": 3,
+      "pct": 0.5,
+      "pointsFor": 309,
+      "pointsAgainst": 319,
+      "diff": -10,
       "divisionRecord": [
         3,
         1,
@@ -669,10 +669,10 @@
       ],
       "conferenceRecord": [
         5,
-        3,
+        4,
         0
       ],
-      "streak": "W3",
+      "streak": "L1",
       "divisionRank": 1,
       "conferenceRank": 4,
       "divisionTiebreak": null,
