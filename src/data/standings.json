@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "throughWeek": 13,
-  "updated": "2026-12-06T21:32:01Z",
+  "updated": "2026-12-07T00:11:51Z",
   "teams": [
     {
       "team": "BUF",
@@ -89,12 +89,12 @@
       "conference": "AFC",
       "division": "AFC East",
       "wins": 1,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "pct": 0.091,
-      "pointsFor": 169,
-      "pointsAgainst": 273,
-      "diff": -104,
+      "pct": 0.083,
+      "pointsFor": 179,
+      "pointsAgainst": 314,
+      "diff": -135,
       "divisionRecord": [
         1,
         3,
@@ -102,12 +102,12 @@
       ],
       "conferenceRecord": [
         1,
-        7,
+        8,
         0
       ],
-      "streak": "L5",
+      "streak": "L6",
       "divisionRank": 4,
-      "conferenceRank": 15,
+      "conferenceRank": 16,
       "divisionTiebreak": null,
       "conferenceTiebreak": null
     },
@@ -328,6 +328,33 @@
       "conferenceTiebreak": null
     },
     {
+      "team": "DEN",
+      "conference": "AFC",
+      "division": "AFC West",
+      "wins": 9,
+      "losses": 3,
+      "ties": 0,
+      "pct": 0.75,
+      "pointsFor": 282,
+      "pointsAgainst": 247,
+      "diff": 35,
+      "divisionRecord": [
+        3,
+        1,
+        0
+      ],
+      "conferenceRecord": [
+        5,
+        2,
+        0
+      ],
+      "streak": "W1",
+      "divisionRank": 1,
+      "conferenceRank": 2,
+      "divisionTiebreak": "common_games",
+      "conferenceTiebreak": null
+    },
+    {
       "team": "KC",
       "conference": "AFC",
       "division": "AFC West",
@@ -349,36 +376,9 @@
         0
       ],
       "streak": "W1",
-      "divisionRank": 1,
-      "conferenceRank": 2,
-      "divisionTiebreak": null,
-      "conferenceTiebreak": null
-    },
-    {
-      "team": "DEN",
-      "conference": "AFC",
-      "division": "AFC West",
-      "wins": 8,
-      "losses": 3,
-      "ties": 0,
-      "pct": 0.727,
-      "pointsFor": 241,
-      "pointsAgainst": 237,
-      "diff": 4,
-      "divisionRecord": [
-        3,
-        1,
-        0
-      ],
-      "conferenceRecord": [
-        4,
-        2,
-        0
-      ],
-      "streak": "L1",
       "divisionRank": 2,
       "conferenceRank": 5,
-      "divisionTiebreak": null,
+      "divisionTiebreak": "common_games",
       "conferenceTiebreak": null
     },
     {
@@ -431,9 +431,9 @@
       ],
       "streak": "L3",
       "divisionRank": 4,
-      "conferenceRank": 16,
+      "conferenceRank": 15,
       "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "conferenceTiebreak": "conference_record"
     },
     {
       "team": "NYG",
