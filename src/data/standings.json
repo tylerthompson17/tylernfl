@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "throughWeek": 13,
-  "updated": "2026-12-07T00:11:51Z",
+  "updated": "2026-12-07T00:20:50Z",
   "teams": [
     {
       "team": "BUF",
@@ -521,12 +521,12 @@
       "conference": "NFC",
       "division": "NFC East",
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pct": 0.364,
-      "pointsFor": 206,
-      "pointsAgainst": 275,
-      "diff": -69,
+      "pct": 0.333,
+      "pointsFor": 244,
+      "pointsAgainst": 314,
+      "diff": -70,
       "divisionRecord": [
         2,
         3,
@@ -534,12 +534,12 @@
       ],
       "conferenceRecord": [
         2,
-        6,
+        7,
         0
       ],
-      "streak": "W2",
+      "streak": "L1",
       "divisionRank": 4,
-      "conferenceRank": 12,
+      "conferenceRank": 13,
       "divisionTiebreak": null,
       "conferenceTiebreak": null
     },
@@ -701,9 +701,9 @@
       ],
       "streak": "W1",
       "divisionRank": 2,
-      "conferenceRank": 13,
+      "conferenceRank": 12,
       "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "conferenceTiebreak": "conference_record"
     },
     {
       "team": "ATL",
@@ -728,9 +728,9 @@
       ],
       "streak": "L5",
       "divisionRank": 3,
-      "conferenceRank": 14,
+      "conferenceRank": 15,
       "divisionTiebreak": "head_to_head",
-      "conferenceTiebreak": "conference_record"
+      "conferenceTiebreak": "division_order"
     },
     {
       "team": "NO",
@@ -757,7 +757,7 @@
       "divisionRank": 4,
       "conferenceRank": 16,
       "divisionTiebreak": "head_to_head",
-      "conferenceTiebreak": null
+      "conferenceTiebreak": "division_order"
     },
     {
       "team": "SF",
@@ -844,28 +844,28 @@
       "team": "ARI",
       "conference": "NFC",
       "division": "NFC West",
-      "wins": 3,
+      "wins": 4,
       "losses": 9,
       "ties": 0,
-      "pct": 0.25,
-      "pointsFor": 208,
-      "pointsAgainst": 350,
-      "diff": -142,
+      "pct": 0.308,
+      "pointsFor": 247,
+      "pointsAgainst": 388,
+      "diff": -141,
       "divisionRecord": [
         1,
         4,
         0
       ],
       "conferenceRecord": [
-        2,
+        3,
         7,
         0
       ],
-      "streak": "L4",
+      "streak": "W1",
       "divisionRank": 4,
-      "conferenceRank": 15,
+      "conferenceRank": 14,
       "divisionTiebreak": null,
-      "conferenceTiebreak": "conference_record"
+      "conferenceTiebreak": null
     }
   ]
 }
