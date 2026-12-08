@@ -3,7 +3,7 @@
   "week": 13,
   "movesWeek": 13,
   "comparedToWeek": 12,
-  "updated": "2026-12-08T04:15:28Z",
+  "updated": "2026-12-08T21:37:48Z",
   "categories": [
     {
       "key": "game-status",
@@ -154,6 +154,48 @@
       "snapShare": null,
       "starter": false,
       "priority": 130
+    },
+    {
+      "playerId": "00-0040880",
+      "player": "LT Overton",
+      "position": "DT",
+      "team": "DAL",
+      "fromTeam": null,
+      "type": "status",
+      "practiceSquad": false,
+      "note": "Placed on reserve list",
+      "category": "reserve",
+      "snapShare": 0.28,
+      "starter": false,
+      "priority": 110
+    },
+    {
+      "playerId": "00-0041537",
+      "player": "Malachi Lawrence",
+      "position": "OLB",
+      "team": "DAL",
+      "fromTeam": null,
+      "type": "status",
+      "practiceSquad": false,
+      "note": "Activated from reserve list",
+      "category": "activated",
+      "snapShare": 0.4,
+      "starter": false,
+      "priority": 130
+    },
+    {
+      "playerId": "00-0038731",
+      "player": "TJ Bass",
+      "position": "G",
+      "team": "DAL",
+      "fromTeam": null,
+      "type": "status",
+      "practiceSquad": false,
+      "note": "Placed on reserve list",
+      "category": "reserve",
+      "snapShare": 0.33,
+      "starter": false,
+      "priority": 110
     },
     {
       "playerId": "00-0040730",
@@ -604,6 +646,20 @@
       "priority": 120
     },
     {
+      "playerId": "00-0034272",
+      "player": "Marquez Valdes-Scantling",
+      "position": "WR",
+      "team": "DAL",
+      "fromTeam": "PIT",
+      "type": "joined",
+      "practiceSquad": false,
+      "note": "Joined from PIT",
+      "category": "team-change",
+      "snapShare": 0.5,
+      "starter": false,
+      "priority": 120
+    },
+    {
       "playerId": "00-0036741",
       "player": "Jack Stoll",
       "position": "TE",
@@ -628,6 +684,20 @@
       "note": "Joined from DAL",
       "category": "team-change",
       "snapShare": 0.27,
+      "starter": false,
+      "priority": 120
+    },
+    {
+      "playerId": "00-0035757",
+      "player": "Jacob Bobenmoyer",
+      "position": "LS",
+      "team": "SEA",
+      "fromTeam": "IND",
+      "type": "joined",
+      "practiceSquad": false,
+      "note": "Joined from IND",
+      "category": "team-change",
+      "snapShare": 0.0,
       "starter": false,
       "priority": 120
     },
@@ -856,20 +926,6 @@
       "priority": 150
     },
     {
-      "playerId": "00-0034272",
-      "player": "Marquez Valdes-Scantling",
-      "position": "WR",
-      "team": "DAL",
-      "fromTeam": "PIT",
-      "type": "joined",
-      "practiceSquad": true,
-      "note": "Joined practice squad from PIT",
-      "category": "practice-squad",
-      "snapShare": 0.51,
-      "starter": true,
-      "priority": 270
-    },
-    {
       "playerId": "00-0036859",
       "player": "Jimmy Morrissey",
       "position": "C",
@@ -950,20 +1006,6 @@
       "note": "Joined practice squad from TEN",
       "category": "practice-squad",
       "snapShare": null,
-      "starter": false,
-      "priority": 370
-    },
-    {
-      "playerId": "00-0035757",
-      "player": "Jacob Bobenmoyer",
-      "position": "LS",
-      "team": "SEA",
-      "fromTeam": "IND",
-      "type": "joined",
-      "practiceSquad": true,
-      "note": "Joined practice squad from IND",
-      "category": "practice-squad",
-      "snapShare": 0.0,
       "starter": false,
       "priority": 370
     },
@@ -2925,7 +2967,7 @@
       "practice": "Limited",
       "category": "game-status",
       "gamePlayed": true,
-      "snapShare": 0.93,
+      "snapShare": 0.91,
       "starter": true,
       "priority": 202
     },
@@ -4423,7 +4465,7 @@
       "practice": "Full",
       "category": "practice-report",
       "gamePlayed": true,
-      "snapShare": 0.09,
+      "snapShare": 0.12,
       "starter": false,
       "priority": 382
     },
@@ -4465,7 +4507,7 @@
       "practice": "Full",
       "category": "practice-report",
       "gamePlayed": true,
-      "snapShare": 0.58,
+      "snapShare": 0.56,
       "starter": true,
       "priority": 282
     },
@@ -4479,7 +4521,7 @@
       "practice": "Full",
       "category": "practice-report",
       "gamePlayed": true,
-      "snapShare": 0.59,
+      "snapShare": 0.6,
       "starter": true,
       "priority": 282
     },
@@ -5823,7 +5865,7 @@
       "practice": "Limited",
       "category": "practice-report",
       "gamePlayed": true,
-      "snapShare": 0.74,
+      "snapShare": 0.72,
       "starter": true,
       "priority": 281
     },
@@ -5837,7 +5879,7 @@
       "practice": "Full",
       "category": "practice-report",
       "gamePlayed": true,
-      "snapShare": 0.64,
+      "snapShare": 0.62,
       "starter": true,
       "priority": 282
     },
@@ -5851,7 +5893,7 @@
       "practice": "Full",
       "category": "practice-report",
       "gamePlayed": true,
-      "snapShare": 0.53,
+      "snapShare": 0.51,
       "starter": true,
       "priority": 282
     },
@@ -5865,7 +5907,7 @@
       "practice": "Full",
       "category": "practice-report",
       "gamePlayed": true,
-      "snapShare": 0.8,
+      "snapShare": 0.76,
       "starter": true,
       "priority": 282
     },
@@ -5879,7 +5921,7 @@
       "practice": "Full",
       "category": "practice-report",
       "gamePlayed": true,
-      "snapShare": 1.0,
+      "snapShare": 0.98,
       "starter": true,
       "priority": 282
     },
@@ -5893,7 +5935,7 @@
       "practice": "Full",
       "category": "practice-report",
       "gamePlayed": true,
-      "snapShare": 0.86,
+      "snapShare": 0.83,
       "starter": true,
       "priority": 282
     },
@@ -5907,7 +5949,7 @@
       "practice": "Full",
       "category": "practice-report",
       "gamePlayed": true,
-      "snapShare": 0.7,
+      "snapShare": 0.69,
       "starter": true,
       "priority": 282
     },
@@ -5935,7 +5977,7 @@
       "practice": "Full",
       "category": "practice-report",
       "gamePlayed": true,
-      "snapShare": 0.28,
+      "snapShare": 0.29,
       "starter": false,
       "priority": 382
     },
