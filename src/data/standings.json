@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "throughWeek": 13,
-  "updated": "2026-12-07T04:20:21Z",
+  "updated": "2026-12-08T04:15:28Z",
   "teams": [
     {
       "team": "BUF",
@@ -494,12 +494,12 @@
       "conference": "NFC",
       "division": "NFC East",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "pct": 0.417,
-      "pointsFor": 375,
-      "pointsAgainst": 351,
-      "diff": 24,
+      "pct": 0.385,
+      "pointsFor": 385,
+      "pointsAgainst": 387,
+      "diff": -2,
       "divisionRecord": [
         2,
         2,
@@ -507,10 +507,10 @@
       ],
       "conferenceRecord": [
         2,
-        6,
+        7,
         0
       ],
-      "streak": "L1",
+      "streak": "L2",
       "divisionRank": 3,
       "conferenceRank": 11,
       "divisionTiebreak": null,
@@ -647,9 +647,9 @@
       ],
       "streak": "W1",
       "divisionRank": 4,
-      "conferenceRank": 8,
+      "conferenceRank": 7,
       "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "conferenceTiebreak": "conference_record"
     },
     {
       "team": "CAR",
@@ -787,6 +787,33 @@
       "conferenceTiebreak": null
     },
     {
+      "team": "SEA",
+      "conference": "NFC",
+      "division": "NFC West",
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "pct": 0.583,
+      "pointsFor": 276,
+      "pointsAgainst": 205,
+      "diff": 71,
+      "divisionRecord": [
+        2,
+        2,
+        0
+      ],
+      "conferenceRecord": [
+        3,
+        4,
+        0
+      ],
+      "streak": "W1",
+      "divisionRank": 2,
+      "conferenceRank": 8,
+      "divisionTiebreak": "division_record",
+      "conferenceTiebreak": "division_order"
+    },
+    {
       "team": "LAR",
       "conference": "NFC",
       "division": "NFC West",
@@ -808,37 +835,10 @@
         0
       ],
       "streak": "L1",
-      "divisionRank": 2,
-      "conferenceRank": 7,
-      "divisionTiebreak": null,
-      "conferenceTiebreak": "head_to_head_sweep"
-    },
-    {
-      "team": "SEA",
-      "conference": "NFC",
-      "division": "NFC West",
-      "wins": 6,
-      "losses": 5,
-      "ties": 0,
-      "pct": 0.545,
-      "pointsFor": 240,
-      "pointsAgainst": 195,
-      "diff": 45,
-      "divisionRecord": [
-        2,
-        2,
-        0
-      ],
-      "conferenceRecord": [
-        2,
-        4,
-        0
-      ],
-      "streak": "L1",
       "divisionRank": 3,
       "conferenceRank": 9,
-      "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "divisionTiebreak": "division_record",
+      "conferenceTiebreak": "division_order"
     },
     {
       "team": "ARI",
