@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "team": "IND",
-  "week": 12,
-  "updated": "2026-12-01T13:00:23Z",
+  "week": 14,
+  "updated": "2026-12-10T00:24:44Z",
   "groups": [
     {
       "key": "offense",
@@ -70,8 +70,8 @@
       "number": 20,
       "position": "RB",
       "group": "offense",
-      "status": "INA",
-      "statusLabel": "Inactive",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 73,
       "weight": 223,
       "age": 25,
@@ -109,25 +109,10 @@
       "college": "Wisconsin"
     },
     {
-      "gsisId": "00-0041277",
-      "name": "Davon Booth",
-      "slug": "davon-booth",
-      "number": 36,
-      "position": "RB",
-      "group": "offense",
-      "status": "ACT",
-      "statusLabel": "Active",
-      "heightInches": 70,
-      "weight": 192,
-      "age": 24,
-      "experience": 0,
-      "college": "Mississippi State; Utah State"
-    },
-    {
       "gsisId": "00-0038396",
       "name": "Eric Gray",
       "slug": "eric-gray",
-      "number": 38,
+      "number": 31,
       "position": "RB",
       "group": "offense",
       "status": "DEV",
@@ -137,6 +122,21 @@
       "age": 27,
       "experience": 3,
       "college": "Oklahoma; Tennessee"
+    },
+    {
+      "gsisId": "00-0041277",
+      "name": "Davon Booth",
+      "slug": "davon-booth",
+      "number": 36,
+      "position": "RB",
+      "group": "offense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 70,
+      "weight": 192,
+      "age": 24,
+      "experience": 0,
+      "college": "Mississippi State; Utah State"
     },
     {
       "gsisId": "00-0035045",
@@ -184,6 +184,21 @@
       "college": "Southern Mississippi"
     },
     {
+      "gsisId": "00-0037098",
+      "name": "Samori Toure",
+      "slug": "samori-toure",
+      "number": 10,
+      "position": "WR",
+      "group": "offense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 73,
+      "weight": 190,
+      "age": 28,
+      "experience": 4,
+      "college": "Nebraska"
+    },
+    {
       "gsisId": "00-0035140",
       "name": "Mecole Hardman",
       "slug": "mecole-hardman",
@@ -197,21 +212,6 @@
       "age": 28,
       "experience": 7,
       "college": "Georgia"
-    },
-    {
-      "gsisId": "00-0036182",
-      "name": "Nick Westbrook-Ikhine",
-      "slug": "nick-westbrook-ikhine",
-      "number": 12,
-      "position": "WR",
-      "group": "offense",
-      "status": "ACT",
-      "statusLabel": "Active",
-      "heightInches": 74,
-      "weight": 211,
-      "age": 29,
-      "experience": 6,
-      "college": "Indiana"
     },
     {
       "gsisId": "00-0032951",
@@ -259,21 +259,6 @@
       "college": "Malone"
     },
     {
-      "gsisId": "00-0037098",
-      "name": "Samori Toure",
-      "slug": "samori-toure",
-      "number": 46,
-      "position": "WR",
-      "group": "offense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 73,
-      "weight": 190,
-      "age": 28,
-      "experience": 4,
-      "college": "Nebraska"
-    },
-    {
       "gsisId": "00-0041132",
       "name": "Deion Burks",
       "slug": "deion-burks",
@@ -302,21 +287,6 @@
       "age": 25,
       "experience": 0,
       "college": "Notre Dame; Northern Arizona"
-    },
-    {
-      "gsisId": "00-0036232",
-      "name": "Harrison Bryant",
-      "slug": "harrison-bryant",
-      "number": 46,
-      "position": "TE",
-      "group": "offense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 77,
-      "weight": 240,
-      "age": 28,
-      "experience": 6,
-      "college": "Florida Atlantic"
     },
     {
       "gsisId": "00-0033439",
@@ -364,6 +334,21 @@
       "college": "Virginia Commonwealth Univ."
     },
     {
+      "gsisId": "00-0036232",
+      "name": "Harrison Bryant",
+      "slug": "harrison-bryant",
+      "number": 83,
+      "position": "TE",
+      "group": "offense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 77,
+      "weight": 240,
+      "age": 28,
+      "experience": 6,
+      "college": "Florida Atlantic"
+    },
+    {
       "gsisId": "00-0040128",
       "name": "Tyler Warren",
       "slug": "tyler-warren",
@@ -400,8 +385,8 @@
       "number": 86,
       "position": "TE",
       "group": "offense",
-      "status": "INA",
-      "statusLabel": "Inactive",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 76,
       "weight": 239,
       "age": 27,
@@ -439,14 +424,29 @@
       "college": "Oklahoma; Tennessee"
     },
     {
+      "gsisId": "00-0040539",
+      "name": "Easton Kilty",
+      "slug": "easton-kilty",
+      "number": 73,
+      "position": "T",
+      "group": "offense",
+      "status": "ACT",
+      "statusLabel": "Active",
+      "heightInches": 78,
+      "weight": 307,
+      "age": 24,
+      "experience": 1,
+      "college": "Kansas State; North Dakota"
+    },
+    {
       "gsisId": "00-0040163",
       "name": "Jalen Travis",
       "slug": "jalen-travis",
       "number": 75,
       "position": "T",
       "group": "offense",
-      "status": "INA",
-      "statusLabel": "Inactive",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 80,
       "weight": 339,
       "age": 24,
@@ -805,8 +805,8 @@
       "number": 94,
       "position": "DT",
       "group": "defense",
-      "status": "INA",
-      "statusLabel": "Inactive",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 78,
       "weight": 295,
       "age": 30,
@@ -955,8 +955,8 @@
       "number": 7,
       "position": "CB",
       "group": "defense",
-      "status": "INA",
-      "statusLabel": "Inactive",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 73,
       "weight": 195,
       "age": 30,
@@ -992,6 +992,21 @@
       "age": 27,
       "experience": 4,
       "college": "Nebraska"
+    },
+    {
+      "gsisId": "00-0041320",
+      "name": "Kenneth Harris",
+      "slug": "kenneth-harris",
+      "number": 33,
+      "position": "CB",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 72,
+      "weight": 195,
+      "age": 24,
+      "experience": 0,
+      "college": "Oklahoma State"
     },
     {
       "gsisId": "00-0040928",
@@ -1037,21 +1052,6 @@
       "age": 26,
       "experience": 2,
       "college": "Georgia Southern; Northwestern State (LA)"
-    },
-    {
-      "gsisId": "00-0038966",
-      "name": "Natrone Brooks",
-      "slug": "natrone-brooks",
-      "number": 40,
-      "position": "CB",
-      "group": "defense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 71,
-      "weight": 176,
-      "age": 26,
-      "experience": 3,
-      "college": "Southern Mississippi"
     },
     {
       "gsisId": "00-0038585",
@@ -1109,7 +1109,7 @@
       "statusLabel": "Practice squad",
       "heightInches": 70,
       "weight": 205,
-      "age": 23,
+      "age": 24,
       "experience": 1,
       "college": "Mississippi"
     },
@@ -1199,7 +1199,7 @@
       "statusLabel": "Active",
       "heightInches": 74,
       "weight": 238,
-      "age": 33,
+      "age": 34,
       "experience": 10,
       "college": "William & Mary"
     }
