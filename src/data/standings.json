@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "throughWeek": 13,
-  "updated": "2026-12-08T04:15:28Z",
+  "throughWeek": 14,
+  "updated": "2026-12-11T04:28:45Z",
   "teams": [
     {
       "team": "BUF",
@@ -35,12 +35,12 @@
       "conference": "AFC",
       "division": "AFC East",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pct": 0.583,
-      "pointsFor": 282,
-      "pointsAgainst": 276,
-      "diff": 6,
+      "pct": 0.538,
+      "pointsFor": 291,
+      "pointsAgainst": 286,
+      "diff": 5,
       "divisionRecord": [
         4,
         0,
@@ -51,11 +51,11 @@
         1,
         0
       ],
-      "streak": "W2",
+      "streak": "L1",
       "divisionRank": 2,
-      "conferenceRank": 7,
+      "conferenceRank": 8,
       "divisionTiebreak": null,
-      "conferenceTiebreak": "conference_record"
+      "conferenceTiebreak": null
     },
     {
       "team": "NYJ",
@@ -188,7 +188,7 @@
       ],
       "streak": "W1",
       "divisionRank": 3,
-      "conferenceRank": 8,
+      "conferenceRank": 7,
       "divisionTiebreak": null,
       "conferenceTiebreak": null
     },
@@ -571,6 +571,33 @@
       "conferenceTiebreak": null
     },
     {
+      "team": "MIN",
+      "conference": "NFC",
+      "division": "NFC North",
+      "wins": 10,
+      "losses": 3,
+      "ties": 0,
+      "pct": 0.769,
+      "pointsFor": 254,
+      "pointsAgainst": 201,
+      "diff": 53,
+      "divisionRecord": [
+        3,
+        1,
+        0
+      ],
+      "conferenceRecord": [
+        7,
+        2,
+        0
+      ],
+      "streak": "W3",
+      "divisionRank": 2,
+      "conferenceRank": 5,
+      "divisionTiebreak": null,
+      "conferenceTiebreak": null
+    },
+    {
       "team": "DET",
       "conference": "NFC",
       "division": "NFC North",
@@ -592,37 +619,10 @@
         0
       ],
       "streak": "W1",
-      "divisionRank": 2,
-      "conferenceRank": 5,
-      "divisionTiebreak": "head_to_head",
-      "conferenceTiebreak": "division_order"
-    },
-    {
-      "team": "MIN",
-      "conference": "NFC",
-      "division": "NFC North",
-      "wins": 9,
-      "losses": 3,
-      "ties": 0,
-      "pct": 0.75,
-      "pointsFor": 244,
-      "pointsAgainst": 192,
-      "diff": 52,
-      "divisionRecord": [
-        3,
-        1,
-        0
-      ],
-      "conferenceRecord": [
-        7,
-        2,
-        0
-      ],
-      "streak": "W2",
       "divisionRank": 3,
       "conferenceRank": 6,
-      "divisionTiebreak": "head_to_head",
-      "conferenceTiebreak": "division_order"
+      "divisionTiebreak": null,
+      "conferenceTiebreak": null
     },
     {
       "team": "GB",
