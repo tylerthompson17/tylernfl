@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "SF",
   "week": 14,
-  "updated": "2026-12-10T00:24:44Z",
+  "updated": "2026-12-12T02:56:18Z",
   "groups": [
     {
       "key": "offense",
@@ -310,8 +310,8 @@
       "number": 84,
       "position": "WR",
       "group": "offense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 70,
       "weight": 183,
       "age": 33,
@@ -820,8 +820,8 @@
       "number": 90,
       "position": "DT",
       "group": "defense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 73,
       "weight": 316,
       "age": 24,
@@ -904,6 +904,21 @@
       "college": "Oregon"
     },
     {
+      "gsisId": "00-0037585",
+      "name": "Timmy Horne",
+      "slug": "timmy-horne",
+      "number": 94,
+      "position": "NT",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 76,
+      "weight": 312,
+      "age": 29,
+      "experience": 4,
+      "college": "Kansas State"
+    },
+    {
       "gsisId": "00-0040135",
       "name": "Nick Martin",
       "slug": "nick-martin",
@@ -977,6 +992,21 @@
       "age": 29,
       "experience": 7,
       "college": "Arkansas"
+    },
+    {
+      "gsisId": "00-0036511",
+      "name": "Milo Eifler",
+      "slug": "milo-eifler",
+      "number": 45,
+      "position": "ILB",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 74,
+      "weight": 225,
+      "age": 28,
+      "experience": 5,
+      "college": "Illinois"
     },
     {
       "gsisId": "00-0038648",
@@ -1127,21 +1157,6 @@
       "age": 23,
       "experience": 0,
       "college": "Washington; Arizona"
-    },
-    {
-      "gsisId": "00-0039333",
-      "name": "Brandon Codrington",
-      "slug": "brandon-codrington",
-      "number": 40,
-      "position": "CB",
-      "group": "defense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 69,
-      "weight": 185,
-      "age": 26,
-      "experience": 2,
-      "college": "North Carolina Central"
     },
     {
       "gsisId": "00-0039360",

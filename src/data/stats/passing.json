@@ -2,7 +2,7 @@
   "key": "passing",
   "label": "Passing",
   "season": 2026,
-  "throughWeek": 13,
+  "throughWeek": 14,
   "primary": "passing_yards",
   "qualifier": {
     "column": "attempts",
@@ -95,6 +95,26 @@
   "rows": [
     {
       "rank": 1,
+      "playerId": "00-0029604",
+      "player": "Kirk Cousins",
+      "team": "MIN",
+      "position": "QB",
+      "teamGames": 13,
+      "qualified": true,
+      "values": {
+        "games": 14,
+        "completions": 320,
+        "attempts": 493,
+        "passing_yards": 3616,
+        "passing_tds": 25,
+        "passing_interceptions": 14,
+        "sacks_suffered": 20,
+        "cmp_pct": 0.649,
+        "pass_ypa": 7.3
+      }
+    },
+    {
+      "rank": 2,
       "playerId": "00-0036442",
       "player": "Joe Burrow",
       "team": "CIN",
@@ -114,7 +134,7 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 3,
       "playerId": "00-0033077",
       "player": "Dak Prescott",
       "team": "DAL",
@@ -134,7 +154,7 @@
       }
     },
     {
-      "rank": 3,
+      "rank": 4,
       "playerId": "00-0036264",
       "player": "Jordan Love",
       "team": "GB",
@@ -151,26 +171,6 @@
         "sacks_suffered": 28,
         "cmp_pct": 0.626,
         "pass_ypa": 7.9
-      }
-    },
-    {
-      "rank": 4,
-      "playerId": "00-0029604",
-      "player": "Kirk Cousins",
-      "team": "MIN",
-      "position": "QB",
-      "teamGames": 12,
-      "qualified": true,
-      "values": {
-        "games": 13,
-        "completions": 296,
-        "attempts": 455,
-        "passing_yards": 3350,
-        "passing_tds": 25,
-        "passing_interceptions": 12,
-        "sacks_suffered": 18,
-        "cmp_pct": 0.651,
-        "pass_ypa": 7.4
       }
     },
     {
@@ -459,7 +459,7 @@
       "player": "Drake Maye",
       "team": "NE",
       "position": "QB",
-      "teamGames": 12,
+      "teamGames": 13,
       "qualified": true,
       "values": {
         "games": 10,
@@ -699,7 +699,7 @@
       "player": "Kyler Murray",
       "team": "MIN",
       "position": "QB",
-      "teamGames": 12,
+      "teamGames": 13,
       "qualified": false,
       "values": {
         "games": 6,
@@ -795,6 +795,26 @@
     },
     {
       "rank": 36,
+      "playerId": "00-0038476",
+      "player": "Tommy DeVito",
+      "team": "NE",
+      "position": "QB",
+      "teamGames": 13,
+      "qualified": false,
+      "values": {
+        "games": 6,
+        "completions": 68,
+        "attempts": 112,
+        "passing_yards": 748,
+        "passing_tds": 5,
+        "passing_interceptions": 4,
+        "sacks_suffered": 15,
+        "cmp_pct": 0.607,
+        "pass_ypa": 6.7
+      }
+    },
+    {
+      "rank": 37,
       "playerId": "00-0035993",
       "player": "Tyler Huntley",
       "team": "BAL",
@@ -814,7 +834,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 38,
       "playerId": "00-0040014",
       "player": "Kyle McCord",
       "team": "MIA",
@@ -834,7 +854,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 39,
       "playerId": "00-0038400",
       "player": "Tanner McKee",
       "team": "PHI",
@@ -854,7 +874,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 40,
       "playerId": "00-0041562",
       "player": "Fernando Mendoza",
       "team": "LV",
@@ -871,26 +891,6 @@
         "sacks_suffered": 17,
         "cmp_pct": 0.584,
         "pass_ypa": 7.1
-      }
-    },
-    {
-      "rank": 40,
-      "playerId": "00-0038476",
-      "player": "Tommy DeVito",
-      "team": "NE",
-      "position": "QB",
-      "teamGames": 12,
-      "qualified": false,
-      "values": {
-        "games": 5,
-        "completions": 52,
-        "attempts": 79,
-        "passing_yards": 585,
-        "passing_tds": 5,
-        "passing_interceptions": 2,
-        "sacks_suffered": 12,
-        "cmp_pct": 0.658,
-        "pass_ypa": 7.4
       }
     },
     {
@@ -1019,7 +1019,7 @@
       "player": "Carson Wentz",
       "team": "MIN",
       "position": "QB",
-      "teamGames": 12,
+      "teamGames": 13,
       "qualified": false,
       "values": {
         "games": 4,
@@ -1339,7 +1339,7 @@
       "player": "Max Brosmer",
       "team": "MIN",
       "position": "QB",
-      "teamGames": 12,
+      "teamGames": 13,
       "qualified": false,
       "values": {
         "games": 1,
@@ -1499,10 +1499,10 @@
       "player": "Efton Chism III",
       "team": "NE",
       "position": "WR",
-      "teamGames": 12,
+      "teamGames": 13,
       "qualified": false,
       "values": {
-        "games": 9,
+        "games": 10,
         "completions": 1,
         "attempts": 1,
         "passing_yards": 16,

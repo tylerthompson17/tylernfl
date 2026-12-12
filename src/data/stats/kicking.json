@@ -2,7 +2,7 @@
   "key": "kicking",
   "label": "Kicking",
   "season": 2026,
-  "throughWeek": 13,
+  "throughWeek": 14,
   "primary": "fg_made",
   "qualifier": {
     "column": "fg_att",
@@ -105,6 +105,25 @@
     },
     {
       "rank": 2,
+      "playerId": "00-0039404",
+      "player": "Will Reichard",
+      "team": "MIN",
+      "position": "K",
+      "teamGames": 13,
+      "qualified": true,
+      "values": {
+        "games": 13,
+        "fg_made": 28,
+        "fg_att": 33,
+        "fg_long": 57,
+        "pat_made": 22,
+        "pat_att": 22,
+        "fg_pct": 0.848,
+        "xp_pct": 1.0
+      }
+    },
+    {
+      "rank": 3,
       "playerId": "00-0038567",
       "player": "Chad Ryland",
       "team": "ARI",
@@ -123,7 +142,7 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 3,
       "playerId": "00-0039576",
       "player": "Spencer Shrader",
       "team": "IND",
@@ -142,7 +161,7 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 3,
       "playerId": "00-0036162",
       "player": "Tyler Bass",
       "team": "BUF",
@@ -158,25 +177,6 @@
         "pat_att": 35,
         "fg_pct": 0.964,
         "xp_pct": 0.943
-      }
-    },
-    {
-      "rank": 2,
-      "playerId": "00-0039404",
-      "player": "Will Reichard",
-      "team": "MIN",
-      "position": "K",
-      "teamGames": 12,
-      "qualified": true,
-      "values": {
-        "games": 12,
-        "fg_made": 27,
-        "fg_att": 32,
-        "fg_long": 56,
-        "pat_made": 21,
-        "pat_att": 21,
-        "fg_pct": 0.844,
-        "xp_pct": 1.0
       }
     },
     {
@@ -504,6 +504,25 @@
     },
     {
       "rank": 23,
+      "playerId": "00-0040200",
+      "player": "Andy Borregales",
+      "team": "NE",
+      "position": "K",
+      "teamGames": 13,
+      "qualified": true,
+      "values": {
+        "games": 13,
+        "fg_made": 18,
+        "fg_att": 21,
+        "fg_long": 60,
+        "pat_made": 31,
+        "pat_att": 32,
+        "fg_pct": 0.857,
+        "xp_pct": 0.969
+      }
+    },
+    {
+      "rank": 23,
       "playerId": "00-0036854",
       "player": "Evan McPherson",
       "team": "CIN",
@@ -522,26 +541,7 @@
       }
     },
     {
-      "rank": 24,
-      "playerId": "00-0040200",
-      "player": "Andy Borregales",
-      "team": "NE",
-      "position": "K",
-      "teamGames": 12,
-      "qualified": true,
-      "values": {
-        "games": 12,
-        "fg_made": 15,
-        "fg_att": 18,
-        "fg_long": 54,
-        "pat_made": 31,
-        "pat_att": 32,
-        "fg_pct": 0.833,
-        "xp_pct": 0.969
-      }
-    },
-    {
-      "rank": 24,
+      "rank": 25,
       "playerId": "00-0033303",
       "player": "Harrison Butker",
       "team": "KC",

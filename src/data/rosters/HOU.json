@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "HOU",
   "week": 14,
-  "updated": "2026-12-10T00:24:44Z",
+  "updated": "2026-12-12T02:56:18Z",
   "groups": [
     {
       "key": "offense",
@@ -145,8 +145,8 @@
       "number": 32,
       "position": "RB",
       "group": "offense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 71,
       "weight": 230,
       "age": 29,
@@ -484,6 +484,21 @@
       "college": "Auburn"
     },
     {
+      "gsisId": "00-0037302",
+      "name": "Austin Deculus",
+      "slug": "austin-deculus",
+      "number": 75,
+      "position": "T",
+      "group": "offense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 77,
+      "weight": 330,
+      "age": 27,
+      "experience": 4,
+      "college": "LSU"
+    },
+    {
       "gsisId": "00-0041303",
       "name": "Sam Hagen",
       "slug": "sam-hagen",
@@ -542,6 +557,21 @@
       "age": 24,
       "experience": 1,
       "college": "Minnesota"
+    },
+    {
+      "gsisId": "00-0040909",
+      "name": "Evan Beerntsen",
+      "slug": "evan-beerntsen",
+      "number": 64,
+      "position": "G",
+      "group": "offense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 76,
+      "weight": 301,
+      "age": 26,
+      "experience": 0,
+      "college": "Northwestern; South Dakota State"
     },
     {
       "gsisId": "00-0041559",
@@ -829,21 +859,6 @@
       "college": "Mississippi State"
     },
     {
-      "gsisId": "00-0040414",
-      "name": "Junior Tafuna",
-      "slug": "junior-tafuna",
-      "number": 95,
-      "position": "DT",
-      "group": "defense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 75,
-      "weight": 308,
-      "age": 25,
-      "experience": 1,
-      "college": "Utah"
-    },
-    {
       "gsisId": "00-0032265",
       "name": "Mario Edwards",
       "slug": "mario-edwards",
@@ -970,8 +985,8 @@
       "number": 47,
       "position": "ILB",
       "group": "defense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 74,
       "weight": 220,
       "age": 28,
