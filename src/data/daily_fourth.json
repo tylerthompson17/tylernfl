@@ -1,265 +1,91 @@
 {
-  "date": "2026-12-12",
-  "number": 49,
+  "date": "2026-12-13",
+  "number": 50,
   "season": 2026,
   "modelVersion": "nfl4th-ecb7293",
   "closeMargin": 0.02,
   "plays": [
     {
-      "key": "2026_08_MIN_DET:150",
-      "gameId": "2026_08_MIN_DET",
-      "week": 8,
-      "away": "MIN",
-      "home": "DET",
-      "offense": "MIN",
-      "defense": "DET",
-      "coach": "Kevin O'Connell",
-      "quarter": 1,
-      "clock": 792,
-      "distance": 7,
-      "yardline100": 38,
-      "scoreDiff": 0,
-      "timeoutsOffense": 3,
-      "timeoutsDefense": 3,
-      "wp": {
-        "go": 0.42958,
-        "punt": 0.39329,
-        "field goal": 0.40673
-      },
-      "call": "go",
-      "margin": 0.02285,
-      "close": false,
-      "asOf": {
-        "season": 2026,
-        "week": 7
-      },
-      "nfl4th": {
-        "wp": {
-          "go": 0.42373,
-          "punt": 0.39349,
-          "field goal": 0.40673
-        },
-        "call": "go",
-        "margin": 0.017
-      },
-      "teamCall": "field goal",
-      "coachWpLost": 0.02285,
-      "result": "Missed a 57-yard field goal",
-      "description": "(13:12) 16-W.Reichard 57 yard field goal is No Good, Wide Right, Center-42-A.DePaola, Holder-19-B.Thorson.",
-      "next": {
-        "converted": false,
-        "drive": {
-          "team": "DET",
-          "startYardline100": 53,
-          "plays": 7,
-          "yards": 4,
-          "result": "punt"
-        },
-        "ended": null,
-        "final": {
-          "away": 15,
-          "home": 19,
-          "overtime": false
-        }
-      }
-    },
-    {
-      "key": "2026_12_GB_LA:1916",
-      "gameId": "2026_12_GB_LA",
-      "week": 12,
-      "away": "GB",
-      "home": "LAR",
-      "offense": "GB",
-      "defense": "LAR",
-      "coach": "Matt LaFleur",
-      "quarter": 2,
-      "clock": 114,
-      "distance": 1,
-      "yardline100": 30,
-      "scoreDiff": -3,
-      "timeoutsOffense": 1,
-      "timeoutsDefense": 3,
-      "wp": {
-        "go": 0.40418,
-        "punt": null,
-        "field goal": 0.37912
-      },
-      "call": "go",
-      "margin": 0.02506,
-      "close": false,
-      "asOf": {
-        "season": 2026,
-        "week": 7
-      },
-      "nfl4th": {
-        "wp": {
-          "go": 0.40242,
-          "punt": null,
-          "field goal": 0.37912
-        },
-        "call": "go",
-        "margin": 0.0233
-      },
-      "teamCall": "field goal",
-      "coachWpLost": 0.02506,
-      "result": "Made a 48-yard field goal",
-      "description": "(1:54) 28-T.Smack 48 yard field goal is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",
-      "next": {
-        "converted": false,
-        "drive": {
-          "team": "LAR",
-          "startYardline100": 70,
-          "plays": 3,
-          "yards": 8,
-          "result": "end of half"
-        },
-        "ended": null,
-        "final": {
-          "away": 13,
-          "home": 26,
-          "overtime": false
-        }
-      }
-    },
-    {
-      "key": "2026_13_JAX_CHI:3592",
-      "gameId": "2026_13_JAX_CHI",
-      "week": 13,
-      "away": "JAX",
-      "home": "CHI",
-      "offense": "CHI",
-      "defense": "JAX",
-      "coach": "Ben Johnson",
+      "key": "2026_14_DEN_NYJ:3426",
+      "gameId": "2026_14_DEN_NYJ",
+      "week": 14,
+      "away": "DEN",
+      "home": "NYJ",
+      "offense": "NYJ",
+      "defense": "DEN",
+      "coach": "Aaron Glenn",
       "quarter": 4,
-      "clock": 793,
-      "distance": 16,
-      "yardline100": 30,
-      "scoreDiff": 8,
-      "timeoutsOffense": 3,
-      "timeoutsDefense": 2,
-      "wp": {
-        "go": 0.85874,
-        "punt": null,
-        "field goal": 0.87995
-      },
-      "call": "field goal",
-      "margin": 0.02121,
-      "close": false,
-      "asOf": {
-        "season": 2026,
-        "week": 7
-      },
-      "nfl4th": {
-        "wp": {
-          "go": 0.85704,
-          "punt": null,
-          "field goal": 0.87995
-        },
-        "call": "field goal",
-        "margin": 0.02291
-      },
-      "teamCall": "field goal",
-      "coachWpLost": 0.0,
-      "result": "Missed a 48-yard field goal",
-      "description": "(13:13) 8-C.Santos 48 yard field goal is No Good, Wide Right, Center-46-S.Daly, Holder-19-T.Taylor.",
-      "next": {
-        "converted": false,
-        "drive": {
-          "team": "JAX",
-          "startYardline100": 62,
-          "plays": 3,
-          "yards": -12,
-          "result": "turnover"
-        },
-        "ended": null,
-        "final": {
-          "away": 9,
-          "home": 27,
-          "overtime": false
-        }
-      }
-    },
-    {
-      "key": "2026_11_CIN_WAS:131",
-      "gameId": "2026_11_CIN_WAS",
-      "week": 11,
-      "away": "CIN",
-      "home": "WAS",
-      "offense": "CIN",
-      "defense": "WAS",
-      "coach": "Zac Taylor",
-      "quarter": 1,
-      "clock": 795,
-      "distance": 10,
-      "yardline100": 76,
-      "scoreDiff": 0,
-      "timeoutsOffense": 3,
+      "clock": 757,
+      "distance": 1,
+      "yardline100": 68,
+      "scoreDiff": 2,
+      "timeoutsOffense": 2,
       "timeoutsDefense": 3,
       "wp": {
-        "go": 0.65976,
-        "punt": 0.67824,
+        "go": 0.54819,
+        "punt": 0.50248,
         "field goal": null
       },
-      "call": "punt",
-      "margin": 0.01848,
-      "close": true,
+      "call": "go",
+      "margin": 0.04571,
+      "close": false,
       "asOf": {
         "season": 2026,
         "week": 7
       },
       "nfl4th": {
         "wp": {
-          "go": 0.65412,
-          "punt": 0.67795,
+          "go": 0.54275,
+          "punt": 0.50475,
           "field goal": null
         },
-        "call": "punt",
-        "margin": 0.02382
+        "call": "go",
+        "margin": 0.038
       },
       "teamCall": "punt",
-      "coachWpLost": 0.0,
-      "result": "Punted 56 yards",
-      "description": "(13:15) 8-R.Rehkow punts 56 yards to WAS 20, Center-46-W.Wagner. 11-L.McCaffrey to WAS 19 for -1 yards (20-T.Davis).",
+      "coachWpLost": 0.04571,
+      "result": "Punted 40 yards",
+      "description": "(12:37) 14-A.McNamara punts 40 yards to DEN 28, Center-42-T.Hennessy, fair catch by 19-M.Mims.",
       "next": {
         "converted": false,
         "drive": {
-          "team": "WAS",
-          "startYardline100": 81,
-          "plays": 3,
-          "yards": 1,
+          "team": "DEN",
+          "startYardline100": 72,
+          "plays": 5,
+          "yards": 7,
           "result": "punt"
         },
         "ended": null,
         "final": {
-          "away": 20,
+          "away": 24,
           "home": 22,
           "overtime": false
         }
       }
     },
     {
-      "key": "2026_12_KC_BUF:2913",
-      "gameId": "2026_12_KC_BUF",
-      "week": 12,
-      "away": "KC",
-      "home": "BUF",
-      "offense": "BUF",
-      "defense": "KC",
-      "coach": "Joe Brady",
+      "key": "2026_09_DAL_IND:4254",
+      "gameId": "2026_09_DAL_IND",
+      "week": 9,
+      "away": "DAL",
+      "home": "IND",
+      "offense": "IND",
+      "defense": "DAL",
+      "coach": "Shane Steichen",
       "quarter": 4,
-      "clock": 723,
-      "distance": 13,
-      "yardline100": 36,
+      "clock": 361,
+      "distance": 4,
+      "yardline100": 41,
       "scoreDiff": -3,
       "timeoutsOffense": 3,
       "timeoutsDefense": 3,
       "wp": {
-        "go": 0.36761,
-        "punt": 0.35287,
-        "field goal": 0.41154
+        "go": 0.32314,
+        "punt": 0.22766,
+        "field goal": 0.27721
       },
-      "call": "field goal",
-      "margin": 0.04393,
+      "call": "go",
+      "margin": 0.04593,
       "close": false,
       "asOf": {
         "season": 2026,
@@ -267,25 +93,199 @@
       },
       "nfl4th": {
         "wp": {
-          "go": 0.35976,
-          "punt": 0.35302,
-          "field goal": 0.41154
+          "go": 0.31424,
+          "punt": 0.22764,
+          "field goal": 0.27721
         },
-        "call": "field goal",
-        "margin": 0.05178
+        "call": "go",
+        "margin": 0.03702
       },
       "teamCall": "field goal",
-      "coachWpLost": 0.0,
-      "result": "Made a 54-yard field goal",
-      "description": "(12:03) 16-T.Bass 54 yard field goal is GOOD, Center-69-R.Ferguson, Holder-39-T.Doman. ** Injury Update: KC-92-K.Tonga has returned to the game.",
+      "coachWpLost": 0.04593,
+      "result": "Made a 59-yard field goal",
+      "description": "(6:01) 3-S.Shrader 59 yard field goal is GOOD, Center-46-L.Rhodes, Holder-8-R.Sanchez.",
       "next": {
         "converted": false,
         "drive": {
-          "team": "KC",
-          "startYardline100": 64,
-          "plays": 11,
-          "yards": 36,
+          "team": "DAL",
+          "startYardline100": 70,
+          "plays": 6,
+          "yards": 38,
           "result": "missed field goal"
+        },
+        "ended": null,
+        "final": {
+          "away": 27,
+          "home": 23,
+          "overtime": false
+        }
+      }
+    },
+    {
+      "key": "2026_07_KC_SEA:223",
+      "gameId": "2026_07_KC_SEA",
+      "week": 7,
+      "away": "KC",
+      "home": "SEA",
+      "offense": "KC",
+      "defense": "SEA",
+      "coach": "Andy Reid",
+      "quarter": 1,
+      "clock": 724,
+      "distance": 12,
+      "yardline100": 51,
+      "scoreDiff": 0,
+      "timeoutsOffense": 3,
+      "timeoutsDefense": 3,
+      "wp": {
+        "go": 0.39092,
+        "punt": 0.40112,
+        "field goal": 0.3409
+      },
+      "call": "punt",
+      "margin": 0.0102,
+      "close": true,
+      "asOf": {
+        "season": 2026,
+        "week": 6
+      },
+      "nfl4th": {
+        "wp": {
+          "go": 0.38535,
+          "punt": 0.4007,
+          "field goal": 0.3409
+        },
+        "call": "punt",
+        "margin": 0.01534
+      },
+      "teamCall": "punt",
+      "coachWpLost": 0.0,
+      "result": "Punted 37 yards",
+      "description": "(12:04) 14-M.Araiza punts 37 yards to SEA 14, Center-41-J.Winchester, fair catch by 22-R.Shaheed.",
+      "next": {
+        "converted": false,
+        "drive": {
+          "team": "SEA",
+          "startYardline100": 86,
+          "plays": 9,
+          "yards": 28,
+          "result": "punt"
+        },
+        "ended": null,
+        "final": {
+          "away": 3,
+          "home": 20,
+          "overtime": false
+        }
+      }
+    },
+    {
+      "key": "2026_10_MIN_GB:3207",
+      "gameId": "2026_10_MIN_GB",
+      "week": 10,
+      "away": "MIN",
+      "home": "GB",
+      "offense": "GB",
+      "defense": "MIN",
+      "coach": "Matt LaFleur",
+      "quarter": 3,
+      "clock": 23,
+      "distance": 10,
+      "yardline100": 22,
+      "scoreDiff": -13,
+      "timeoutsOffense": 3,
+      "timeoutsDefense": 3,
+      "wp": {
+        "go": 0.09166,
+        "punt": null,
+        "field goal": 0.12149
+      },
+      "call": "field goal",
+      "margin": 0.02983,
+      "close": false,
+      "asOf": {
+        "season": 2026,
+        "week": 7
+      },
+      "nfl4th": {
+        "wp": {
+          "go": 0.08642,
+          "punt": null,
+          "field goal": 0.12149
+        },
+        "call": "field goal",
+        "margin": 0.03507
+      },
+      "teamCall": "field goal",
+      "coachWpLost": 0.0,
+      "result": "Made a 40-yard field goal",
+      "description": "(:23) 28-T.Smack 40 yard field goal is GOOD, Center-42-M.Orzech, Holder-19-D.Whelan.",
+      "next": {
+        "converted": false,
+        "drive": {
+          "team": "MIN",
+          "startYardline100": 75,
+          "plays": 11,
+          "yards": 75,
+          "result": "touchdown"
+        },
+        "ended": null,
+        "final": {
+          "away": 30,
+          "home": 10,
+          "overtime": false
+        }
+      }
+    },
+    {
+      "key": "2026_13_HOU_PIT:1898",
+      "gameId": "2026_13_HOU_PIT",
+      "week": 13,
+      "away": "HOU",
+      "home": "PIT",
+      "offense": "HOU",
+      "defense": "PIT",
+      "coach": "DeMeco Ryans",
+      "quarter": 2,
+      "clock": 58,
+      "distance": 10,
+      "yardline100": 19,
+      "scoreDiff": 0,
+      "timeoutsOffense": 2,
+      "timeoutsDefense": 2,
+      "wp": {
+        "go": 0.6277,
+        "punt": null,
+        "field goal": 0.67952
+      },
+      "call": "field goal",
+      "margin": 0.05182,
+      "close": false,
+      "asOf": {
+        "season": 2026,
+        "week": 7
+      },
+      "nfl4th": {
+        "wp": {
+          "go": 0.62112,
+          "punt": null,
+          "field goal": 0.67952
+        },
+        "call": "field goal",
+        "margin": 0.0584
+      },
+      "teamCall": "field goal",
+      "coachWpLost": 0.0,
+      "result": "Made a 37-yard field goal",
+      "description": "(:58) 15-K.Fairbairn 37 yard field goal is GOOD, Center-40-A.Brinkman, Holder-38-K.Kroeger.",
+      "next": {
+        "converted": false,
+        "drive": {
+          "team": "PIT",
+          "startYardline100": 80,
+          "plays": 7,
+          "yards": 80,
+          "result": "touchdown"
         },
         "ended": null,
         "final": {
@@ -296,8 +296,18 @@
       }
     }
   ],
-  "coachWpLost": 0.04791,
+  "coachWpLost": 0.09164,
   "history": [
+    {
+      "date": "2026-12-13",
+      "keys": [
+        "2026_14_DEN_NYJ:3426",
+        "2026_09_DAL_IND:4254",
+        "2026_07_KC_SEA:223",
+        "2026_10_MIN_GB:3207",
+        "2026_13_HOU_PIT:1898"
+      ]
+    },
     {
       "date": "2026-12-12",
       "keys": [
@@ -496,16 +506,6 @@
         "2026_10_LA_ARI:1468",
         "2026_08_TEN_CIN:1912",
         "2026_07_KC_SEA:2497"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "keys": [
-        "2026_09_BUF_MIN:152",
-        "2026_10_SEA_LV:1112",
-        "2026_09_DET_MIA:2370",
-        "2026_10_CAR_NO:3455",
-        "2026_10_JAX_TEN:1365"
       ]
     }
   ]
