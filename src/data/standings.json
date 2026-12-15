@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "throughWeek": 14,
-  "updated": "2026-12-14T04:49:03Z",
+  "updated": "2026-12-15T07:09:15Z",
   "teams": [
     {
       "team": "BUF",
@@ -134,34 +134,7 @@
       ],
       "streak": "W1",
       "divisionRank": 1,
-      "conferenceRank": 3,
-      "divisionTiebreak": null,
-      "conferenceTiebreak": null
-    },
-    {
-      "team": "PIT",
-      "conference": "AFC",
-      "division": "AFC North",
-      "wins": 8,
-      "losses": 4,
-      "ties": 0,
-      "pct": 0.667,
-      "pointsFor": 254,
-      "pointsAgainst": 216,
-      "diff": 38,
-      "divisionRecord": [
-        2,
-        2,
-        0
-      ],
-      "conferenceRecord": [
-        5,
-        3,
-        0
-      ],
-      "streak": "W2",
-      "divisionRank": 2,
-      "conferenceRank": 6,
+      "conferenceRank": 4,
       "divisionTiebreak": null,
       "conferenceTiebreak": null
     },
@@ -187,10 +160,37 @@
         0
       ],
       "streak": "W2",
+      "divisionRank": 2,
+      "conferenceRank": 6,
+      "divisionTiebreak": "division_record",
+      "conferenceTiebreak": "division_order"
+    },
+    {
+      "team": "PIT",
+      "conference": "AFC",
+      "division": "AFC North",
+      "wins": 8,
+      "losses": 5,
+      "ties": 0,
+      "pct": 0.615,
+      "pointsFor": 263,
+      "pointsAgainst": 243,
+      "diff": 20,
+      "divisionRecord": [
+        2,
+        2,
+        0
+      ],
+      "conferenceRecord": [
+        5,
+        4,
+        0
+      ],
+      "streak": "L1",
       "divisionRank": 3,
       "conferenceRank": 7,
-      "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "divisionTiebreak": "division_record",
+      "conferenceTiebreak": "division_order"
     },
     {
       "team": "BAL",
@@ -223,28 +223,28 @@
       "team": "JAX",
       "conference": "AFC",
       "division": "AFC South",
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "ties": 0,
-      "pct": 0.667,
-      "pointsFor": 333,
-      "pointsAgainst": 214,
-      "diff": 119,
+      "pct": 0.692,
+      "pointsFor": 360,
+      "pointsAgainst": 223,
+      "diff": 137,
       "divisionRecord": [
         3,
         1,
         0
       ],
       "conferenceRecord": [
-        7,
+        8,
         2,
         0
       ],
-      "streak": "L1",
+      "streak": "W1",
       "divisionRank": 1,
-      "conferenceRank": 4,
+      "conferenceRank": 3,
       "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "conferenceTiebreak": "head_to_head_sweep"
     },
     {
       "team": "HOU",
