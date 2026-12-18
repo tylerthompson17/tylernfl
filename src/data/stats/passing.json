@@ -2,7 +2,7 @@
   "key": "passing",
   "label": "Passing",
   "season": 2026,
-  "throughWeek": 14,
+  "throughWeek": 15,
   "primary": "passing_yards",
   "qualifier": {
     "column": "attempts",
@@ -235,6 +235,26 @@
     },
     {
       "rank": 8,
+      "playerId": "00-0037834",
+      "player": "Brock Purdy",
+      "team": "SF",
+      "position": "QB",
+      "teamGames": 14,
+      "qualified": true,
+      "values": {
+        "games": 13,
+        "completions": 275,
+        "attempts": 385,
+        "passing_yards": 3476,
+        "passing_tds": 32,
+        "passing_interceptions": 6,
+        "sacks_suffered": 20,
+        "cmp_pct": 0.714,
+        "pass_ypa": 9.0
+      }
+    },
+    {
+      "rank": 9,
       "playerId": "00-0033873",
       "player": "Patrick Mahomes",
       "team": "KC",
@@ -254,7 +274,7 @@
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
       "playerId": "00-0036971",
       "player": "Trevor Lawrence",
       "team": "JAX",
@@ -271,26 +291,6 @@
         "sacks_suffered": 20,
         "cmp_pct": 0.635,
         "pass_ypa": 7.9
-      }
-    },
-    {
-      "rank": 10,
-      "playerId": "00-0037834",
-      "player": "Brock Purdy",
-      "team": "SF",
-      "position": "QB",
-      "teamGames": 13,
-      "qualified": true,
-      "values": {
-        "games": 12,
-        "completions": 251,
-        "attempts": 352,
-        "passing_yards": 3149,
-        "passing_tds": 29,
-        "passing_interceptions": 5,
-        "sacks_suffered": 18,
-        "cmp_pct": 0.713,
-        "pass_ypa": 8.9
       }
     },
     {
@@ -435,6 +435,26 @@
     },
     {
       "rank": 18,
+      "playerId": "00-0036355",
+      "player": "Justin Herbert",
+      "team": "LAC",
+      "position": "QB",
+      "teamGames": 14,
+      "qualified": true,
+      "values": {
+        "games": 13,
+        "completions": 235,
+        "attempts": 373,
+        "passing_yards": 2603,
+        "passing_tds": 13,
+        "passing_interceptions": 14,
+        "sacks_suffered": 48,
+        "cmp_pct": 0.63,
+        "pass_ypa": 7.0
+      }
+    },
+    {
+      "rank": 19,
       "playerId": "00-0039918",
       "player": "Caleb Williams",
       "team": "CHI",
@@ -454,7 +474,7 @@
       }
     },
     {
-      "rank": 19,
+      "rank": 20,
       "playerId": "00-0033537",
       "player": "Deshaun Watson",
       "team": "CLE",
@@ -474,7 +494,7 @@
       }
     },
     {
-      "rank": 20,
+      "rank": 21,
       "playerId": "00-0039851",
       "player": "Drake Maye",
       "team": "NE",
@@ -491,26 +511,6 @@
         "sacks_suffered": 21,
         "cmp_pct": 0.656,
         "pass_ypa": 8.4
-      }
-    },
-    {
-      "rank": 21,
-      "playerId": "00-0036355",
-      "player": "Justin Herbert",
-      "team": "LAC",
-      "position": "QB",
-      "teamGames": 13,
-      "qualified": true,
-      "values": {
-        "games": 12,
-        "completions": 206,
-        "attempts": 328,
-        "passing_yards": 2312,
-        "passing_tds": 11,
-        "passing_interceptions": 14,
-        "sacks_suffered": 44,
-        "cmp_pct": 0.628,
-        "pass_ypa": 7.0
       }
     },
     {
@@ -1159,10 +1159,10 @@
       "player": "Mac Jones",
       "team": "SF",
       "position": "QB",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
-        "games": 4,
+        "games": 5,
         "completions": 19,
         "attempts": 36,
         "passing_yards": 230,
@@ -1219,7 +1219,7 @@
       "player": "DJ Uiagalelei",
       "team": "LAC",
       "position": "QB",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
         "games": 2,
@@ -1939,7 +1939,7 @@
       "player": "Tre Harris",
       "team": "LAC",
       "position": "WR",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
         "games": 11,
