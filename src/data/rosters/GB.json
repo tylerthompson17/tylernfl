@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "GB",
   "week": 15,
-  "updated": "2026-12-16T04:34:50Z",
+  "updated": "2026-12-18T04:32:49Z",
   "groups": [
     {
       "key": "offense",
@@ -77,21 +77,6 @@
       "age": 28,
       "experience": 7,
       "college": "Alabama"
-    },
-    {
-      "gsisId": "00-0038098",
-      "name": "Pierre Strong",
-      "slug": "pierre-strong",
-      "number": 22,
-      "position": "RB",
-      "group": "offense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 71,
-      "weight": 205,
-      "age": 28,
-      "experience": 4,
-      "college": "South Dakota State"
     },
     {
       "gsisId": "00-0040142",
@@ -349,6 +334,21 @@
       "college": "Cincinnati"
     },
     {
+      "gsisId": "00-0041314",
+      "name": "Tanner Arkin",
+      "slug": "tanner-arkin",
+      "number": 84,
+      "position": "TE",
+      "group": "offense",
+      "status": "ACT",
+      "statusLabel": "Active",
+      "heightInches": 76,
+      "weight": 265,
+      "age": 23,
+      "experience": 0,
+      "college": "Illinois; Colorado State"
+    },
+    {
       "gsisId": "00-0039936",
       "name": "Thomas Yassmin",
       "slug": "thomas-yassmin",
@@ -370,8 +370,8 @@
       "number": 85,
       "position": "TE",
       "group": "offense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 77,
       "weight": 259,
       "age": 26,
@@ -617,6 +617,21 @@
       "age": 25,
       "experience": 2,
       "college": "Duke"
+    },
+    {
+      "gsisId": "00-0038506",
+      "name": "Jordon Riley",
+      "slug": "jordon-riley",
+      "number": 97,
+      "position": "DE",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 77,
+      "weight": 338,
+      "age": 28,
+      "experience": 3,
+      "college": "Oregon; Nebraska; Garden City CC; North Carolina"
     },
     {
       "gsisId": "00-0040869",
@@ -1084,21 +1099,6 @@
       "college": "Pittsburgh"
     },
     {
-      "gsisId": "00-0040310",
-      "name": "John Saunders Jr.",
-      "slug": "john-saunders-jr",
-      "number": 27,
-      "position": "FS",
-      "group": "defense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 74,
-      "weight": 210,
-      "age": 25,
-      "experience": 1,
-      "college": "Mississippi; Miami (Ohio)"
-    },
-    {
       "gsisId": "00-0039813",
       "name": "Evan Williams",
       "slug": "evan-williams",
@@ -1142,6 +1142,21 @@
       "age": 24,
       "experience": 2,
       "college": "Georgia"
+    },
+    {
+      "gsisId": "00-0041592",
+      "name": "Xavier Williams",
+      "slug": "xavier-williams",
+      "number": 26,
+      "position": "SS",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 74,
+      "weight": 220,
+      "age": 24,
+      "experience": 0,
+      "college": "Cincinnati; Middle Tennessee State; UCF; Charlotte"
     },
     {
       "gsisId": "00-0039818",

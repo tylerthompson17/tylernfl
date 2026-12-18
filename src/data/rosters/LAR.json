@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "LAR",
   "week": 15,
-  "updated": "2026-12-16T04:34:50Z",
+  "updated": "2026-12-18T04:32:49Z",
   "groups": [
     {
       "key": "offense",
@@ -334,6 +334,21 @@
       "college": "Nebraska"
     },
     {
+      "gsisId": "00-0040387",
+      "name": "Zach Horton",
+      "slug": "zach-horton",
+      "number": 43,
+      "position": "TE",
+      "group": "offense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 76,
+      "weight": 252,
+      "age": 24,
+      "experience": 1,
+      "college": "Indiana; James Madison"
+    },
+    {
       "gsisId": "00-0041422",
       "name": "Dan Villari",
       "slug": "dan-villari",
@@ -430,8 +445,8 @@
       "number": 71,
       "position": "T",
       "group": "offense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 76,
       "weight": 315,
       "age": 25,
@@ -1030,13 +1045,28 @@
       "number": 26,
       "position": "CB",
       "group": "defense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 70,
       "weight": 180,
       "age": 28,
       "experience": 4,
       "college": "Houston"
+    },
+    {
+      "gsisId": "00-0040027",
+      "name": "Brandon Johnson",
+      "slug": "brandon-johnson-lar",
+      "number": 28,
+      "position": "CB",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 70,
+      "weight": 185,
+      "age": 23,
+      "experience": 1,
+      "college": "Oregon; Duke"
     },
     {
       "gsisId": "00-0039772",

@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "BUF",
   "week": 15,
-  "updated": "2026-12-16T04:34:50Z",
+  "updated": "2026-12-18T04:32:49Z",
   "groups": [
     {
       "key": "offense",
@@ -880,8 +880,8 @@
       "number": 23,
       "position": "CB",
       "group": "defense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 71,
       "weight": 180,
       "age": 29,
@@ -910,13 +910,28 @@
       "number": 33,
       "position": "CB",
       "group": "defense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 70,
       "weight": 185,
       "age": 27,
       "experience": 2,
       "college": "Miami"
+    },
+    {
+      "gsisId": "00-0038521",
+      "name": "Reese Taylor",
+      "slug": "reese-taylor",
+      "number": 35,
+      "position": "CB",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 71,
+      "weight": 190,
+      "age": 27,
+      "experience": 3,
+      "college": "Purdue"
     },
     {
       "gsisId": "00-0040192",
@@ -932,21 +947,6 @@
       "age": 23,
       "experience": 1,
       "college": "Ohio State"
-    },
-    {
-      "gsisId": "00-0037353",
-      "name": "Kader Kohou",
-      "slug": "kader-kohou",
-      "number": 38,
-      "position": "CB",
-      "group": "defense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 70,
-      "weight": 197,
-      "age": 28,
-      "experience": 4,
-      "college": "East Texas A&M"
     },
     {
       "gsisId": "00-0041275",

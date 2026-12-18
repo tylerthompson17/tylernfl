@@ -1,265 +1,207 @@
 {
-  "date": "2026-12-16",
-  "number": 53,
+  "date": "2026-12-17",
+  "number": 54,
   "season": 2026,
   "modelVersion": "nfl4th-ecb7293",
   "closeMargin": 0.02,
   "plays": [
     {
-      "key": "2026_08_KC_DEN:4207",
-      "gameId": "2026_08_KC_DEN",
-      "week": 8,
-      "away": "KC",
-      "home": "DEN",
-      "offense": "KC",
-      "defense": "DEN",
-      "coach": "Andy Reid",
-      "quarter": 4,
-      "clock": 156,
-      "distance": 8,
-      "yardline100": 36,
-      "scoreDiff": 3,
-      "timeoutsOffense": 2,
+      "key": "2026_07_CLE_TEN:2002",
+      "gameId": "2026_07_CLE_TEN",
+      "week": 7,
+      "away": "CLE",
+      "home": "TEN",
+      "offense": "TEN",
+      "defense": "CLE",
+      "coach": "Robert Saleh",
+      "quarter": 2,
+      "clock": 111,
+      "distance": 6,
+      "yardline100": 70,
+      "scoreDiff": 0,
+      "timeoutsOffense": 3,
       "timeoutsDefense": 2,
       "wp": {
-        "go": 0.70491,
-        "punt": 0.67818,
-        "field goal": 0.72589
+        "go": 0.36132,
+        "punt": 0.39052,
+        "field goal": null
       },
-      "call": "field goal",
-      "margin": 0.02098,
+      "call": "punt",
+      "margin": 0.0292,
       "close": false,
       "asOf": {
         "season": 2026,
-        "week": 7
+        "week": 6
       },
       "nfl4th": {
         "wp": {
-          "go": 0.69648,
-          "punt": 0.67805,
-          "field goal": 0.72589
+          "go": 0.35482,
+          "punt": 0.38651,
+          "field goal": null
         },
-        "call": "field goal",
-        "margin": 0.02941
-      },
-      "teamCall": "field goal",
-      "coachWpLost": 0.0,
-      "result": "Missed a 54-yard field goal",
-      "description": "(2:36) 7-H.Butker 54 yard field goal is No Good, Wide Right, Center-41-J.Winchester, Holder-14-M.Araiza.",
-      "next": {
-        "converted": false,
-        "drive": {
-          "team": "DEN",
-          "startYardline100": 56,
-          "plays": 2,
-          "yards": 56,
-          "result": "touchdown"
-        },
-        "ended": null,
-        "final": {
-          "away": 24,
-          "home": 28,
-          "overtime": false
-        }
-      }
-    },
-    {
-      "key": "2026_14_BUF_GB:1251",
-      "gameId": "2026_14_BUF_GB",
-      "week": 14,
-      "away": "BUF",
-      "home": "GB",
-      "offense": "BUF",
-      "defense": "GB",
-      "coach": "Joe Brady",
-      "quarter": 2,
-      "clock": 748,
-      "distance": 8,
-      "yardline100": 49,
-      "scoreDiff": -3,
-      "timeoutsOffense": 3,
-      "timeoutsDefense": 3,
-      "wp": {
-        "go": 0.48674,
-        "punt": 0.46094,
-        "field goal": 0.42502
-      },
-      "call": "go",
-      "margin": 0.0258,
-      "close": false,
-      "asOf": {
-        "season": 2026,
-        "week": 7
-      },
-      "nfl4th": {
-        "wp": {
-          "go": 0.48296,
-          "punt": 0.461,
-          "field goal": 0.42502
-        },
-        "call": "go",
-        "margin": 0.02196
+        "call": "punt",
+        "margin": 0.03169
       },
       "teamCall": "punt",
-      "coachWpLost": 0.0258,
-      "result": "Punted 38 yards",
-      "description": "(12:28) 39-T.Doman punts 38 yards to GB 11, Center-69-R.Ferguson, fair catch by 13-C.Owen.",
-      "next": {
-        "converted": false,
-        "drive": {
-          "team": "GB",
-          "startYardline100": 89,
-          "plays": 11,
-          "yards": 89,
-          "result": "touchdown"
-        },
-        "ended": null,
-        "final": {
-          "away": 40,
-          "home": 37,
-          "overtime": false
-        }
-      }
-    },
-    {
-      "key": "2026_09_DAL_IND:2965",
-      "gameId": "2026_09_DAL_IND",
-      "week": 9,
-      "away": "DAL",
-      "home": "IND",
-      "offense": "IND",
-      "defense": "DAL",
-      "coach": "Shane Steichen",
-      "quarter": 3,
-      "clock": 376,
-      "distance": 16,
-      "yardline100": 29,
-      "scoreDiff": -10,
-      "timeoutsOffense": 3,
-      "timeoutsDefense": 3,
-      "wp": {
-        "go": 0.11241,
-        "punt": null,
-        "field goal": 0.13274
-      },
-      "call": "field goal",
-      "margin": 0.02033,
-      "close": false,
-      "asOf": {
-        "season": 2026,
-        "week": 7
-      },
-      "nfl4th": {
-        "wp": {
-          "go": 0.11133,
-          "punt": null,
-          "field goal": 0.13274
-        },
-        "call": "field goal",
-        "margin": 0.0214
-      },
-      "teamCall": "field goal",
       "coachWpLost": 0.0,
-      "result": "Made a 47-yard field goal",
-      "description": "(6:16) 3-S.Shrader 47 yard field goal is GOOD, Center-46-L.Rhodes, Holder-8-R.Sanchez.",
+      "result": "Punted 44 yards",
+      "description": "(1:51) 3-T.Townsend punts 44 yards to CLE 26, Center-46-M.Cox, fair catch by 1-K.Concepcion. TEN-3-T.Townsend was injured during the play.",
       "next": {
         "converted": false,
         "drive": {
-          "team": "DAL",
-          "startYardline100": 69,
+          "team": "CLE",
+          "startYardline100": 74,
           "plays": 10,
-          "yards": 60,
+          "yards": 64,
           "result": "field goal"
         },
         "ended": null,
         "final": {
           "away": 27,
-          "home": 23,
+          "home": 24,
           "overtime": false
         }
       }
     },
     {
-      "key": "2026_13_PHI_ARI:3841",
-      "gameId": "2026_13_PHI_ARI",
-      "week": 13,
-      "away": "PHI",
-      "home": "ARI",
-      "offense": "PHI",
-      "defense": "ARI",
-      "coach": "Nick Sirianni",
-      "quarter": 4,
-      "clock": 235,
-      "distance": 28,
-      "yardline100": 85,
-      "scoreDiff": 8,
-      "timeoutsOffense": 2,
-      "timeoutsDefense": 2,
+      "key": "2026_11_NO_CHI:1920",
+      "gameId": "2026_11_NO_CHI",
+      "week": 11,
+      "away": "NO",
+      "home": "CHI",
+      "offense": "NO",
+      "defense": "CHI",
+      "coach": "Kellen Moore",
+      "quarter": 2,
+      "clock": 116,
+      "distance": 4,
+      "yardline100": 29,
+      "scoreDiff": -9,
+      "timeoutsOffense": 3,
+      "timeoutsDefense": 1,
       "wp": {
-        "go": 0.87412,
-        "punt": 0.91589,
-        "field goal": null
+        "go": 0.09629,
+        "punt": null,
+        "field goal": 0.10099
       },
-      "call": "punt",
-      "margin": 0.04177,
-      "close": false,
+      "call": "field goal",
+      "margin": 0.0047,
+      "close": true,
       "asOf": {
         "season": 2026,
         "week": 7
       },
       "nfl4th": {
         "wp": {
-          "go": 0.87359,
-          "punt": 0.91642,
-          "field goal": null
+          "go": 0.09435,
+          "punt": null,
+          "field goal": 0.10099
         },
-        "call": "punt",
-        "margin": 0.04283
+        "call": "field goal",
+        "margin": 0.00664
       },
-      "teamCall": "punt",
+      "teamCall": "field goal",
       "coachWpLost": 0.0,
-      "result": "Punted 67 yards",
-      "description": "(3:55) 10-B.Mann punts 67 yards to ARI 18, Center-41-R.Underwood. 81-K.Williams to ARI 35 for 17 yards (80-D.Cooper). PENALTY on ARI-36-K.Crawford, Offensive Holding, 9 yards, enforced at ARI 18.",
+      "result": "Missed a 47-yard field goal",
+      "description": "(1:56) 39-C.Smyth 47 yard field goal is No Good, Wide Right, Center-49-Z.Wood, Holder-17-R.Wright.",
       "next": {
         "converted": false,
         "drive": {
-          "team": "ARI",
-          "startYardline100": 91,
-          "plays": 1,
-          "yards": 91,
-          "result": "touchdown"
+          "team": "CHI",
+          "startYardline100": 63,
+          "plays": 3,
+          "yards": 3,
+          "result": "punt"
         },
         "ended": null,
         "final": {
-          "away": 38,
-          "home": 39,
+          "away": 13,
+          "home": 21,
           "overtime": false
         }
       }
     },
     {
-      "key": "2026_08_MIN_DET:840",
-      "gameId": "2026_08_MIN_DET",
-      "week": 8,
-      "away": "MIN",
-      "home": "DET",
-      "offense": "DET",
-      "defense": "MIN",
-      "coach": "Dan Campbell",
+      "key": "2026_07_IND_MIN:494",
+      "gameId": "2026_07_IND_MIN",
+      "week": 7,
+      "away": "IND",
+      "home": "MIN",
+      "offense": "MIN",
+      "defense": "IND",
+      "coach": "Kevin O'Connell",
       "quarter": 1,
-      "clock": 141,
+      "clock": 435,
       "distance": 5,
-      "yardline100": 7,
-      "scoreDiff": 0,
+      "yardline100": 44,
+      "scoreDiff": -7,
       "timeoutsOffense": 3,
       "timeoutsDefense": 3,
       "wp": {
-        "go": 0.66371,
-        "punt": null,
-        "field goal": 0.62457
+        "go": 0.50849,
+        "punt": 0.46986,
+        "field goal": 0.46975
       },
       "call": "go",
-      "margin": 0.03914,
+      "margin": 0.03863,
+      "close": false,
+      "asOf": {
+        "season": 2026,
+        "week": 6
+      },
+      "nfl4th": {
+        "wp": {
+          "go": 0.50114,
+          "punt": 0.47011,
+          "field goal": 0.46975
+        },
+        "call": "go",
+        "margin": 0.03104
+      },
+      "teamCall": "punt",
+      "coachWpLost": 0.03863,
+      "result": "Punted 33 yards",
+      "description": "(7:15) 19-B.Thorson punts 33 yards to IND 11, Center-42-A.DePaola, fair catch by 2-J.Downs.",
+      "next": {
+        "converted": false,
+        "drive": {
+          "team": "IND",
+          "startYardline100": 89,
+          "plays": 3,
+          "yards": 7,
+          "result": "punt"
+        },
+        "ended": null,
+        "final": {
+          "away": 10,
+          "home": 16,
+          "overtime": false
+        }
+      }
+    },
+    {
+      "key": "2026_08_PHI_WAS:2637",
+      "gameId": "2026_08_PHI_WAS",
+      "week": 8,
+      "away": "PHI",
+      "home": "WAS",
+      "offense": "PHI",
+      "defense": "WAS",
+      "coach": "Nick Sirianni",
+      "quarter": 3,
+      "clock": 618,
+      "distance": 6,
+      "yardline100": 48,
+      "scoreDiff": -3,
+      "timeoutsOffense": 3,
+      "timeoutsDefense": 3,
+      "wp": {
+        "go": 0.27539,
+        "punt": 0.2503,
+        "field goal": 0.2227
+      },
+      "call": "go",
+      "margin": 0.02509,
       "close": false,
       "asOf": {
         "season": 2026,
@@ -267,37 +209,105 @@
       },
       "nfl4th": {
         "wp": {
-          "go": 0.6551,
-          "punt": null,
-          "field goal": 0.62457
+          "go": 0.26939,
+          "punt": 0.25021,
+          "field goal": 0.2227
         },
         "call": "go",
-        "margin": 0.03053
+        "margin": 0.01918
       },
-      "teamCall": "field goal",
-      "coachWpLost": 0.03914,
-      "result": "Made a 25-yard field goal",
-      "description": "(2:21) 39-J.Bates 25 yard field goal is GOOD, Center-49-H.Hatten, Holder-3-J.Fox.",
+      "teamCall": "punt",
+      "coachWpLost": 0.02509,
+      "result": "Punted 44 yards",
+      "description": "(10:18) 10-B.Mann punts 44 yards to WAS 4, Center-41-R.Underwood, downed by PHI-83-J.Mundt.",
       "next": {
         "converted": false,
         "drive": {
-          "team": "MIN",
-          "startYardline100": 74,
-          "plays": 7,
-          "yards": 74,
-          "result": "touchdown"
+          "team": "WAS",
+          "startYardline100": 96,
+          "plays": 6,
+          "yards": 14,
+          "result": "punt"
         },
         "ended": null,
         "final": {
-          "away": 15,
-          "home": 19,
+          "away": 10,
+          "home": 27,
+          "overtime": false
+        }
+      }
+    },
+    {
+      "key": "2026_14_DEN_NYJ:2655",
+      "gameId": "2026_14_DEN_NYJ",
+      "week": 14,
+      "away": "DEN",
+      "home": "NYJ",
+      "offense": "NYJ",
+      "defense": "DEN",
+      "coach": "Aaron Glenn",
+      "quarter": 3,
+      "clock": 532,
+      "distance": 2,
+      "yardline100": 16,
+      "scoreDiff": -1,
+      "timeoutsOffense": 2,
+      "timeoutsDefense": 3,
+      "wp": {
+        "go": 0.42481,
+        "punt": null,
+        "field goal": 0.45775
+      },
+      "call": "field goal",
+      "margin": 0.03294,
+      "close": false,
+      "asOf": {
+        "season": 2026,
+        "week": 7
+      },
+      "nfl4th": {
+        "wp": {
+          "go": 0.41806,
+          "punt": null,
+          "field goal": 0.45775
+        },
+        "call": "field goal",
+        "margin": 0.03969
+      },
+      "teamCall": "field goal",
+      "coachWpLost": 0.0,
+      "result": "Made a 34-yard field goal",
+      "description": "(8:52) 19-J.Sanders 34 yard field goal is GOOD, Center-42-T.Hennessy, Holder-14-A.McNamara.",
+      "next": {
+        "converted": false,
+        "drive": {
+          "team": "DEN",
+          "startYardline100": 70,
+          "plays": 4,
+          "yards": 12,
+          "result": "punt"
+        },
+        "ended": null,
+        "final": {
+          "away": 24,
+          "home": 22,
           "overtime": false
         }
       }
     }
   ],
-  "coachWpLost": 0.06494,
+  "coachWpLost": 0.06372,
   "history": [
+    {
+      "date": "2026-12-17",
+      "keys": [
+        "2026_07_CLE_TEN:2002",
+        "2026_11_NO_CHI:1920",
+        "2026_07_IND_MIN:494",
+        "2026_08_PHI_WAS:2637",
+        "2026_14_DEN_NYJ:2655"
+      ]
+    },
     {
       "date": "2026-12-16",
       "keys": [
@@ -486,16 +496,6 @@
         "2026_07_NE_CHI:344",
         "2026_11_MIN_SF:458",
         "2026_09_NYJ_KC:2147"
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "keys": [
-        "2026_10_PIT_CIN:1328",
-        "2026_07_GB_DET:332",
-        "2026_07_CLE_TEN:2912",
-        "2026_09_TB_CHI:2942",
-        "2026_09_NYG_PHI:1129"
       ]
     }
   ]

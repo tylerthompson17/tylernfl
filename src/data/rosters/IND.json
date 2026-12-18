@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "IND",
   "week": 15,
-  "updated": "2026-12-16T04:34:50Z",
+  "updated": "2026-12-18T04:32:49Z",
   "groups": [
     {
       "key": "offense",
@@ -355,8 +355,8 @@
       "number": 83,
       "position": "TE",
       "group": "offense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 77,
       "weight": 240,
       "age": 28,
@@ -940,8 +940,8 @@
       "number": 1,
       "position": "CB",
       "group": "defense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 75,
       "weight": 190,
       "age": 25,
@@ -992,6 +992,21 @@
       "age": 27,
       "experience": 4,
       "college": "Nebraska"
+    },
+    {
+      "gsisId": "00-0038848",
+      "name": "Anthony Kendall",
+      "slug": "anthony-kendall",
+      "number": 30,
+      "position": "CB",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 70,
+      "weight": 188,
+      "age": 27,
+      "experience": 3,
+      "college": "Baldwin Wallace College"
     },
     {
       "gsisId": "00-0041320",
