@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "NYG",
   "week": 15,
-  "updated": "2026-12-18T04:32:49Z",
+  "updated": "2026-12-19T03:30:16Z",
   "groups": [
     {
       "key": "offense",
@@ -580,8 +580,8 @@
       "number": 53,
       "position": "C",
       "group": "offense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 76,
       "weight": 315,
       "age": 27,
@@ -595,8 +595,8 @@
       "number": 60,
       "position": "C",
       "group": "offense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 77,
       "weight": 305,
       "age": 25,
@@ -977,6 +977,21 @@
       "age": 25,
       "experience": 3,
       "college": "Maryland"
+    },
+    {
+      "gsisId": "00-0039372",
+      "name": "Jarvis Brownlee Jr.",
+      "slug": "jarvis-brownlee-jr",
+      "number": 2,
+      "position": "CB",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 70,
+      "weight": 194,
+      "age": 25,
+      "experience": 2,
+      "college": "Louisville; Florida"
     },
     {
       "gsisId": "00-0041462",

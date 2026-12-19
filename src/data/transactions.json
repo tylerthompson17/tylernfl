@@ -3,7 +3,7 @@
   "week": 15,
   "movesWeek": 15,
   "comparedToWeek": 14,
-  "updated": "2026-12-18T15:59:10Z",
+  "updated": "2026-12-19T03:30:16Z",
   "categories": [
     {
       "key": "game-status",
@@ -254,6 +254,20 @@
       "priority": 110
     },
     {
+      "playerId": "00-0039446",
+      "player": "Bryan Hudson",
+      "position": "C",
+      "team": "NYG",
+      "fromTeam": null,
+      "type": "status",
+      "practiceSquad": false,
+      "note": "Placed on reserve list",
+      "category": "reserve",
+      "snapShare": 1.0,
+      "starter": true,
+      "priority": 10
+    },
+    {
       "playerId": "00-0039158",
       "player": "Blake Freeland",
       "position": "T",
@@ -436,48 +450,6 @@
       "priority": 150
     },
     {
-      "playerId": "00-0039692",
-      "player": "Dell Pettus",
-      "position": "FS",
-      "team": "NE",
-      "fromTeam": null,
-      "type": "released",
-      "practiceSquad": false,
-      "note": "Released",
-      "category": "released",
-      "snapShare": 0.19,
-      "starter": false,
-      "priority": 150
-    },
-    {
-      "playerId": "00-0039372",
-      "player": "Jarvis Brownlee Jr.",
-      "position": "CB",
-      "team": "NYJ",
-      "fromTeam": null,
-      "type": "released",
-      "practiceSquad": false,
-      "note": "Released",
-      "category": "released",
-      "snapShare": 0.53,
-      "starter": true,
-      "priority": 50
-    },
-    {
-      "playerId": "00-0038407",
-      "player": "Jaylon Jones",
-      "position": "CB",
-      "team": "TEN",
-      "fromTeam": null,
-      "type": "released",
-      "practiceSquad": false,
-      "note": "Released",
-      "category": "released",
-      "snapShare": 0.21,
-      "starter": false,
-      "priority": 150
-    },
-    {
       "playerId": "00-0038966",
       "player": "Natrone Brooks",
       "position": "CB",
@@ -488,6 +460,20 @@
       "note": "Joined practice squad from IND",
       "category": "practice-squad",
       "snapShare": 0.01,
+      "starter": false,
+      "priority": 370
+    },
+    {
+      "playerId": "00-0039692",
+      "player": "Dell Pettus",
+      "position": "FS",
+      "team": "BUF",
+      "fromTeam": "NE",
+      "type": "joined",
+      "practiceSquad": true,
+      "note": "Joined practice squad from NE",
+      "category": "practice-squad",
+      "snapShare": 0.19,
       "starter": false,
       "priority": 370
     },
@@ -516,6 +502,48 @@
       "note": "Joined practice squad from PHI",
       "category": "practice-squad",
       "snapShare": 0.15,
+      "starter": false,
+      "priority": 370
+    },
+    {
+      "playerId": "00-0039372",
+      "player": "Jarvis Brownlee Jr.",
+      "position": "CB",
+      "team": "NYG",
+      "fromTeam": "NYJ",
+      "type": "joined",
+      "practiceSquad": true,
+      "note": "Joined practice squad from NYJ",
+      "category": "practice-squad",
+      "snapShare": 0.53,
+      "starter": true,
+      "priority": 270
+    },
+    {
+      "playerId": "00-0038098",
+      "player": "Pierre Strong",
+      "position": "RB",
+      "team": "PIT",
+      "fromTeam": "GB",
+      "type": "joined",
+      "practiceSquad": true,
+      "note": "Joined practice squad from GB",
+      "category": "practice-squad",
+      "snapShare": 0.33,
+      "starter": false,
+      "priority": 370
+    },
+    {
+      "playerId": "00-0041315",
+      "player": "David Blay Jr.",
+      "position": "DT",
+      "team": "TB",
+      "fromTeam": "LV",
+      "type": "joined",
+      "practiceSquad": true,
+      "note": "Joined practice squad from LV",
+      "category": "practice-squad",
+      "snapShare": null,
       "starter": false,
       "priority": 370
     },
@@ -940,20 +968,6 @@
       "priority": 370
     },
     {
-      "playerId": "00-0038098",
-      "player": "Pierre Strong",
-      "position": "RB",
-      "team": "GB",
-      "fromTeam": null,
-      "type": "released",
-      "practiceSquad": true,
-      "note": "Released from practice squad",
-      "category": "practice-squad",
-      "snapShare": 0.33,
-      "starter": false,
-      "priority": 370
-    },
-    {
       "playerId": "00-0033854",
       "player": "Dare Ogunbowale",
       "position": "RB",
@@ -982,20 +996,6 @@
       "priority": 370
     },
     {
-      "playerId": "00-0041315",
-      "player": "David Blay Jr.",
-      "position": "DT",
-      "team": "LV",
-      "fromTeam": null,
-      "type": "released",
-      "practiceSquad": true,
-      "note": "Released from practice squad",
-      "category": "practice-squad",
-      "snapShare": null,
-      "starter": false,
-      "priority": 370
-    },
-    {
       "playerId": "00-0041542",
       "player": "Malick Meiga",
       "position": "WR",
@@ -1020,6 +1020,20 @@
       "note": "Released from practice squad",
       "category": "practice-squad",
       "snapShare": null,
+      "starter": false,
+      "priority": 370
+    },
+    {
+      "playerId": "00-0039277",
+      "player": "Jimmy Ciarlo",
+      "position": "ILB",
+      "team": "TEN",
+      "fromTeam": null,
+      "type": "released",
+      "practiceSquad": true,
+      "note": "Released from practice squad",
+      "category": "practice-squad",
+      "snapShare": 0.0,
       "starter": false,
       "priority": 370
     }
