@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "throughWeek": 15,
-  "updated": "2026-12-21T01:33:11Z",
+  "updated": "2026-12-21T04:53:04Z",
   "teams": [
     {
       "team": "BUF",
@@ -567,47 +567,20 @@
       "streak": "L1",
       "divisionRank": 1,
       "conferenceRank": 2,
-      "divisionTiebreak": null,
+      "divisionTiebreak": "head_to_head",
       "conferenceTiebreak": null
     },
     {
       "team": "DET",
       "conference": "NFC",
       "division": "NFC North",
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0,
-      "pct": 0.769,
-      "pointsFor": 374,
-      "pointsAgainst": 295,
-      "diff": 79,
-      "divisionRecord": [
-        2,
-        1,
-        0
-      ],
-      "conferenceRecord": [
-        6,
-        2,
-        0
-      ],
-      "streak": "W2",
-      "divisionRank": 2,
-      "conferenceRank": 5,
-      "divisionTiebreak": "head_to_head",
-      "conferenceTiebreak": "division_order"
-    },
-    {
-      "team": "MIN",
-      "conference": "NFC",
-      "division": "NFC North",
-      "wins": 10,
-      "losses": 3,
-      "ties": 0,
-      "pct": 0.769,
-      "pointsFor": 254,
-      "pointsAgainst": 201,
-      "diff": 53,
+      "pct": 0.786,
+      "pointsFor": 401,
+      "pointsAgainst": 319,
+      "diff": 82,
       "divisionRecord": [
         3,
         1,
@@ -619,10 +592,37 @@
         0
       ],
       "streak": "W3",
+      "divisionRank": 2,
+      "conferenceRank": 5,
+      "divisionTiebreak": "head_to_head",
+      "conferenceTiebreak": null
+    },
+    {
+      "team": "MIN",
+      "conference": "NFC",
+      "division": "NFC North",
+      "wins": 10,
+      "losses": 4,
+      "ties": 0,
+      "pct": 0.714,
+      "pointsFor": 278,
+      "pointsAgainst": 228,
+      "diff": 50,
+      "divisionRecord": [
+        3,
+        2,
+        0
+      ],
+      "conferenceRecord": [
+        7,
+        3,
+        0
+      ],
+      "streak": "L1",
       "divisionRank": 3,
       "conferenceRank": 6,
-      "divisionTiebreak": "head_to_head",
-      "conferenceTiebreak": "division_order"
+      "divisionTiebreak": null,
+      "conferenceTiebreak": null
     },
     {
       "team": "GB",
