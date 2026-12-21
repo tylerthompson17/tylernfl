@@ -77,6 +77,24 @@
   "rows": [
     {
       "rank": 1,
+      "playerId": "00-0039139",
+      "player": "Jahmyr Gibbs",
+      "team": "DET",
+      "position": "RB",
+      "teamGames": 14,
+      "qualified": true,
+      "values": {
+        "games": 13,
+        "carries": 286,
+        "rushing_yards": 1470,
+        "rushing_tds": 19,
+        "rushing_first_downs": 86,
+        "rushing_fumbles_lost": 1,
+        "rush_ypc": 5.1
+      }
+    },
+    {
+      "rank": 2,
       "playerId": "00-0037248",
       "player": "James Cook",
       "team": "BUF",
@@ -94,7 +112,7 @@
       }
     },
     {
-      "rank": 2,
+      "rank": 3,
       "playerId": "00-0036555",
       "player": "Chuba Hubbard",
       "team": "CAR",
@@ -109,24 +127,6 @@
         "rushing_first_downs": 81,
         "rushing_fumbles_lost": 0,
         "rush_ypc": 4.9
-      }
-    },
-    {
-      "rank": 3,
-      "playerId": "00-0039139",
-      "player": "Jahmyr Gibbs",
-      "team": "DET",
-      "position": "RB",
-      "teamGames": 13,
-      "qualified": true,
-      "values": {
-        "games": 12,
-        "carries": 260,
-        "rushing_yards": 1337,
-        "rushing_tds": 17,
-        "rushing_first_downs": 82,
-        "rushing_fumbles_lost": 1,
-        "rush_ypc": 5.1
       }
     },
     {
@@ -419,6 +419,24 @@
     },
     {
       "rank": 20,
+      "playerId": "00-0033293",
+      "player": "Aaron Jones",
+      "team": "MIN",
+      "position": "RB",
+      "teamGames": 14,
+      "qualified": true,
+      "values": {
+        "games": 14,
+        "carries": 172,
+        "rushing_yards": 713,
+        "rushing_tds": 5,
+        "rushing_first_downs": 30,
+        "rushing_fumbles_lost": 1,
+        "rush_ypc": 4.1
+      }
+    },
+    {
+      "rank": 21,
       "playerId": "00-0040198",
       "player": "Ollie Gordon II",
       "team": "MIA",
@@ -433,24 +451,6 @@
         "rushing_first_downs": 36,
         "rushing_fumbles_lost": 0,
         "rush_ypc": 4.4
-      }
-    },
-    {
-      "rank": 21,
-      "playerId": "00-0033293",
-      "player": "Aaron Jones",
-      "team": "MIN",
-      "position": "RB",
-      "teamGames": 13,
-      "qualified": true,
-      "values": {
-        "games": 13,
-        "carries": 164,
-        "rushing_yards": 681,
-        "rushing_tds": 5,
-        "rushing_first_downs": 30,
-        "rushing_fumbles_lost": 1,
-        "rush_ypc": 4.2
       }
     },
     {
@@ -761,6 +761,24 @@
     },
     {
       "rank": 39,
+      "playerId": "00-0037525",
+      "player": "Jordan Mason",
+      "team": "MIN",
+      "position": "RB",
+      "teamGames": 14,
+      "qualified": true,
+      "values": {
+        "games": 10,
+        "carries": 117,
+        "rushing_yards": 456,
+        "rushing_tds": 4,
+        "rushing_first_downs": 25,
+        "rushing_fumbles_lost": 0,
+        "rush_ypc": 3.9
+      }
+    },
+    {
+      "rank": 40,
       "playerId": "00-0038120",
       "player": "Breece Hall",
       "team": "NYJ",
@@ -778,7 +796,7 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 41,
       "playerId": "00-0036973",
       "player": "Travis Etienne",
       "team": "NO",
@@ -793,24 +811,6 @@
         "rushing_first_downs": 20,
         "rushing_fumbles_lost": 0,
         "rush_ypc": 4.2
-      }
-    },
-    {
-      "rank": 41,
-      "playerId": "00-0037525",
-      "player": "Jordan Mason",
-      "team": "MIN",
-      "position": "RB",
-      "teamGames": 13,
-      "qualified": true,
-      "values": {
-        "games": 9,
-        "carries": 109,
-        "rushing_yards": 430,
-        "rushing_tds": 4,
-        "rushing_first_downs": 24,
-        "rushing_fumbles_lost": 0,
-        "rush_ypc": 3.9
       }
     },
     {
@@ -1143,7 +1143,7 @@
       "player": "Sione Vaki",
       "team": "DET",
       "position": "RB",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
         "games": 13,
@@ -1557,7 +1557,7 @@
       "player": "Kyler Murray",
       "team": "MIN",
       "position": "QB",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
         "games": 6,
@@ -2417,24 +2417,6 @@
     },
     {
       "rank": 131,
-      "playerId": "00-0033106",
-      "player": "Jared Goff",
-      "team": "DET",
-      "position": "QB",
-      "teamGames": 13,
-      "qualified": false,
-      "values": {
-        "games": 13,
-        "carries": 40,
-        "rushing_yards": 59,
-        "rushing_tds": 2,
-        "rushing_first_downs": 12,
-        "rushing_fumbles_lost": 1,
-        "rush_ypc": 1.5
-      }
-    },
-    {
-      "rank": 131,
       "playerId": "00-0040177",
       "player": "Jordan James",
       "team": "SF",
@@ -2470,12 +2452,30 @@
       }
     },
     {
+      "rank": 133,
+      "playerId": "00-0033106",
+      "player": "Jared Goff",
+      "team": "DET",
+      "position": "QB",
+      "teamGames": 14,
+      "qualified": false,
+      "values": {
+        "games": 14,
+        "carries": 41,
+        "rushing_yards": 58,
+        "rushing_tds": 2,
+        "rushing_first_downs": 12,
+        "rushing_fumbles_lost": 1,
+        "rush_ypc": 1.4
+      }
+    },
+    {
       "rank": 134,
       "playerId": "00-0037197",
       "player": "Isiah Pacheco",
       "team": "DET",
       "position": "RB",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
         "games": 1,
@@ -3069,10 +3069,10 @@
       "player": "Tai Felton",
       "team": "MIN",
       "position": "WR",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
-        "games": 9,
+        "games": 10,
         "carries": 2,
         "rushing_yards": 33,
         "rushing_tds": 0,
@@ -3479,6 +3479,24 @@
     },
     {
       "rank": 189,
+      "playerId": "00-0029604",
+      "player": "Kirk Cousins",
+      "team": "MIN",
+      "position": "QB",
+      "teamGames": 14,
+      "qualified": false,
+      "values": {
+        "games": 15,
+        "carries": 40,
+        "rushing_yards": 22,
+        "rushing_tds": 2,
+        "rushing_first_downs": 10,
+        "rushing_fumbles_lost": 1,
+        "rush_ypc": 0.6
+      }
+    },
+    {
+      "rank": 189,
       "playerId": "00-0040568",
       "player": "Lan Larison",
       "team": "NE",
@@ -3496,7 +3514,7 @@
       }
     },
     {
-      "rank": 191,
+      "rank": 192,
       "playerId": "00-0041132",
       "player": "Deion Burks",
       "team": "IND",
@@ -3514,7 +3532,7 @@
       }
     },
     {
-      "rank": 191,
+      "rank": 192,
       "playerId": "00-0038397",
       "player": "Evan Hull",
       "team": "ARI",
@@ -3532,7 +3550,7 @@
       }
     },
     {
-      "rank": 191,
+      "rank": 192,
       "playerId": "00-0040021",
       "player": "Phil Mafah",
       "team": "NYG",
@@ -3550,7 +3568,7 @@
       }
     },
     {
-      "rank": 194,
+      "rank": 195,
       "playerId": "00-0033662",
       "player": "Cooper Rush",
       "team": "ATL",
@@ -3568,15 +3586,15 @@
       }
     },
     {
-      "rank": 194,
+      "rank": 195,
       "playerId": "00-0037240",
       "player": "Jameson Williams",
       "team": "DET",
       "position": "WR",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
-        "games": 13,
+        "games": 14,
         "carries": 4,
         "rushing_yards": 20,
         "rushing_tds": 1,
@@ -3586,7 +3604,7 @@
       }
     },
     {
-      "rank": 194,
+      "rank": 195,
       "playerId": "00-0035537",
       "player": "Ty Johnson",
       "team": "BUF",
@@ -3604,7 +3622,7 @@
       }
     },
     {
-      "rank": 197,
+      "rank": 198,
       "playerId": "00-0036727",
       "player": "Adam Prentice",
       "team": "DEN",
@@ -3622,7 +3640,7 @@
       }
     },
     {
-      "rank": 197,
+      "rank": 198,
       "playerId": "00-0039577",
       "player": "Kedon Slovis",
       "team": "ARI",
@@ -3640,25 +3658,7 @@
       }
     },
     {
-      "rank": 197,
-      "playerId": "00-0029604",
-      "player": "Kirk Cousins",
-      "team": "MIN",
-      "position": "QB",
-      "teamGames": 13,
-      "qualified": false,
-      "values": {
-        "games": 14,
-        "carries": 39,
-        "rushing_yards": 19,
-        "rushing_tds": 2,
-        "rushing_first_downs": 9,
-        "rushing_fumbles_lost": 1,
-        "rush_ypc": 0.5
-      }
-    },
-    {
-      "rank": 197,
+      "rank": 198,
       "playerId": "00-0040886",
       "player": "Nicholas Singleton",
       "team": "TEN",
@@ -3676,7 +3676,7 @@
       }
     },
     {
-      "rank": 197,
+      "rank": 198,
       "playerId": "00-0038359",
       "player": "Xavier Smith",
       "team": "LAR",
@@ -3749,6 +3749,24 @@
     },
     {
       "rank": 205,
+      "playerId": "00-0038994",
+      "player": "Jordan Addison",
+      "team": "MIN",
+      "position": "WR",
+      "teamGames": 14,
+      "qualified": false,
+      "values": {
+        "games": 10,
+        "carries": 4,
+        "rushing_yards": 17,
+        "rushing_tds": 0,
+        "rushing_first_downs": 1,
+        "rushing_fumbles_lost": 0,
+        "rush_ypc": 4.2
+      }
+    },
+    {
+      "rank": 206,
       "playerId": "00-0041117",
       "player": "Athan Kaliakmanis",
       "team": "WAS",
@@ -3766,7 +3784,7 @@
       }
     },
     {
-      "rank": 205,
+      "rank": 206,
       "playerId": "00-0034827",
       "player": "DJ Moore",
       "team": "BUF",
@@ -3784,7 +3802,7 @@
       }
     },
     {
-      "rank": 205,
+      "rank": 206,
       "playerId": "00-0036980",
       "player": "Elijah Moore",
       "team": "PHI",
@@ -3802,7 +3820,7 @@
       }
     },
     {
-      "rank": 205,
+      "rank": 206,
       "playerId": "00-0041194",
       "player": "Jack Strand",
       "team": "ATL",
@@ -3820,7 +3838,7 @@
       }
     },
     {
-      "rank": 205,
+      "rank": 206,
       "playerId": "00-0040981",
       "player": "Joe Fagnano",
       "team": "BAL",
@@ -3838,7 +3856,7 @@
       }
     },
     {
-      "rank": 205,
+      "rank": 206,
       "playerId": "00-0036924",
       "player": "Michael Carter",
       "team": "TEN",
@@ -3856,7 +3874,7 @@
       }
     },
     {
-      "rank": 205,
+      "rank": 206,
       "playerId": "00-0040134",
       "player": "Pat Bryant",
       "team": "DEN",
@@ -3874,7 +3892,7 @@
       }
     },
     {
-      "rank": 205,
+      "rank": 206,
       "playerId": "00-0038618",
       "player": "Xavier Hutchinson",
       "team": "HOU",
@@ -3892,7 +3910,7 @@
       }
     },
     {
-      "rank": 205,
+      "rank": 206,
       "playerId": "00-0041044",
       "player": "Zachariah Branch",
       "team": "ATL",
@@ -3910,7 +3928,7 @@
       }
     },
     {
-      "rank": 214,
+      "rank": 215,
       "playerId": "00-0041525",
       "player": "Chris Bell",
       "team": "MIA",
@@ -3928,7 +3946,7 @@
       }
     },
     {
-      "rank": 214,
+      "rank": 215,
       "playerId": "00-0035594",
       "player": "Travis Homer",
       "team": "PIT",
@@ -3946,7 +3964,7 @@
       }
     },
     {
-      "rank": 216,
+      "rank": 217,
       "playerId": "00-0036429",
       "player": "Charlie Woerner",
       "team": "ATL",
@@ -3964,15 +3982,15 @@
       }
     },
     {
-      "rank": 216,
+      "rank": 217,
       "playerId": "00-0036425",
       "player": "DeeJay Dallas",
       "team": "MIN",
       "position": "RB",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
-        "games": 13,
+        "games": 14,
         "carries": 4,
         "rushing_yards": 14,
         "rushing_tds": 0,
@@ -3982,15 +4000,15 @@
       }
     },
     {
-      "rank": 216,
+      "rank": 217,
       "playerId": "00-0040506",
       "player": "Myles Price",
       "team": "MIN",
       "position": "WR",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
-        "games": 11,
+        "games": 12,
         "carries": 2,
         "rushing_yards": 14,
         "rushing_tds": 0,
@@ -4000,12 +4018,12 @@
       }
     },
     {
-      "rank": 219,
+      "rank": 220,
       "playerId": "00-0041104",
       "player": "Demond Claiborne",
       "team": "MIN",
       "position": "RB",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
         "games": 4,
@@ -4018,7 +4036,25 @@
       }
     },
     {
-      "rank": 219,
+      "rank": 220,
+      "playerId": "00-0038896",
+      "player": "Jacob Saylors",
+      "team": "DET",
+      "position": "RB",
+      "teamGames": 14,
+      "qualified": false,
+      "values": {
+        "games": 13,
+        "carries": 5,
+        "rushing_yards": 13,
+        "rushing_tds": 0,
+        "rushing_first_downs": 0,
+        "rushing_fumbles_lost": 0,
+        "rush_ypc": 2.6
+      }
+    },
+    {
+      "rank": 220,
       "playerId": "00-0038606",
       "player": "Parker Washington",
       "team": "JAX",
@@ -4036,7 +4072,7 @@
       }
     },
     {
-      "rank": 219,
+      "rank": 220,
       "playerId": "00-0038996",
       "player": "Tucker Kraft",
       "team": "GB",
@@ -4054,7 +4090,7 @@
       }
     },
     {
-      "rank": 222,
+      "rank": 224,
       "playerId": "00-0039793",
       "player": "AJ Barner",
       "team": "SEA",
@@ -4072,7 +4108,7 @@
       }
     },
     {
-      "rank": 222,
+      "rank": 224,
       "playerId": "00-0040129",
       "player": "Emeka Egbuka",
       "team": "TB",
@@ -4090,7 +4126,7 @@
       }
     },
     {
-      "rank": 222,
+      "rank": 224,
       "playerId": "00-0039365",
       "player": "Jacob Cowing",
       "team": "SF",
@@ -4108,7 +4144,7 @@
       }
     },
     {
-      "rank": 222,
+      "rank": 224,
       "playerId": "00-0035662",
       "player": "Marquise Brown",
       "team": "PHI",
@@ -4126,7 +4162,7 @@
       }
     },
     {
-      "rank": 222,
+      "rank": 224,
       "playerId": "00-0037284",
       "player": "Matt Araiza",
       "team": "KC",
@@ -4144,7 +4180,7 @@
       }
     },
     {
-      "rank": 222,
+      "rank": 224,
       "playerId": "00-0040667",
       "player": "Matthew Golden",
       "team": "GB",
@@ -4162,7 +4198,7 @@
       }
     },
     {
-      "rank": 222,
+      "rank": 224,
       "playerId": "00-0036554",
       "player": "Nico Collins",
       "team": "HOU",
@@ -4180,7 +4216,7 @@
       }
     },
     {
-      "rank": 229,
+      "rank": 231,
       "playerId": "00-0037132",
       "player": "Britain Covey",
       "team": "PHI",
@@ -4198,7 +4234,7 @@
       }
     },
     {
-      "rank": 229,
+      "rank": 231,
       "playerId": "00-0040705",
       "player": "Chimere Dike",
       "team": "TEN",
@@ -4216,7 +4252,7 @@
       }
     },
     {
-      "rank": 229,
+      "rank": 231,
       "playerId": "00-0041069",
       "player": "Colbie Young",
       "team": "CIN",
@@ -4234,7 +4270,7 @@
       }
     },
     {
-      "rank": 229,
+      "rank": 231,
       "playerId": "00-0035640",
       "player": "DK Metcalf",
       "team": "PIT",
@@ -4252,7 +4288,7 @@
       }
     },
     {
-      "rank": 229,
+      "rank": 231,
       "playerId": "00-0039407",
       "player": "Dylan Laube",
       "team": "LV",
@@ -4270,7 +4306,7 @@
       }
     },
     {
-      "rank": 234,
+      "rank": 236,
       "playerId": "00-0028986",
       "player": "Case Keenum",
       "team": "CHI",
@@ -4288,7 +4324,7 @@
       }
     },
     {
-      "rank": 234,
+      "rank": 236,
       "playerId": "00-0041489",
       "player": "Germie Bernard",
       "team": "PIT",
@@ -4306,25 +4342,7 @@
       }
     },
     {
-      "rank": 234,
-      "playerId": "00-0038896",
-      "player": "Jacob Saylors",
-      "team": "DET",
-      "position": "RB",
-      "teamGames": 13,
-      "qualified": false,
-      "values": {
-        "games": 12,
-        "carries": 3,
-        "rushing_yards": 10,
-        "rushing_tds": 0,
-        "rushing_first_downs": 0,
-        "rushing_fumbles_lost": 0,
-        "rush_ypc": 3.3
-      }
-    },
-    {
-      "rank": 234,
+      "rank": 236,
       "playerId": "00-0036972",
       "player": "Mac Jones",
       "team": "SF",
@@ -4342,15 +4360,15 @@
       }
     },
     {
-      "rank": 238,
+      "rank": 239,
       "playerId": "00-0036963",
       "player": "Amon-Ra St. Brown",
       "team": "DET",
       "position": "WR",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
-        "games": 13,
+        "games": 14,
         "carries": 2,
         "rushing_yards": 9,
         "rushing_tds": 0,
@@ -4360,7 +4378,7 @@
       }
     },
     {
-      "rank": 238,
+      "rank": 239,
       "playerId": "00-0037267",
       "player": "Jerome Ford",
       "team": "ARI",
@@ -4378,7 +4396,7 @@
       }
     },
     {
-      "rank": 238,
+      "rank": 239,
       "playerId": "00-0040547",
       "player": "Nate Carter",
       "team": "KC",
@@ -4396,7 +4414,7 @@
       }
     },
     {
-      "rank": 238,
+      "rank": 239,
       "playerId": "00-0038544",
       "player": "Quentin Johnston",
       "team": "LAC",
@@ -4414,7 +4432,7 @@
       }
     },
     {
-      "rank": 238,
+      "rank": 239,
       "playerId": "00-0039107",
       "player": "Stetson Bennett",
       "team": "LAR",
@@ -4432,7 +4450,7 @@
       }
     },
     {
-      "rank": 238,
+      "rank": 239,
       "playerId": "00-0040128",
       "player": "Tyler Warren",
       "team": "IND",
@@ -4450,7 +4468,7 @@
       }
     },
     {
-      "rank": 244,
+      "rank": 245,
       "playerId": "00-0038389",
       "player": "Israel Abanikanda",
       "team": "DAL",
@@ -4468,7 +4486,7 @@
       }
     },
     {
-      "rank": 244,
+      "rank": 245,
       "playerId": "00-0036894",
       "player": "Pat Freiermuth",
       "team": "PIT",
@@ -4486,7 +4504,7 @@
       }
     },
     {
-      "rank": 246,
+      "rank": 247,
       "playerId": "00-0035500",
       "player": "Greg Dortch",
       "team": "BUF",
@@ -4504,7 +4522,7 @@
       }
     },
     {
-      "rank": 246,
+      "rank": 247,
       "playerId": "00-0038997",
       "player": "Josh Downs",
       "team": "KC",
@@ -4522,7 +4540,7 @@
       }
     },
     {
-      "rank": 246,
+      "rank": 247,
       "playerId": "00-0026300",
       "player": "Josh Johnson",
       "team": "ARI",
@@ -4540,7 +4558,7 @@
       }
     },
     {
-      "rank": 246,
+      "rank": 247,
       "playerId": "00-0040429",
       "player": "Josh Williams",
       "team": "TB",
@@ -4558,7 +4576,7 @@
       }
     },
     {
-      "rank": 246,
+      "rank": 247,
       "playerId": "00-0040234",
       "player": "Quinn Ewers",
       "team": "JAX",
@@ -4576,7 +4594,7 @@
       }
     },
     {
-      "rank": 246,
+      "rank": 247,
       "playerId": "00-0036646",
       "player": "Simi Fehoko",
       "team": "ARI",
@@ -4594,7 +4612,7 @@
       }
     },
     {
-      "rank": 252,
+      "rank": 253,
       "playerId": "00-0034959",
       "player": "Andrew Beck",
       "team": "NYJ",
@@ -4612,7 +4630,7 @@
       }
     },
     {
-      "rank": 252,
+      "rank": 253,
       "playerId": "00-0041561",
       "player": "Carson Beck",
       "team": "ARI",
@@ -4630,7 +4648,7 @@
       }
     },
     {
-      "rank": 252,
+      "rank": 253,
       "playerId": "00-0037247",
       "player": "George Pickens",
       "team": "DAL",
@@ -4648,7 +4666,7 @@
       }
     },
     {
-      "rank": 252,
+      "rank": 253,
       "playerId": "00-0038783",
       "player": "Nate Adkins",
       "team": "DEN",
@@ -4666,7 +4684,7 @@
       }
     },
     {
-      "rank": 256,
+      "rank": 257,
       "playerId": "00-0039359",
       "player": "Cade Stover",
       "team": "HOU",
@@ -4684,12 +4702,12 @@
       }
     },
     {
-      "rank": 256,
+      "rank": 257,
       "playerId": "00-0032950",
       "player": "Carson Wentz",
       "team": "MIN",
       "position": "QB",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
         "games": 4,
@@ -4702,7 +4720,7 @@
       }
     },
     {
-      "rank": 256,
+      "rank": 257,
       "playerId": "00-0039868",
       "player": "Troy Franklin",
       "team": "DEN",
@@ -4720,7 +4738,7 @@
       }
     },
     {
-      "rank": 256,
+      "rank": 257,
       "playerId": "00-0038040",
       "player": "Zamir White",
       "team": "NO",
@@ -4738,7 +4756,7 @@
       }
     },
     {
-      "rank": 260,
+      "rank": 261,
       "playerId": "00-0039816",
       "player": "Anthony Gould",
       "team": "IND",
@@ -4756,7 +4774,7 @@
       }
     },
     {
-      "rank": 260,
+      "rank": 261,
       "playerId": "00-0035567",
       "player": "Craig Reynolds",
       "team": "WAS",
@@ -4774,7 +4792,7 @@
       }
     },
     {
-      "rank": 260,
+      "rank": 261,
       "playerId": "00-0037238",
       "player": "Drake London",
       "team": "ATL",
@@ -4792,7 +4810,7 @@
       }
     },
     {
-      "rank": 260,
+      "rank": 261,
       "playerId": "00-0035289",
       "player": "Gardner Minshew",
       "team": "ARI",
@@ -4810,7 +4828,7 @@
       }
     },
     {
-      "rank": 260,
+      "rank": 261,
       "playerId": "00-0041029",
       "player": "Jordyn Tyson",
       "team": "NO",
@@ -4828,7 +4846,7 @@
       }
     },
     {
-      "rank": 260,
+      "rank": 261,
       "playerId": "00-0040590",
       "player": "Konata Mumpfield",
       "team": "LAR",
@@ -4846,7 +4864,7 @@
       }
     },
     {
-      "rank": 260,
+      "rank": 261,
       "playerId": "00-0029892",
       "player": "Kyle Juszczyk",
       "team": "SF",
@@ -4864,7 +4882,7 @@
       }
     },
     {
-      "rank": 260,
+      "rank": 261,
       "playerId": "00-0041178",
       "player": "Robert Henry Jr.",
       "team": "WAS",
@@ -4882,7 +4900,7 @@
       }
     },
     {
-      "rank": 260,
+      "rank": 261,
       "playerId": "00-0037744",
       "player": "Trey McBride",
       "team": "ARI",
@@ -4900,7 +4918,7 @@
       }
     },
     {
-      "rank": 269,
+      "rank": 270,
       "playerId": "00-0038046",
       "player": "Charlie Kolar",
       "team": "LAC",
@@ -4918,7 +4936,7 @@
       }
     },
     {
-      "rank": 269,
+      "rank": 270,
       "playerId": "00-0039471",
       "player": "Frank Gore Jr.",
       "team": "BUF",
@@ -4936,7 +4954,7 @@
       }
     },
     {
-      "rank": 269,
+      "rank": 270,
       "playerId": "00-0040205",
       "player": "Kalel Mullings",
       "team": "TEN",
@@ -4954,7 +4972,7 @@
       }
     },
     {
-      "rank": 269,
+      "rank": 270,
       "playerId": "00-0041032",
       "player": "Kenyon Sadiq",
       "team": "NYJ",
@@ -4972,7 +4990,7 @@
       }
     },
     {
-      "rank": 269,
+      "rank": 270,
       "playerId": "00-0036909",
       "player": "Khyiris Tonga",
       "team": "KC",
@@ -4990,7 +5008,7 @@
       }
     },
     {
-      "rank": 269,
+      "rank": 270,
       "playerId": "00-0039410",
       "player": "Ryan Flournoy",
       "team": "DAL",
@@ -5008,7 +5026,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0027973",
       "player": "Andy Dalton",
       "team": "ATL",
@@ -5026,7 +5044,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0039338",
       "player": "Brock Bowers",
       "team": "LV",
@@ -5044,7 +5062,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0034351",
       "player": "Dallas Goedert",
       "team": "PHI",
@@ -5062,7 +5080,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0033854",
       "player": "Dare Ogunbowale",
       "team": "HOU",
@@ -5080,7 +5098,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0038621",
       "player": "DeMario Douglas",
       "team": "NE",
@@ -5098,7 +5116,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0040563",
       "player": "Efton Chism III",
       "team": "NE",
@@ -5116,7 +5134,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0034960",
       "player": "Jakobi Meyers",
       "team": "JAX",
@@ -5134,25 +5152,7 @@
       }
     },
     {
-      "rank": 275,
-      "playerId": "00-0038994",
-      "player": "Jordan Addison",
-      "team": "MIN",
-      "position": "WR",
-      "teamGames": 13,
-      "qualified": false,
-      "values": {
-        "games": 9,
-        "carries": 3,
-        "rushing_yards": 2,
-        "rushing_tds": 0,
-        "rushing_first_downs": 0,
-        "rushing_fumbles_lost": 0,
-        "rush_ypc": 0.7
-      }
-    },
-    {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0040238",
       "player": "LeQuint Allen Jr.",
       "team": "JAX",
@@ -5170,7 +5170,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0031595",
       "player": "Michael Burton",
       "team": "CLE",
@@ -5188,7 +5188,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0039066",
       "player": "Michael Mayer",
       "team": "LV",
@@ -5206,7 +5206,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0040189",
       "player": "Oronde Gadsden II",
       "team": "LAC",
@@ -5224,15 +5224,15 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0039065",
       "player": "Sam LaPorta",
       "team": "DET",
       "position": "TE",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
-        "games": 13,
+        "games": 14,
         "carries": 1,
         "rushing_yards": 2,
         "rushing_tds": 0,
@@ -5242,7 +5242,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 276,
       "playerId": "00-0038977",
       "player": "Tank Dell",
       "team": "HOU",
@@ -5661,7 +5661,7 @@
       "player": "Joshua Dobbs",
       "team": "DET",
       "position": "QB",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
         "games": 1,
@@ -5841,10 +5841,10 @@
       "player": "Justin Jefferson",
       "team": "MIN",
       "position": "WR",
-      "teamGames": 13,
+      "teamGames": 14,
       "qualified": false,
       "values": {
-        "games": 12,
+        "games": 13,
         "carries": 2,
         "rushing_yards": -10,
         "rushing_tds": 0,
