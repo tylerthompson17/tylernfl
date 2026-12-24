@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "BAL",
   "week": 16,
-  "updated": "2026-12-23T16:55:49Z",
+  "updated": "2026-12-24T16:53:56Z",
   "groups": [
     {
       "key": "offense",
@@ -835,8 +835,8 @@
       "number": 56,
       "position": "OLB",
       "group": "defense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 74,
       "weight": 265,
       "age": 24,
@@ -992,6 +992,21 @@
       "age": 31,
       "experience": 9,
       "college": "Colorado"
+    },
+    {
+      "gsisId": "00-0040489",
+      "name": "Greedy Vance",
+      "slug": "greedy-vance",
+      "number": 22,
+      "position": "CB",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 70,
+      "weight": 177,
+      "age": 25,
+      "experience": 1,
+      "college": "USC; Florida State; Louisville"
     },
     {
       "gsisId": "00-0039234",

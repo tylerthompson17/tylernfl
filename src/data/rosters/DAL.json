@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "DAL",
   "week": 16,
-  "updated": "2026-12-23T16:55:49Z",
+  "updated": "2026-12-24T16:53:56Z",
   "groups": [
     {
       "key": "offense",
@@ -355,8 +355,8 @@
       "number": 87,
       "position": "TE",
       "group": "offense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 77,
       "weight": 250,
       "age": 27,
@@ -1007,6 +1007,21 @@
       "age": 23,
       "experience": 0,
       "college": "Florida"
+    },
+    {
+      "gsisId": "00-0038646",
+      "name": "Alex Austin",
+      "slug": "alex-austin",
+      "number": 38,
+      "position": "CB",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 73,
+      "weight": 191,
+      "age": 25,
+      "experience": 3,
+      "college": "Oregon State"
     },
     {
       "gsisId": "00-0039586",

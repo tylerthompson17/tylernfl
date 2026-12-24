@@ -1,70 +1,12 @@
 {
-  "date": "2026-12-23",
-  "number": 60,
+  "date": "2026-12-24",
+  "number": 61,
   "season": 2026,
   "modelVersion": "nfl4th-ecb7293",
   "closeMargin": 0.02,
   "plays": [
     {
-      "key": "2026_13_JAX_CHI:1642",
-      "gameId": "2026_13_JAX_CHI",
-      "week": 13,
-      "away": "JAX",
-      "home": "CHI",
-      "offense": "JAX",
-      "defense": "CHI",
-      "coach": "Liam Coen",
-      "quarter": 2,
-      "clock": 458,
-      "distance": 9,
-      "yardline100": 15,
-      "scoreDiff": 6,
-      "timeoutsOffense": 2,
-      "timeoutsDefense": 3,
-      "wp": {
-        "go": 0.65834,
-        "punt": null,
-        "field goal": 0.69173
-      },
-      "call": "field goal",
-      "margin": 0.03339,
-      "close": false,
-      "asOf": {
-        "season": 2026,
-        "week": 7
-      },
-      "nfl4th": {
-        "wp": {
-          "go": 0.65353,
-          "punt": null,
-          "field goal": 0.69173
-        },
-        "call": "field goal",
-        "margin": 0.0382
-      },
-      "teamCall": "field goal",
-      "coachWpLost": 0.0,
-      "result": "Made a 33-yard field goal",
-      "description": "(7:38) 39-C.Little 33 yard field goal is GOOD, Center-46-R.Matiscik, Holder-9-L.Cooke.",
-      "next": {
-        "converted": false,
-        "drive": {
-          "team": "CHI",
-          "startYardline100": 68,
-          "plays": 3,
-          "yards": 6,
-          "result": "punt"
-        },
-        "ended": null,
-        "final": {
-          "away": 9,
-          "home": 27,
-          "overtime": false
-        }
-      }
-    },
-    {
-      "key": "2026_08_LV_NYJ:1138",
+      "key": "2026_08_LV_NYJ:4079",
       "gameId": "2026_08_LV_NYJ",
       "week": 8,
       "away": "LV",
@@ -72,20 +14,20 @@
       "offense": "LV",
       "defense": "NYJ",
       "coach": "Klint Kubiak",
-      "quarter": 2,
-      "clock": 900,
-      "distance": 11,
-      "yardline100": 69,
-      "scoreDiff": 1,
-      "timeoutsOffense": 3,
-      "timeoutsDefense": 3,
+      "quarter": 4,
+      "clock": 31,
+      "distance": 5,
+      "yardline100": 35,
+      "scoreDiff": 2,
+      "timeoutsOffense": 2,
+      "timeoutsDefense": 0,
       "wp": {
-        "go": 0.47639,
-        "punt": 0.5147,
-        "field goal": null
+        "go": 0.88633,
+        "punt": 0.83776,
+        "field goal": 0.8661
       },
-      "call": "punt",
-      "margin": 0.03831,
+      "call": "go",
+      "margin": 0.02023,
       "close": false,
       "asOf": {
         "season": 2026,
@@ -93,25 +35,25 @@
       },
       "nfl4th": {
         "wp": {
-          "go": 0.46851,
-          "punt": 0.51214,
-          "field goal": null
+          "go": 0.87788,
+          "punt": 0.83776,
+          "field goal": 0.8661
         },
-        "call": "punt",
-        "margin": 0.04363
+        "call": "go",
+        "margin": 0.01178
       },
-      "teamCall": "punt",
-      "coachWpLost": 0.0,
-      "result": "Punted 57 yards",
-      "description": "(15:00) 6-A.Cole punts 57 yards to NYJ 12, Center-47-A.Ward. 18-I.Williams to NYJ 30 for 18 yards (81-D.Young; 48-C.Slone).",
+      "teamCall": "field goal",
+      "coachWpLost": 0.02023,
+      "result": "Made a 53-yard field goal",
+      "description": "(:31) 14-M.Gay 53 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole.",
       "next": {
         "converted": false,
         "drive": {
           "team": "NYJ",
-          "startYardline100": 70,
-          "plays": 8,
-          "yards": 70,
-          "result": "touchdown"
+          "startYardline100": 65,
+          "plays": 3,
+          "yards": 30,
+          "result": "turnover"
         },
         "ended": null,
         "final": {
@@ -122,28 +64,28 @@
       }
     },
     {
-      "key": "2026_14_IND_PHI:134",
-      "gameId": "2026_14_IND_PHI",
-      "week": 14,
-      "away": "IND",
-      "home": "PHI",
-      "offense": "PHI",
-      "defense": "IND",
-      "coach": "Nick Sirianni",
-      "quarter": 1,
-      "clock": 816,
-      "distance": 2,
-      "yardline100": 62,
-      "scoreDiff": 0,
+      "key": "2026_08_BAL_BUF:1964",
+      "gameId": "2026_08_BAL_BUF",
+      "week": 8,
+      "away": "BAL",
+      "home": "BUF",
+      "offense": "BAL",
+      "defense": "BUF",
+      "coach": "Jesse Minter",
+      "quarter": 2,
+      "clock": 273,
+      "distance": 5,
+      "yardline100": 72,
+      "scoreDiff": -6,
       "timeoutsOffense": 3,
       "timeoutsDefense": 3,
       "wp": {
-        "go": 0.54837,
-        "punt": 0.52624,
+        "go": 0.27741,
+        "punt": 0.25131,
         "field goal": null
       },
       "call": "go",
-      "margin": 0.02213,
+      "margin": 0.0261,
       "close": false,
       "asOf": {
         "season": 2026,
@@ -151,57 +93,57 @@
       },
       "nfl4th": {
         "wp": {
-          "go": 0.54176,
-          "punt": 0.52596,
+          "go": 0.27384,
+          "punt": 0.25133,
           "field goal": null
         },
         "call": "go",
-        "margin": 0.0158
+        "margin": 0.0225
       },
       "teamCall": "punt",
-      "coachWpLost": 0.02213,
+      "coachWpLost": 0.0261,
       "result": "Punted 62 yards",
-      "description": "(13:36) 10-B.Mann punts 62 yards to end zone, Center-41-R.Underwood, Touchback.",
+      "description": "(4:33) 30-R.Eckley punts 62 yards to BUF 10, Center-46-N.Moore. 19-G.Dortch to BUF 18 for 8 yards (26-R.Ali; 50-A.Isaac). BAL-26-R.Ali was injured during the play.",
       "next": {
         "converted": false,
         "drive": {
-          "team": "IND",
-          "startYardline100": 80,
-          "plays": 5,
-          "yards": 10,
-          "result": "punt"
+          "team": "BUF",
+          "startYardline100": 82,
+          "plays": 6,
+          "yards": 61,
+          "result": "turnover"
         },
         "ended": null,
         "final": {
-          "away": 27,
-          "home": 0,
+          "away": 10,
+          "home": 36,
           "overtime": false
         }
       }
     },
     {
-      "key": "2026_14_HOU_WAS:3921",
-      "gameId": "2026_14_HOU_WAS",
-      "week": 14,
-      "away": "HOU",
-      "home": "WAS",
-      "offense": "HOU",
-      "defense": "WAS",
-      "coach": "DeMeco Ryans",
-      "quarter": 4,
-      "clock": 113,
-      "distance": 8,
-      "yardline100": 43,
-      "scoreDiff": 0,
-      "timeoutsOffense": 3,
-      "timeoutsDefense": 3,
+      "key": "2026_13_JAX_CHI:2438",
+      "gameId": "2026_13_JAX_CHI",
+      "week": 13,
+      "away": "JAX",
+      "home": "CHI",
+      "offense": "CHI",
+      "defense": "JAX",
+      "coach": "Ben Johnson",
+      "quarter": 2,
+      "clock": 6,
+      "distance": 13,
+      "yardline100": 29,
+      "scoreDiff": -2,
+      "timeoutsOffense": 2,
+      "timeoutsDefense": 2,
       "wp": {
-        "go": 0.50182,
-        "punt": 0.42619,
-        "field goal": 0.46435
+        "go": 0.49955,
+        "punt": null,
+        "field goal": 0.59798
       },
-      "call": "go",
-      "margin": 0.03747,
+      "call": "field goal",
+      "margin": 0.09843,
       "close": false,
       "asOf": {
         "season": 2026,
@@ -209,57 +151,57 @@
       },
       "nfl4th": {
         "wp": {
-          "go": 0.48747,
-          "punt": 0.42623,
-          "field goal": 0.46435
+          "go": 0.49819,
+          "punt": null,
+          "field goal": 0.59798
         },
-        "call": "go",
-        "margin": 0.02312
+        "call": "field goal",
+        "margin": 0.09979
       },
-      "teamCall": "punt",
-      "coachWpLost": 0.07563,
-      "result": "Punted 36 yards",
-      "description": "(1:53) 38-K.Kroeger punts 36 yards to WAS 7, Center-40-A.Brinkman, fair catch by 13-T.Burks.",
+      "teamCall": "field goal",
+      "coachWpLost": 0.0,
+      "result": "Made a 47-yard field goal",
+      "description": "(:06) 8-C.Santos 47 yard field goal is GOOD, Center-46-S.Daly, Holder-19-T.Taylor.",
       "next": {
         "converted": false,
         "drive": {
-          "team": "WAS",
-          "startYardline100": 93,
-          "plays": 5,
-          "yards": 21,
-          "result": "punt"
+          "team": "JAX",
+          "startYardline100": null,
+          "plays": 0,
+          "yards": 0,
+          "result": "end of half"
         },
         "ended": null,
         "final": {
-          "away": 19,
-          "home": 22,
-          "overtime": true
+          "away": 9,
+          "home": 27,
+          "overtime": false
         }
       }
     },
     {
-      "key": "2026_15_BAL_PIT:4122",
-      "gameId": "2026_15_BAL_PIT",
-      "week": 15,
-      "away": "BAL",
-      "home": "PIT",
-      "offense": "BAL",
-      "defense": "PIT",
-      "coach": "Jesse Minter",
+      "key": "2026_13_PHI_ARI:4096",
+      "gameId": "2026_13_PHI_ARI",
+      "week": 13,
+      "away": "PHI",
+      "home": "ARI",
+      "offense": "ARI",
+      "defense": "PHI",
+      "coach": "Mike LaFleur",
       "quarter": 4,
-      "clock": 19,
-      "distance": 7,
-      "yardline100": 25,
-      "scoreDiff": -3,
-      "timeoutsOffense": 0,
-      "timeoutsDefense": 2,
+      "clock": 76,
+      "distance": 13,
+      "yardline100": 14,
+      "scoreDiff": -2,
+      "timeoutsOffense": 1,
+      "timeoutsDefense": 0,
       "wp": {
-        "go": 0.18107,
+        "go": 0.12999,
         "punt": null,
-        "field goal": 0.2652
+        "field goal": 0.51799
       },
       "call": "field goal",
-      "margin": 0.08413,
+      "margin": 0.388,
       "close": false,
       "asOf": {
         "season": 2026,
@@ -267,37 +209,105 @@
       },
       "nfl4th": {
         "wp": {
-          "go": 0.16702,
+          "go": 0.10952,
           "punt": null,
-          "field goal": 0.2652
+          "field goal": 0.51799
         },
         "call": "field goal",
-        "margin": 0.09818
+        "margin": 0.40848
       },
       "teamCall": "field goal",
       "coachWpLost": 0.0,
-      "result": "Made a 43-yard field goal",
-      "description": "(:19) 33-T.Loop 43 yard field goal is GOOD, Center-46-N.Moore, Holder-30-R.Eckley.",
+      "result": "Made a 32-yard field goal",
+      "description": "(1:16) 38-C.Ryland 32 yard field goal is GOOD, Center-59-C.Kreiter, Holder-12-B.Gillikin.",
       "next": {
         "converted": false,
         "drive": {
-          "team": "PIT",
-          "startYardline100": 73,
-          "plays": 2,
-          "yards": 5,
-          "result": "end of regulation"
+          "team": "PHI",
+          "startYardline100": 65,
+          "plays": 3,
+          "yards": 3,
+          "result": "turnover"
         },
         "ended": null,
         "final": {
-          "away": 13,
-          "home": 13,
+          "away": 38,
+          "home": 39,
+          "overtime": false
+        }
+      }
+    },
+    {
+      "key": "2026_08_TEN_CIN:3273",
+      "gameId": "2026_08_TEN_CIN",
+      "week": 8,
+      "away": "TEN",
+      "home": "CIN",
+      "offense": "TEN",
+      "defense": "CIN",
+      "coach": "Robert Saleh",
+      "quarter": 3,
+      "clock": 229,
+      "distance": 12,
+      "yardline100": 68,
+      "scoreDiff": 0,
+      "timeoutsOffense": 3,
+      "timeoutsDefense": 3,
+      "wp": {
+        "go": 0.22647,
+        "punt": 0.26342,
+        "field goal": null
+      },
+      "call": "punt",
+      "margin": 0.03695,
+      "close": false,
+      "asOf": {
+        "season": 2026,
+        "week": 7
+      },
+      "nfl4th": {
+        "wp": {
+          "go": 0.22287,
+          "punt": 0.26199,
+          "field goal": null
+        },
+        "call": "punt",
+        "margin": 0.03911
+      },
+      "teamCall": "punt",
+      "coachWpLost": 0.0,
+      "result": "Punted 44 yards",
+      "description": "(3:49) 13-T.Morstead punts 44 yards to CIN 24, Center-46-M.Cox. 81-D.Meyers to CIN 49 for 25 yards (36-J.Chestnut).",
+      "next": {
+        "converted": false,
+        "drive": {
+          "team": "CIN",
+          "startYardline100": 51,
+          "plays": 3,
+          "yards": 9,
+          "result": "turnover"
+        },
+        "ended": null,
+        "final": {
+          "away": 36,
+          "home": 43,
           "overtime": true
         }
       }
     }
   ],
-  "coachWpLost": 0.09776,
+  "coachWpLost": 0.04633,
   "history": [
+    {
+      "date": "2026-12-24",
+      "keys": [
+        "2026_08_LV_NYJ:4079",
+        "2026_08_BAL_BUF:1964",
+        "2026_13_JAX_CHI:2438",
+        "2026_13_PHI_ARI:4096",
+        "2026_08_TEN_CIN:3273"
+      ]
+    },
     {
       "date": "2026-12-23",
       "keys": [
@@ -496,16 +506,6 @@
         "2026_08_MIN_DET:378",
         "2026_10_WAS_NYG:3934",
         "2026_10_KC_ATL:637"
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "keys": [
-        "2026_08_IND_JAX:1176",
-        "2026_12_KC_BUF:244",
-        "2026_12_GB_LA:344",
-        "2026_12_CHI_DET:1264",
-        "2026_11_CIN_WAS:3966"
       ]
     }
   ]
