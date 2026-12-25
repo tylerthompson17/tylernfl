@@ -3,7 +3,7 @@
   "week": 16,
   "movesWeek": 16,
   "comparedToWeek": 15,
-  "updated": "2026-12-25T16:54:54Z",
+  "updated": "2026-12-25T21:21:01Z",
   "categories": [
     {
       "key": "game-status",
@@ -72,6 +72,20 @@
       "priority": 10
     },
     {
+      "playerId": "00-0041027",
+      "player": "Jeremiyah Love",
+      "position": "RB",
+      "team": "ARI",
+      "fromTeam": null,
+      "type": "status",
+      "practiceSquad": false,
+      "note": "Activated from reserve list",
+      "category": "activated",
+      "snapShare": 0.43,
+      "starter": false,
+      "priority": 130
+    },
+    {
       "playerId": "00-0035636",
       "player": "L.J. Collier",
       "position": "DE",
@@ -114,6 +128,34 @@
       "priority": 10
     },
     {
+      "playerId": "00-0035667",
+      "player": "Greg Gaines",
+      "position": "NT",
+      "team": "BUF",
+      "fromTeam": null,
+      "type": "status",
+      "practiceSquad": false,
+      "note": "Placed on reserve list",
+      "category": "reserve",
+      "snapShare": 0.32,
+      "starter": false,
+      "priority": 110
+    },
+    {
+      "playerId": "00-0037096",
+      "player": "Elijah Hicks",
+      "position": "FS",
+      "team": "CHI",
+      "fromTeam": null,
+      "type": "status",
+      "practiceSquad": false,
+      "note": "Placed on reserve list",
+      "category": "reserve",
+      "snapShare": 0.24,
+      "starter": false,
+      "priority": 110
+    },
+    {
       "playerId": "00-0038041",
       "player": "Jake Ferguson",
       "position": "TE",
@@ -140,6 +182,20 @@
       "snapShare": 0.84,
       "starter": true,
       "priority": 30
+    },
+    {
+      "playerId": "00-0040016",
+      "player": "Warren Brinson",
+      "position": "DT",
+      "team": "GB",
+      "fromTeam": null,
+      "type": "status",
+      "practiceSquad": false,
+      "note": "Activated from reserve list",
+      "category": "activated",
+      "snapShare": 0.41,
+      "starter": false,
+      "priority": 130
     },
     {
       "playerId": "00-0037082",
@@ -352,6 +408,20 @@
       "priority": 120
     },
     {
+      "playerId": "00-0035253",
+      "player": "C.J. Gardner-Johnson",
+      "position": "SS",
+      "team": "CHI",
+      "fromTeam": "BUF",
+      "type": "joined",
+      "practiceSquad": false,
+      "note": "Joined from BUF",
+      "category": "team-change",
+      "snapShare": 0.87,
+      "starter": true,
+      "priority": 20
+    },
+    {
       "playerId": "00-0038937",
       "player": "Zacch Pickens",
       "position": "DT",
@@ -478,30 +548,30 @@
       "priority": 150
     },
     {
-      "playerId": "00-0038429",
-      "player": "Liam Anderson",
-      "position": "MLB",
-      "team": "MIA",
+      "playerId": "00-0037094",
+      "player": "Jonathan Ford",
+      "position": "DT",
+      "team": "GB",
       "fromTeam": null,
       "type": "released",
       "practiceSquad": false,
       "note": "Released",
       "category": "released",
-      "snapShare": 0.04,
+      "snapShare": 0.39,
       "starter": false,
       "priority": 150
     },
     {
-      "playerId": "00-0034488",
-      "player": "Tavierre Thomas",
-      "position": "FS",
-      "team": "NYG",
+      "playerId": "00-0035674",
+      "player": "Jerry Tillery",
+      "position": "DT",
+      "team": "IND",
       "fromTeam": null,
       "type": "released",
       "practiceSquad": false,
       "note": "Released",
       "category": "released",
-      "snapShare": 0.0,
+      "snapShare": 0.33,
       "starter": false,
       "priority": 150
     },
@@ -532,20 +602,6 @@
       "snapShare": 0.16,
       "starter": false,
       "priority": 370
-    },
-    {
-      "playerId": "00-0035253",
-      "player": "C.J. Gardner-Johnson",
-      "position": "SS",
-      "team": "CHI",
-      "fromTeam": "BUF",
-      "type": "joined",
-      "practiceSquad": true,
-      "note": "Joined practice squad from BUF",
-      "category": "practice-squad",
-      "snapShare": 0.87,
-      "starter": true,
-      "priority": 270
     },
     {
       "playerId": "00-0041325",
@@ -968,6 +1024,20 @@
       "priority": 370
     },
     {
+      "playerId": "00-0040391",
+      "player": "Mason Miller",
+      "position": "G",
+      "team": "DET",
+      "fromTeam": null,
+      "type": "released",
+      "practiceSquad": true,
+      "note": "Released from practice squad",
+      "category": "practice-squad",
+      "snapShare": null,
+      "starter": false,
+      "priority": 370
+    },
+    {
       "playerId": "00-0038396",
       "player": "Eric Gray",
       "position": "RB",
@@ -1118,10 +1188,10 @@
       "injury": "Hamstring",
       "practice": "Did not practice",
       "category": "game-status",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.0,
       "starter": false,
-      "priority": 100
+      "priority": 300
     },
     {
       "playerId": "00-0038568",
@@ -1132,10 +1202,10 @@
       "injury": "Knee",
       "practice": "Did not practice",
       "category": "game-status",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.42,
       "starter": false,
-      "priority": 100
+      "priority": 300
     },
     {
       "playerId": "00-0037096",
@@ -1146,10 +1216,10 @@
       "injury": "Toe",
       "practice": "Did not practice",
       "category": "game-status",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.24,
       "starter": false,
-      "priority": 100
+      "priority": 300
     },
     {
       "playerId": "00-0038111",
@@ -1160,10 +1230,10 @@
       "injury": "Hamstring",
       "practice": "Did not practice",
       "category": "game-status",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.58,
       "starter": true,
-      "priority": 0
+      "priority": 200
     },
     {
       "playerId": "00-0039752",
@@ -1244,10 +1314,10 @@
       "injury": "Ankle",
       "practice": "Did not practice",
       "category": "game-status",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.71,
       "starter": true,
-      "priority": 0
+      "priority": 200
     },
     {
       "playerId": "00-0040012",
@@ -1258,10 +1328,10 @@
       "injury": "Calf",
       "practice": "Full",
       "category": "game-status",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.46,
       "starter": false,
-      "priority": 100
+      "priority": 300
     },
     {
       "playerId": "00-0039831",
@@ -1272,10 +1342,10 @@
       "injury": "Hamstring",
       "practice": "Did not practice",
       "category": "game-status",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.03,
       "starter": false,
-      "priority": 100
+      "priority": 300
     },
     {
       "playerId": "00-0038131",
@@ -1594,10 +1664,10 @@
       "injury": "Knee",
       "practice": "Limited",
       "category": "game-status",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.94,
       "starter": true,
-      "priority": 2
+      "priority": 202
     },
     {
       "playerId": "00-0041538",
@@ -1608,10 +1678,10 @@
       "injury": "Concussion",
       "practice": "Full",
       "category": "game-status",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.92,
       "starter": true,
-      "priority": 2
+      "priority": 202
     },
     {
       "playerId": "00-0038440",
@@ -1622,10 +1692,10 @@
       "injury": "Thumb",
       "practice": "Full",
       "category": "game-status",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.03,
       "starter": false,
-      "priority": 102
+      "priority": 302
     },
     {
       "playerId": "00-0038597",
@@ -1720,10 +1790,10 @@
       "injury": "Groin",
       "practice": "Limited",
       "category": "game-status",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.41,
       "starter": false,
-      "priority": 102
+      "priority": 302
     },
     {
       "playerId": "00-0038977",
@@ -2532,7 +2602,7 @@
       "injury": "Oblique",
       "practice": "Limited",
       "category": "practice-report",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.68,
       "starter": true,
       "priority": 281
@@ -2546,7 +2616,7 @@
       "injury": "Ankle",
       "practice": "Limited",
       "category": "practice-report",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.87,
       "starter": true,
       "priority": 281
@@ -2560,7 +2630,7 @@
       "injury": "Knee",
       "practice": "Limited",
       "category": "practice-report",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.78,
       "starter": true,
       "priority": 281
@@ -2574,7 +2644,7 @@
       "injury": "Ankle",
       "practice": "Limited",
       "category": "practice-report",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 1.0,
       "starter": true,
       "priority": 281
@@ -3190,7 +3260,7 @@
       "injury": "Elbow",
       "practice": "Full",
       "category": "practice-report",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.38,
       "starter": false,
       "priority": 382
@@ -3204,7 +3274,7 @@
       "injury": "Quadricep",
       "practice": "Limited",
       "category": "practice-report",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.74,
       "starter": true,
       "priority": 281
@@ -3218,7 +3288,7 @@
       "injury": "Finger",
       "practice": "Limited",
       "category": "practice-report",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.48,
       "starter": false,
       "priority": 381
@@ -3232,7 +3302,7 @@
       "injury": "Toe",
       "practice": "Limited",
       "category": "practice-report",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.58,
       "starter": true,
       "priority": 281
@@ -3246,7 +3316,7 @@
       "injury": "Knee",
       "practice": "Full",
       "category": "practice-report",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.66,
       "starter": true,
       "priority": 282
@@ -3260,7 +3330,7 @@
       "injury": "Rib",
       "practice": "Full",
       "category": "practice-report",
-      "gamePlayed": false,
+      "gamePlayed": true,
       "snapShare": 0.2,
       "starter": false,
       "priority": 382
