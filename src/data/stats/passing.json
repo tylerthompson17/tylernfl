@@ -2,7 +2,7 @@
   "key": "passing",
   "label": "Passing",
   "season": 2026,
-  "throughWeek": 15,
+  "throughWeek": 16,
   "primary": "passing_yards",
   "qualifier": {
     "column": "attempts",
@@ -175,6 +175,26 @@
     },
     {
       "rank": 5,
+      "playerId": "00-0039163",
+      "player": "C.J. Stroud",
+      "team": "HOU",
+      "position": "QB",
+      "teamGames": 15,
+      "qualified": true,
+      "values": {
+        "games": 15,
+        "completions": 348,
+        "attempts": 551,
+        "passing_yards": 3843,
+        "passing_tds": 29,
+        "passing_interceptions": 8,
+        "sacks_suffered": 30,
+        "cmp_pct": 0.632,
+        "pass_ypa": 7.0
+      }
+    },
+    {
+      "rank": 6,
       "playerId": "00-0033106",
       "player": "Jared Goff",
       "team": "DET",
@@ -191,26 +211,6 @@
         "sacks_suffered": 27,
         "cmp_pct": 0.684,
         "pass_ypa": 8.2
-      }
-    },
-    {
-      "rank": 6,
-      "playerId": "00-0039163",
-      "player": "C.J. Stroud",
-      "team": "HOU",
-      "position": "QB",
-      "teamGames": 14,
-      "qualified": true,
-      "values": {
-        "games": 14,
-        "completions": 332,
-        "attempts": 523,
-        "passing_yards": 3729,
-        "passing_tds": 27,
-        "passing_interceptions": 8,
-        "sacks_suffered": 30,
-        "cmp_pct": 0.635,
-        "pass_ypa": 7.1
       }
     },
     {
@@ -679,7 +679,7 @@
       "player": "Joe Milton III",
       "team": "PHI",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
         "games": 6,
@@ -839,7 +839,7 @@
       "player": "Jalen Hurts",
       "team": "PHI",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
         "games": 5,
@@ -895,6 +895,26 @@
     },
     {
       "rank": 41,
+      "playerId": "00-0038400",
+      "player": "Tanner McKee",
+      "team": "PHI",
+      "position": "QB",
+      "teamGames": 15,
+      "qualified": false,
+      "values": {
+        "games": 6,
+        "completions": 95,
+        "attempts": 154,
+        "passing_yards": 823,
+        "passing_tds": 2,
+        "passing_interceptions": 3,
+        "sacks_suffered": 14,
+        "cmp_pct": 0.617,
+        "pass_ypa": 5.3
+      }
+    },
+    {
+      "rank": 42,
       "playerId": "00-0027973",
       "player": "Andy Dalton",
       "team": "ATL",
@@ -914,7 +934,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 43,
       "playerId": "00-0035993",
       "player": "Tyler Huntley",
       "team": "BAL",
@@ -931,26 +951,6 @@
         "sacks_suffered": 11,
         "cmp_pct": 0.691,
         "pass_ypa": 6.6
-      }
-    },
-    {
-      "rank": 43,
-      "playerId": "00-0038400",
-      "player": "Tanner McKee",
-      "team": "PHI",
-      "position": "QB",
-      "teamGames": 14,
-      "qualified": false,
-      "values": {
-        "games": 5,
-        "completions": 81,
-        "attempts": 128,
-        "passing_yards": 704,
-        "passing_tds": 2,
-        "passing_interceptions": 3,
-        "sacks_suffered": 11,
-        "cmp_pct": 0.633,
-        "pass_ypa": 5.5
       }
     },
     {
@@ -1699,10 +1699,10 @@
       "player": "Kai Kroeger",
       "team": "HOU",
       "position": "P",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
-        "games": 14,
+        "games": 15,
         "completions": 1,
         "attempts": 2,
         "passing_yards": 10,
@@ -1719,7 +1719,7 @@
       "player": "Davis Mills",
       "team": "HOU",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
         "games": 1,

@@ -2,7 +2,7 @@
   "key": "kicking",
   "label": "Kicking",
   "season": 2026,
-  "throughWeek": 15,
+  "throughWeek": 16,
   "primary": "fg_made",
   "qualifier": {
     "column": "fg_att",
@@ -142,21 +142,21 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 3,
       "playerId": "00-0032726",
       "player": "Ka'imi Fairbairn",
       "team": "HOU",
       "position": "K",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": true,
       "values": {
-        "games": 14,
-        "fg_made": 30,
-        "fg_att": 33,
+        "games": 15,
+        "fg_made": 31,
+        "fg_att": 36,
         "fg_long": 59,
-        "pat_made": 32,
-        "pat_att": 32,
-        "fg_pct": 0.909,
+        "pat_made": 34,
+        "pat_att": 34,
+        "fg_pct": 0.861,
         "xp_pct": 1.0
       }
     },
@@ -560,7 +560,26 @@
       }
     },
     {
-      "rank": 26,
+      "rank": 25,
+      "playerId": "00-0033787",
+      "player": "Jake Elliott",
+      "team": "PHI",
+      "position": "K",
+      "teamGames": 15,
+      "qualified": true,
+      "values": {
+        "games": 15,
+        "fg_made": 17,
+        "fg_att": 18,
+        "fg_long": 59,
+        "pat_made": 29,
+        "pat_att": 29,
+        "fg_pct": 0.944,
+        "xp_pct": 1.0
+      }
+    },
+    {
+      "rank": 27,
       "playerId": "00-0029822",
       "player": "Brandon McManus",
       "team": "LAR",
@@ -579,7 +598,7 @@
       }
     },
     {
-      "rank": 26,
+      "rank": 27,
       "playerId": "00-0034173",
       "player": "Eddy Pineiro",
       "team": "SF",
@@ -598,7 +617,7 @@
       }
     },
     {
-      "rank": 26,
+      "rank": 27,
       "playerId": "00-0033303",
       "player": "Harrison Butker",
       "team": "KC",
@@ -617,26 +636,7 @@
       }
     },
     {
-      "rank": 26,
-      "playerId": "00-0033787",
-      "player": "Jake Elliott",
-      "team": "PHI",
-      "position": "K",
-      "teamGames": 14,
-      "qualified": true,
-      "values": {
-        "games": 14,
-        "fg_made": 15,
-        "fg_att": 16,
-        "fg_long": 59,
-        "pat_made": 28,
-        "pat_att": 28,
-        "fg_pct": 0.938,
-        "xp_pct": 1.0
-      }
-    },
-    {
-      "rank": 26,
+      "rank": 27,
       "playerId": "00-0040074",
       "player": "Tyler Loop",
       "team": "BAL",
