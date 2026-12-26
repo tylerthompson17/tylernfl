@@ -1,303 +1,307 @@
 {
-  "date": "2026-12-25",
-  "number": 62,
+  "date": "2026-12-26",
+  "number": 63,
   "season": 2026,
   "modelVersion": "nfl4th-ecb7293",
   "closeMargin": 0.02,
   "plays": [
     {
-      "key": "2026_09_NYJ_KC:1344",
-      "gameId": "2026_09_NYJ_KC",
-      "week": 9,
-      "away": "NYJ",
-      "home": "KC",
-      "offense": "NYJ",
-      "defense": "KC",
-      "coach": "Aaron Glenn",
+      "key": "2026_07_NYG_HOU:2247",
+      "gameId": "2026_07_NYG_HOU",
+      "week": 7,
+      "away": "NYG",
+      "home": "HOU",
+      "offense": "NYG",
+      "defense": "HOU",
+      "coach": "John Harbaugh",
       "quarter": 2,
-      "clock": 497,
-      "distance": 14,
-      "yardline100": 31,
-      "scoreDiff": -1,
-      "timeoutsOffense": 1,
+      "clock": 3,
+      "distance": 6,
+      "yardline100": 26,
+      "scoreDiff": 0,
+      "timeoutsOffense": 0,
       "timeoutsDefense": 3,
       "wp": {
-        "go": 0.21368,
-        "punt": 0.20355,
-        "field goal": 0.2542
+        "go": 0.29079,
+        "punt": null,
+        "field goal": 0.36945
       },
       "call": "field goal",
-      "margin": 0.04052,
+      "margin": 0.07866,
       "close": false,
-      "asOf": {
-        "season": 2026,
-        "week": 7
-      },
-      "nfl4th": {
-        "wp": {
-          "go": 0.21099,
-          "punt": 0.20362,
-          "field goal": 0.2542
-        },
-        "call": "field goal",
-        "margin": 0.04321
-      },
-      "teamCall": "field goal",
-      "coachWpLost": 0.0,
-      "result": "Made a 49-yard field goal",
-      "description": "(8:17) 19-J.Sanders 49 yard field goal is GOOD, Center-42-T.Hennessy, Holder-14-A.McNamara.",
-      "next": {
-        "converted": false,
-        "drive": {
-          "team": "KC",
-          "startYardline100": 69,
-          "plays": 3,
-          "yards": 8,
-          "result": "punt"
-        },
-        "ended": null,
-        "final": {
-          "away": 12,
-          "home": 35,
-          "overtime": false
-        }
-      }
-    },
-    {
-      "key": "2026_14_MIN_NE:3739",
-      "gameId": "2026_14_MIN_NE",
-      "week": 14,
-      "away": "MIN",
-      "home": "NE",
-      "offense": "MIN",
-      "defense": "NE",
-      "coach": "Kevin O'Connell",
-      "quarter": 4,
-      "clock": 256,
-      "distance": 2,
-      "yardline100": 61,
-      "scoreDiff": 1,
-      "timeoutsOffense": 1,
-      "timeoutsDefense": 3,
-      "wp": {
-        "go": 0.65728,
-        "punt": 0.63702,
-        "field goal": null
-      },
-      "call": "go",
-      "margin": 0.02026,
-      "close": false,
-      "asOf": {
-        "season": 2026,
-        "week": 7
-      },
-      "nfl4th": {
-        "wp": {
-          "go": 0.64623,
-          "punt": 0.63805,
-          "field goal": null
-        },
-        "call": "go",
-        "margin": 0.00818
-      },
-      "teamCall": "punt",
-      "coachWpLost": 0.02026,
-      "result": "Punted 58 yards",
-      "description": "(4:16) 19-B.Thorson punts 58 yards to NE 3, Center-42-A.DePaola, downed by MIN-13-T.Felton.",
-      "next": {
-        "converted": false,
-        "drive": {
-          "team": "NE",
-          "startYardline100": 97,
-          "plays": 6,
-          "yards": 12,
-          "result": "punt"
-        },
-        "ended": null,
-        "final": {
-          "away": 10,
-          "home": 9,
-          "overtime": false
-        }
-      }
-    },
-    {
-      "key": "2026_08_BAL_BUF:2875",
-      "gameId": "2026_08_BAL_BUF",
-      "week": 8,
-      "away": "BAL",
-      "home": "BUF",
-      "offense": "BAL",
-      "defense": "BUF",
-      "coach": "Jesse Minter",
-      "quarter": 3,
-      "clock": 691,
-      "distance": 4,
-      "yardline100": 8,
-      "scoreDiff": -9,
-      "timeoutsOffense": 2,
-      "timeoutsDefense": 3,
-      "wp": {
-        "go": 0.24247,
-        "punt": null,
-        "field goal": 0.22223
-      },
-      "call": "go",
-      "margin": 0.02024,
-      "close": false,
-      "asOf": {
-        "season": 2026,
-        "week": 7
-      },
-      "nfl4th": {
-        "wp": {
-          "go": 0.23845,
-          "punt": null,
-          "field goal": 0.22223
-        },
-        "call": "go",
-        "margin": 0.01622
-      },
-      "teamCall": "field goal",
-      "coachWpLost": 0.02024,
-      "result": "Made a 26-yard field goal",
-      "description": "(11:31) 33-T.Loop 26 yard field goal is GOOD, Center-46-N.Moore, Holder-30-R.Eckley.",
-      "next": {
-        "converted": false,
-        "drive": {
-          "team": "BUF",
-          "startYardline100": 77,
-          "plays": 6,
-          "yards": 77,
-          "result": "touchdown"
-        },
-        "ended": null,
-        "final": {
-          "away": 10,
-          "home": 36,
-          "overtime": false
-        }
-      }
-    },
-    {
-      "key": "2026_15_CLE_NYG:764",
-      "gameId": "2026_15_CLE_NYG",
-      "week": 15,
-      "away": "CLE",
-      "home": "NYG",
-      "offense": "CLE",
-      "defense": "NYG",
-      "coach": "Todd Monken",
-      "quarter": 1,
-      "clock": 188,
-      "distance": 19,
-      "yardline100": 50,
-      "scoreDiff": 3,
-      "timeoutsOffense": 3,
-      "timeoutsDefense": 3,
-      "wp": {
-        "go": 0.47885,
-        "punt": 0.51679,
-        "field goal": 0.4567
-      },
-      "call": "punt",
-      "margin": 0.03794,
-      "close": false,
-      "asOf": {
-        "season": 2026,
-        "week": 7
-      },
-      "nfl4th": {
-        "wp": {
-          "go": 0.47679,
-          "punt": 0.51656,
-          "field goal": 0.4567
-        },
-        "call": "punt",
-        "margin": 0.03977
-      },
-      "teamCall": "punt",
-      "coachWpLost": 0.0,
-      "result": "Punted 50 yards",
-      "description": "(3:08) 13-C.Bojorquez punts 50 yards to end zone, Center-50-R.Sunahara, Touchback.",
-      "next": {
-        "converted": false,
-        "drive": {
-          "team": "NYG",
-          "startYardline100": 80,
-          "plays": 3,
-          "yards": 7,
-          "result": "punt"
-        },
-        "ended": null,
-        "final": {
-          "away": 13,
-          "home": 21,
-          "overtime": false
-        }
-      }
-    },
-    {
-      "key": "2026_07_GB_DET:3282",
-      "gameId": "2026_07_GB_DET",
-      "week": 7,
-      "away": "GB",
-      "home": "DET",
-      "offense": "DET",
-      "defense": "GB",
-      "coach": "Dan Campbell",
-      "quarter": 4,
-      "clock": 831,
-      "distance": 9,
-      "yardline100": 56,
-      "scoreDiff": 3,
-      "timeoutsOffense": 3,
-      "timeoutsDefense": 3,
-      "wp": {
-        "go": 0.66107,
-        "punt": 0.6742,
-        "field goal": null
-      },
-      "call": "punt",
-      "margin": 0.01313,
-      "close": true,
       "asOf": {
         "season": 2026,
         "week": 6
       },
       "nfl4th": {
         "wp": {
-          "go": 0.65362,
-          "punt": 0.67338,
+          "go": 0.29007,
+          "punt": null,
+          "field goal": 0.36945
+        },
+        "call": "field goal",
+        "margin": 0.07938
+      },
+      "teamCall": "field goal",
+      "coachWpLost": 0.0,
+      "result": "Missed a 44-yard field goal",
+      "description": "(:03) 34-D.Zvada 44 yard field goal is No Good, Wide Right, Center-58-B.Mann, Holder-15-J.Stout.",
+      "next": {
+        "converted": false,
+        "drive": null,
+        "ended": "half",
+        "final": {
+          "away": 27,
+          "home": 21,
+          "overtime": true
+        }
+      }
+    },
+    {
+      "key": "2026_15_DEN_LV:3475",
+      "gameId": "2026_15_DEN_LV",
+      "week": 15,
+      "away": "DEN",
+      "home": "LV",
+      "offense": "LV",
+      "defense": "DEN",
+      "coach": "Klint Kubiak",
+      "quarter": 4,
+      "clock": 644,
+      "distance": 8,
+      "yardline100": 35,
+      "scoreDiff": 3,
+      "timeoutsOffense": 3,
+      "timeoutsDefense": 2,
+      "wp": {
+        "go": 0.57565,
+        "punt": 0.5681,
+        "field goal": 0.60202
+      },
+      "call": "field goal",
+      "margin": 0.02637,
+      "close": false,
+      "asOf": {
+        "season": 2026,
+        "week": 7
+      },
+      "nfl4th": {
+        "wp": {
+          "go": 0.56896,
+          "punt": 0.56808,
+          "field goal": 0.60202
+        },
+        "call": "field goal",
+        "margin": 0.03306
+      },
+      "teamCall": "field goal",
+      "coachWpLost": 0.0,
+      "result": "Made a 53-yard field goal",
+      "description": "(10:44) 14-M.Gay 53 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole.",
+      "next": {
+        "converted": false,
+        "drive": {
+          "team": "DEN",
+          "startYardline100": 87,
+          "plays": 3,
+          "yards": 9,
+          "result": "punt"
+        },
+        "ended": null,
+        "final": {
+          "away": 31,
+          "home": 30,
+          "overtime": false
+        }
+      }
+    },
+    {
+      "key": "2026_15_SEA_PHI:560",
+      "gameId": "2026_15_SEA_PHI",
+      "week": 15,
+      "away": "SEA",
+      "home": "PHI",
+      "offense": "SEA",
+      "defense": "PHI",
+      "coach": "Mike Macdonald",
+      "quarter": 1,
+      "clock": 245,
+      "distance": 2,
+      "yardline100": 27,
+      "scoreDiff": -3,
+      "timeoutsOffense": 3,
+      "timeoutsDefense": 3,
+      "wp": {
+        "go": 0.80728,
+        "punt": null,
+        "field goal": 0.78262
+      },
+      "call": "go",
+      "margin": 0.02466,
+      "close": false,
+      "asOf": {
+        "season": 2026,
+        "week": 7
+      },
+      "nfl4th": {
+        "wp": {
+          "go": 0.80353,
+          "punt": null,
+          "field goal": 0.78262
+        },
+        "call": "go",
+        "margin": 0.02091
+      },
+      "teamCall": "field goal",
+      "coachWpLost": 0.02466,
+      "result": "Made a 45-yard field goal",
+      "description": "(4:05) 5-J.Myers 45 yard field goal is GOOD, Center-46-J.Bobenmoyer, Holder-4-M.Dickson.",
+      "next": {
+        "converted": false,
+        "drive": {
+          "team": "PHI",
+          "startYardline100": 74,
+          "plays": 12,
+          "yards": 74,
+          "result": "touchdown"
+        },
+        "ended": null,
+        "final": {
+          "away": 25,
+          "home": 17,
+          "overtime": false
+        }
+      }
+    },
+    {
+      "key": "2026_14_BUF_GB:798",
+      "gameId": "2026_14_BUF_GB",
+      "week": 14,
+      "away": "BUF",
+      "home": "GB",
+      "offense": "BUF",
+      "defense": "GB",
+      "coach": "Joe Brady",
+      "quarter": 1,
+      "clock": 252,
+      "distance": 9,
+      "yardline100": 83,
+      "scoreDiff": 4,
+      "timeoutsOffense": 3,
+      "timeoutsDefense": 3,
+      "wp": {
+        "go": 0.61362,
+        "punt": 0.63428,
+        "field goal": null
+      },
+      "call": "punt",
+      "margin": 0.02066,
+      "close": false,
+      "asOf": {
+        "season": 2026,
+        "week": 7
+      },
+      "nfl4th": {
+        "wp": {
+          "go": 0.60788,
+          "punt": 0.63478,
           "field goal": null
         },
         "call": "punt",
-        "margin": 0.01975
+        "margin": 0.0269
       },
       "teamCall": "punt",
       "coachWpLost": 0.0,
-      "result": "Punted 42 yards",
-      "description": "(13:51) 3-J.Fox punts 42 yards to GB 14, Center-49-H.Hatten, fair catch by 13-C.Owen.",
+      "result": "Punted 52 yards",
+      "description": "(4:12) 39-T.Doman punts 52 yards to GB 31, Center-69-R.Ferguson. 13-C.Owen to GB 48 for 17 yards (55-M.Hoecht; 28-S.Franklin).",
       "next": {
         "converted": false,
         "drive": {
           "team": "GB",
-          "startYardline100": 86,
-          "plays": 12,
-          "yards": 61,
-          "result": "field goal"
+          "startYardline100": 52,
+          "plays": 7,
+          "yards": 52,
+          "result": "touchdown"
         },
         "ended": null,
         "final": {
-          "away": 17,
-          "home": 20,
+          "away": 40,
+          "home": 37,
+          "overtime": false
+        }
+      }
+    },
+    {
+      "key": "2026_15_DET_MIN:3943",
+      "gameId": "2026_15_DET_MIN",
+      "week": 15,
+      "away": "DET",
+      "home": "MIN",
+      "offense": "DET",
+      "defense": "MIN",
+      "coach": "Dan Campbell",
+      "quarter": 4,
+      "clock": 111,
+      "distance": 3,
+      "yardline100": 58,
+      "scoreDiff": 3,
+      "timeoutsOffense": 3,
+      "timeoutsDefense": 1,
+      "wp": {
+        "go": 0.7205,
+        "punt": 0.66742,
+        "field goal": null
+      },
+      "call": "go",
+      "margin": 0.05308,
+      "close": false,
+      "asOf": {
+        "season": 2026,
+        "week": 7
+      },
+      "nfl4th": {
+        "wp": {
+          "go": 0.7054,
+          "punt": 0.66626,
+          "field goal": null
+        },
+        "call": "go",
+        "margin": 0.03914
+      },
+      "teamCall": "punt",
+      "coachWpLost": 0.05308,
+      "result": "Punted 45 yards",
+      "description": "(1:51) 3-J.Fox punts 45 yards to MIN 13, Center-49-H.Hatten, fair catch by 4-M.Price.",
+      "next": {
+        "converted": false,
+        "drive": {
+          "team": "MIN",
+          "startYardline100": 87,
+          "plays": 5,
+          "yards": 14,
+          "result": "turnover"
+        },
+        "ended": null,
+        "final": {
+          "away": 27,
+          "home": 24,
           "overtime": false
         }
       }
     }
   ],
-  "coachWpLost": 0.0405,
+  "coachWpLost": 0.07774,
   "history": [
+    {
+      "date": "2026-12-26",
+      "keys": [
+        "2026_07_NYG_HOU:2247",
+        "2026_15_DEN_LV:3475",
+        "2026_15_SEA_PHI:560",
+        "2026_14_BUF_GB:798",
+        "2026_15_DET_MIN:3943"
+      ]
+    },
     {
       "date": "2026-12-25",
       "keys": [
@@ -496,16 +500,6 @@
         "2026_11_TEN_DAL:700",
         "2026_07_NYG_HOU:2521",
         "2026_08_CHI_SEA:2260"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "keys": [
-        "2026_08_CLE_PIT:1966",
-        "2026_08_LAC_LA:689",
-        "2026_09_NYG_PHI:2545",
-        "2026_07_CIN_BAL:340",
-        "2026_08_MIN_DET:1795"
       ]
     }
   ]
