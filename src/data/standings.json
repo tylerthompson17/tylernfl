@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "throughWeek": 16,
-  "updated": "2026-12-27T21:24:48Z",
+  "updated": "2026-12-27T21:39:42Z",
   "teams": [
     {
       "team": "BUF",
@@ -53,9 +53,9 @@
       ],
       "streak": "L1",
       "divisionRank": 2,
-      "conferenceRank": 8,
+      "conferenceRank": 7,
       "divisionTiebreak": null,
-      "conferenceTiebreak": null
+      "conferenceTiebreak": "conference_record"
     },
     {
       "team": "NYJ",
@@ -139,33 +139,6 @@
       "conferenceTiebreak": null
     },
     {
-      "team": "CLE",
-      "conference": "AFC",
-      "division": "AFC North",
-      "wins": 8,
-      "losses": 6,
-      "ties": 0,
-      "pct": 0.571,
-      "pointsFor": 268,
-      "pointsAgainst": 280,
-      "diff": -12,
-      "divisionRecord": [
-        3,
-        1,
-        0
-      ],
-      "conferenceRecord": [
-        5,
-        4,
-        0
-      ],
-      "streak": "L1",
-      "divisionRank": 2,
-      "conferenceRank": 6,
-      "divisionTiebreak": null,
-      "conferenceTiebreak": null
-    },
-    {
       "team": "PIT",
       "conference": "AFC",
       "division": "AFC North",
@@ -187,8 +160,35 @@
         1
       ],
       "streak": "L1",
+      "divisionRank": 2,
+      "conferenceRank": 6,
+      "divisionTiebreak": null,
+      "conferenceTiebreak": null
+    },
+    {
+      "team": "CLE",
+      "conference": "AFC",
+      "division": "AFC North",
+      "wins": 8,
+      "losses": 7,
+      "ties": 0,
+      "pct": 0.533,
+      "pointsFor": 288,
+      "pointsAgainst": 303,
+      "diff": -15,
+      "divisionRecord": [
+        3,
+        2,
+        0
+      ],
+      "conferenceRecord": [
+        5,
+        5,
+        0
+      ],
+      "streak": "L2",
       "divisionRank": 3,
-      "conferenceRank": 7,
+      "conferenceRank": 8,
       "divisionTiebreak": null,
       "conferenceTiebreak": null
     },
@@ -196,26 +196,26 @@
       "team": "BAL",
       "conference": "AFC",
       "division": "AFC North",
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 1,
-      "pct": 0.321,
-      "pointsFor": 310,
-      "pointsAgainst": 366,
-      "diff": -56,
+      "pct": 0.367,
+      "pointsFor": 333,
+      "pointsAgainst": 386,
+      "diff": -53,
       "divisionRecord": [
-        0,
+        1,
         2,
         1
       ],
       "conferenceRecord": [
-        2,
+        3,
         6,
         1
       ],
-      "streak": "T1",
+      "streak": "W1",
       "divisionRank": 4,
-      "conferenceRank": 12,
+      "conferenceRank": 11,
       "divisionTiebreak": null,
       "conferenceTiebreak": null
     },
@@ -404,7 +404,7 @@
       ],
       "streak": "L2",
       "divisionRank": 3,
-      "conferenceRank": 11,
+      "conferenceRank": 12,
       "divisionTiebreak": null,
       "conferenceTiebreak": null
     },

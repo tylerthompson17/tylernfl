@@ -1,11 +1,11 @@
 {
   "season": 2026,
   "throughWeek": 16,
-  "updated": "2026-12-27T21:24:48Z",
+  "updated": "2026-12-27T21:39:42Z",
   "simulations": 10000,
   "source": "betting lines and market ratings",
-  "pricedGames": 5,
-  "remainingGames": 37,
+  "pricedGames": 4,
+  "remainingGames": 36,
   "teams": [
     {
       "team": "ARI",
@@ -53,16 +53,16 @@
         0.0,
         0.0
       ],
-      "meanWins": 5.9
+      "meanWins": 6.4
     },
     {
       "team": "BUF",
       "playoffs": 1.0,
       "division": 1.0,
-      "topSeed": 0.988,
+      "topSeed": 0.984,
       "seeds": [
-        0.988,
-        0.012,
+        0.984,
+        0.016,
         0.0,
         0.0,
         0.0,
@@ -79,8 +79,8 @@
       "seeds": [
         0.0,
         0.0,
-        0.59,
-        0.41,
+        0.587,
+        0.413,
         0.0,
         0.0,
         0.0
@@ -90,50 +90,50 @@
     {
       "team": "CHI",
       "playoffs": 1.0,
-      "division": 0.607,
-      "topSeed": 0.063,
+      "division": 0.609,
+      "topSeed": 0.061,
       "seeds": [
-        0.063,
-        0.543,
+        0.061,
+        0.547,
         0.0,
         0.0,
-        0.231,
-        0.162,
+        0.234,
+        0.157,
         0.0
       ],
-      "meanWins": 13.0
+      "meanWins": 13.1
     },
     {
       "team": "CIN",
-      "playoffs": 0.994,
-      "division": 0.86,
+      "playoffs": 0.997,
+      "division": 0.922,
       "topSeed": 0.0,
       "seeds": [
         0.0,
-        0.076,
-        0.315,
-        0.469,
-        0.057,
-        0.052,
+        0.078,
+        0.311,
+        0.532,
+        0.013,
+        0.037,
         0.025
       ],
       "meanWins": 11.4
     },
     {
       "team": "CLE",
-      "playoffs": 0.551,
-      "division": 0.123,
+      "playoffs": 0.392,
+      "division": 0.054,
       "topSeed": 0.0,
       "seeds": [
         0.0,
         0.0,
-        0.008,
-        0.115,
-        0.016,
-        0.164,
-        0.248
+        0.0,
+        0.054,
+        0.013,
+        0.097,
+        0.228
       ],
-      "meanWins": 9.3
+      "meanWins": 8.9
     },
     {
       "team": "DAL",
@@ -154,38 +154,38 @@
     {
       "team": "DEN",
       "playoffs": 1.0,
-      "division": 0.904,
+      "division": 0.905,
       "topSeed": 0.0,
       "seeds": [
         0.0,
         0.587,
-        0.126,
-        0.192,
-        0.092,
-        0.004,
+        0.134,
+        0.184,
+        0.095,
+        0.0,
         0.0
       ],
-      "meanWins": 12.3
+      "meanWins": 12.4
     },
     {
       "team": "DET",
       "playoffs": 1.0,
-      "division": 0.393,
-      "topSeed": 0.038,
+      "division": 0.392,
+      "topSeed": 0.035,
       "seeds": [
-        0.038,
-        0.355,
+        0.035,
+        0.356,
         0.0,
         0.0,
-        0.403,
-        0.176,
-        0.028
+        0.397,
+        0.186,
+        0.026
       ],
       "meanWins": 12.6
     },
     {
       "team": "GB",
-      "playoffs": 0.052,
+      "playoffs": 0.048,
       "division": 0.0,
       "topSeed": 0.0,
       "seeds": [
@@ -195,7 +195,7 @@
         0.0,
         0.0,
         0.0,
-        0.052
+        0.048
       ],
       "meanWins": 9.0
     },
@@ -235,11 +235,11 @@
       "team": "JAX",
       "playoffs": 1.0,
       "division": 1.0,
-      "topSeed": 0.012,
+      "topSeed": 0.016,
       "seeds": [
-        0.012,
-        0.316,
-        0.513,
+        0.016,
+        0.312,
+        0.515,
         0.158,
         0.0,
         0.0,
@@ -249,17 +249,17 @@
     },
     {
       "team": "KC",
-      "playoffs": 0.986,
-      "division": 0.096,
+      "playoffs": 0.993,
+      "division": 0.095,
       "topSeed": 0.0,
       "seeds": [
         0.0,
-        0.008,
-        0.038,
-        0.05,
-        0.693,
-        0.138,
-        0.058
+        0.007,
+        0.039,
+        0.048,
+        0.74,
+        0.11,
+        0.049
       ],
       "meanWins": 10.9
     },
@@ -281,7 +281,7 @@
     },
     {
       "team": "LAR",
-      "playoffs": 0.029,
+      "playoffs": 0.028,
       "division": 0.0,
       "topSeed": 0.0,
       "seeds": [
@@ -291,7 +291,7 @@
         0.0,
         0.0,
         0.0,
-        0.029
+        0.028
       ],
       "meanWins": 9.0
     },
@@ -337,15 +337,15 @@
         0.0,
         0.0,
         0.0,
-        0.196,
-        0.428,
-        0.347
+        0.189,
+        0.42,
+        0.363
       ],
       "meanWins": 11.2
     },
     {
       "team": "NE",
-      "playoffs": 0.699,
+      "playoffs": 0.798,
       "division": 0.0,
       "topSeed": 0.0,
       "seeds": [
@@ -353,9 +353,9 @@
         0.0,
         0.0,
         0.0,
-        0.067,
-        0.265,
-        0.367
+        0.065,
+        0.302,
+        0.431
       ],
       "meanWins": 9.1
     },
@@ -377,14 +377,14 @@
     },
     {
       "team": "NYG",
-      "playoffs": 0.805,
-      "division": 0.805,
+      "playoffs": 0.799,
+      "division": 0.799,
       "topSeed": 0.0,
       "seeds": [
         0.0,
         0.0,
-        0.386,
-        0.419,
+        0.385,
+        0.415,
         0.0,
         0.0,
         0.0
@@ -425,23 +425,23 @@
     },
     {
       "team": "PIT",
-      "playoffs": 0.771,
-      "division": 0.017,
+      "playoffs": 0.82,
+      "division": 0.024,
       "topSeed": 0.0,
       "seeds": [
         0.0,
         0.0,
         0.001,
-        0.016,
+        0.023,
         0.075,
-        0.378,
-        0.301
+        0.455,
+        0.267
       ],
       "meanWins": 9.5
     },
     {
       "team": "SEA",
-      "playoffs": 0.948,
+      "playoffs": 0.952,
       "division": 0.0,
       "topSeed": 0.0,
       "seeds": [
@@ -449,9 +449,9 @@
         0.0,
         0.0,
         0.0,
-        0.171,
-        0.233,
-        0.544
+        0.181,
+        0.237,
+        0.534
       ],
       "meanWins": 11.2
     },
@@ -459,10 +459,10 @@
       "team": "SF",
       "playoffs": 1.0,
       "division": 1.0,
-      "topSeed": 0.899,
+      "topSeed": 0.904,
       "seeds": [
-        0.899,
-        0.101,
+        0.904,
+        0.096,
         0.0,
         0.0,
         0.0,
@@ -505,14 +505,14 @@
     },
     {
       "team": "WAS",
-      "playoffs": 0.195,
-      "division": 0.195,
+      "playoffs": 0.201,
+      "division": 0.201,
       "topSeed": 0.0,
       "seeds": [
         0.0,
         0.0,
-        0.024,
-        0.171,
+        0.028,
+        0.173,
         0.0,
         0.0,
         0.0
