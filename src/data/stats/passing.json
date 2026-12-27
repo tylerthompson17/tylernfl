@@ -119,18 +119,18 @@
       "player": "Joe Burrow",
       "team": "CIN",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": true,
       "values": {
-        "games": 14,
-        "completions": 359,
-        "attempts": 513,
-        "passing_yards": 4016,
-        "passing_tds": 32,
+        "games": 15,
+        "completions": 376,
+        "attempts": 536,
+        "passing_yards": 4133,
+        "passing_tds": 36,
         "passing_interceptions": 8,
-        "sacks_suffered": 29,
-        "cmp_pct": 0.7,
-        "pass_ypa": 7.8
+        "sacks_suffered": 30,
+        "cmp_pct": 0.701,
+        "pass_ypa": 7.7
       }
     },
     {
@@ -139,17 +139,17 @@
       "player": "Kirk Cousins",
       "team": "MIN",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": true,
       "values": {
-        "games": 15,
-        "completions": 355,
-        "attempts": 537,
-        "passing_yards": 3878,
+        "games": 16,
+        "completions": 382,
+        "attempts": 573,
+        "passing_yards": 4109,
         "passing_tds": 28,
-        "passing_interceptions": 16,
-        "sacks_suffered": 27,
-        "cmp_pct": 0.661,
+        "passing_interceptions": 17,
+        "sacks_suffered": 29,
+        "cmp_pct": 0.667,
         "pass_ypa": 7.2
       }
     },
@@ -495,6 +495,26 @@
     },
     {
       "rank": 21,
+      "playerId": "00-0039910",
+      "player": "Jayden Daniels",
+      "team": "WAS",
+      "position": "QB",
+      "teamGames": 15,
+      "qualified": true,
+      "values": {
+        "games": 13,
+        "completions": 222,
+        "attempts": 340,
+        "passing_yards": 2437,
+        "passing_tds": 14,
+        "passing_interceptions": 5,
+        "sacks_suffered": 31,
+        "cmp_pct": 0.653,
+        "pass_ypa": 7.2
+      }
+    },
+    {
+      "rank": 22,
       "playerId": "00-0033537",
       "player": "Deshaun Watson",
       "team": "CLE",
@@ -514,7 +534,7 @@
       }
     },
     {
-      "rank": 22,
+      "rank": 23,
       "playerId": "00-0039851",
       "player": "Drake Maye",
       "team": "NE",
@@ -534,7 +554,7 @@
       }
     },
     {
-      "rank": 23,
+      "rank": 24,
       "playerId": "00-0023459",
       "player": "Aaron Rodgers",
       "team": "PIT",
@@ -551,26 +571,6 @@
         "sacks_suffered": 31,
         "cmp_pct": 0.609,
         "pass_ypa": 6.2
-      }
-    },
-    {
-      "rank": 24,
-      "playerId": "00-0039910",
-      "player": "Jayden Daniels",
-      "team": "WAS",
-      "position": "QB",
-      "teamGames": 14,
-      "qualified": true,
-      "values": {
-        "games": 12,
-        "completions": 209,
-        "attempts": 321,
-        "passing_yards": 2219,
-        "passing_tds": 13,
-        "passing_interceptions": 5,
-        "sacks_suffered": 27,
-        "cmp_pct": 0.651,
-        "pass_ypa": 6.9
       }
     },
     {
@@ -599,7 +599,7 @@
       "player": "Daniel Jones",
       "team": "IND",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": true,
       "values": {
         "games": 11,
@@ -739,7 +739,7 @@
       "player": "Kyler Murray",
       "team": "MIN",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
         "games": 6,
@@ -935,6 +935,26 @@
     },
     {
       "rank": 43,
+      "playerId": "00-0039164",
+      "player": "Anthony Richardson",
+      "team": "IND",
+      "position": "QB",
+      "teamGames": 15,
+      "qualified": false,
+      "values": {
+        "games": 6,
+        "completions": 71,
+        "attempts": 125,
+        "passing_yards": 764,
+        "passing_tds": 4,
+        "passing_interceptions": 5,
+        "sacks_suffered": 6,
+        "cmp_pct": 0.568,
+        "pass_ypa": 6.1
+      }
+    },
+    {
+      "rank": 44,
       "playerId": "00-0035993",
       "player": "Tyler Huntley",
       "team": "BAL",
@@ -954,7 +974,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 45,
       "playerId": "00-0039376",
       "player": "Spencer Rattler",
       "team": "NO",
@@ -974,12 +994,12 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 46,
       "playerId": "00-0032268",
       "player": "Marcus Mariota",
       "team": "WAS",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
         "games": 6,
@@ -991,26 +1011,6 @@
         "sacks_suffered": 5,
         "cmp_pct": 0.623,
         "pass_ypa": 7.8
-      }
-    },
-    {
-      "rank": 46,
-      "playerId": "00-0039164",
-      "player": "Anthony Richardson",
-      "team": "IND",
-      "position": "QB",
-      "teamGames": 14,
-      "qualified": false,
-      "values": {
-        "games": 5,
-        "completions": 53,
-        "attempts": 92,
-        "passing_yards": 561,
-        "passing_tds": 3,
-        "passing_interceptions": 1,
-        "sacks_suffered": 5,
-        "cmp_pct": 0.576,
-        "pass_ypa": 6.1
       }
     },
     {
@@ -1079,7 +1079,7 @@
       "player": "Carson Wentz",
       "team": "MIN",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
         "games": 4,
@@ -1259,7 +1259,7 @@
       "player": "Athan Kaliakmanis",
       "team": "WAS",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
         "games": 1,
@@ -1399,7 +1399,7 @@
       "player": "Max Brosmer",
       "team": "MIN",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
         "games": 1,
@@ -1439,18 +1439,18 @@
       "player": "Joe Flacco",
       "team": "CIN",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
-        "games": 2,
-        "completions": 2,
-        "attempts": 4,
-        "passing_yards": 35,
+        "games": 3,
+        "completions": 3,
+        "attempts": 5,
+        "passing_yards": 42,
         "passing_tds": 0,
         "passing_interceptions": 0,
         "sacks_suffered": 0,
-        "cmp_pct": 0.5,
-        "pass_ypa": 8.8
+        "cmp_pct": 0.6,
+        "pass_ypa": 8.4
       }
     },
     {
@@ -1695,6 +1695,26 @@
     },
     {
       "rank": 81,
+      "playerId": "00-0040206",
+      "player": "Riley Leonard",
+      "team": "IND",
+      "position": "QB",
+      "teamGames": 15,
+      "qualified": false,
+      "values": {
+        "games": 1,
+        "completions": 1,
+        "attempts": 2,
+        "passing_yards": 12,
+        "passing_tds": 0,
+        "passing_interceptions": 0,
+        "sacks_suffered": 0,
+        "cmp_pct": 0.5,
+        "pass_ypa": 6.0
+      }
+    },
+    {
+      "rank": 82,
       "playerId": "00-0040654",
       "player": "Kai Kroeger",
       "team": "HOU",
@@ -1714,7 +1734,7 @@
       }
     },
     {
-      "rank": 82,
+      "rank": 83,
       "playerId": "00-0038124",
       "player": "Christian Watson",
       "team": "GB",
@@ -1734,7 +1754,7 @@
       }
     },
     {
-      "rank": 83,
+      "rank": 84,
       "playerId": "00-0036898",
       "player": "Davis Mills",
       "team": "HOU",
@@ -1754,7 +1774,7 @@
       }
     },
     {
-      "rank": 83,
+      "rank": 84,
       "playerId": "00-0033949",
       "player": "Joshua Dobbs",
       "team": "DET",
@@ -1774,7 +1794,7 @@
       }
     },
     {
-      "rank": 83,
+      "rank": 84,
       "playerId": "00-0038559",
       "player": "Michael Wilson",
       "team": "ARI",
@@ -1794,7 +1814,7 @@
       }
     },
     {
-      "rank": 86,
+      "rank": 87,
       "playerId": "00-0040122",
       "player": "Ashton Jeanty",
       "team": "LV",
@@ -1814,15 +1834,15 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 88,
       "playerId": "00-0041040",
       "player": "Antonio Williams",
       "team": "WAS",
       "position": "WR",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
-        "games": 12,
+        "games": 13,
         "completions": 0,
         "attempts": 1,
         "passing_yards": 0,
@@ -1834,7 +1854,7 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 88,
       "playerId": "00-0033729",
       "player": "Cameron Johnston",
       "team": "PIT",
@@ -1854,12 +1874,12 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 88,
       "playerId": "00-0036626",
       "player": "Dyami Brown",
       "team": "WAS",
       "position": "WR",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
         "games": 8,
@@ -1874,7 +1894,7 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 88,
       "playerId": "00-0040129",
       "player": "Emeka Egbuka",
       "team": "TB",
@@ -1894,7 +1914,7 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 88,
       "playerId": "00-0040259",
       "player": "Gage Larvadain",
       "team": "BAL",
@@ -1914,7 +1934,7 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 88,
       "playerId": "00-0040673",
       "player": "Jalen Milroe",
       "team": "SEA",
@@ -1934,7 +1954,7 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 88,
       "playerId": "00-0041029",
       "player": "Jordyn Tyson",
       "team": "NO",
@@ -1954,7 +1974,7 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 88,
       "playerId": "00-0036945",
       "player": "Justin Fields",
       "team": "KC",
@@ -1974,7 +1994,7 @@
       }
     },
     {
-      "rank": 87,
+      "rank": 88,
       "playerId": "00-0040727",
       "player": "Tre Harris",
       "team": "LAC",
@@ -1994,7 +2014,7 @@
       }
     },
     {
-      "rank": 96,
+      "rank": 97,
       "playerId": "00-0032764",
       "player": "Derrick Henry",
       "team": "BAL",
