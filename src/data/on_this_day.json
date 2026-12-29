@@ -1,12 +1,60 @@
 {
   "month": 12,
-  "day": 28,
-  "gamesOnDate": 65,
+  "day": 29,
+  "gamesOnDate": 58,
   "items": [
     {
-      "year": 2010,
-      "gameId": "2010_16_MIN_PHI",
-      "text": "The Vikings beat the Eagles 24-14 as 14-point underdogs.",
+      "year": 2024,
+      "gameId": "2024_17_IND_NYG",
+      "text": "The Giants beat the Colts 45-33 as 7.5-point underdogs with 78 combined points.",
+      "parts": [
+        {
+          "text": "The "
+        },
+        {
+          "text": "Giants",
+          "team": "NYG"
+        },
+        {
+          "text": " beat the "
+        },
+        {
+          "text": "Colts",
+          "team": "IND"
+        },
+        {
+          "text": " 45-33 as 7.5-point underdogs with 78 combined points."
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "gameId": "2019_17_MIA_NE",
+      "text": "The Dolphins beat the Patriots 27-24 as 17.5-point underdogs.",
+      "parts": [
+        {
+          "text": "The "
+        },
+        {
+          "text": "Dolphins",
+          "team": "MIA"
+        },
+        {
+          "text": " beat the "
+        },
+        {
+          "text": "Patriots",
+          "team": "NE"
+        },
+        {
+          "text": " 27-24 as 17.5-point underdogs."
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "gameId": "2002_17_MIN_DET",
+      "text": "The Vikings beat the Lions 38-36 with 74 combined points.",
       "parts": [
         {
           "text": "The "
@@ -19,59 +67,11 @@
           "text": " beat the "
         },
         {
-          "text": "Eagles",
-          "team": "PHI"
+          "text": "Lions",
+          "team": "DET"
         },
         {
-          "text": " 24-14 as 14-point underdogs."
-        }
-      ]
-    },
-    {
-      "year": 2009,
-      "gameId": "2009_16_MIN_CHI",
-      "text": "The Bears beat the Vikings 36-30 in overtime as 9-point underdogs.",
-      "parts": [
-        {
-          "text": "The "
-        },
-        {
-          "text": "Bears",
-          "team": "CHI"
-        },
-        {
-          "text": " beat the "
-        },
-        {
-          "text": "Vikings",
-          "team": "MIN"
-        },
-        {
-          "text": " 36-30 in overtime as 9-point underdogs."
-        }
-      ]
-    },
-    {
-      "year": 2008,
-      "gameId": "2008_17_DEN_SD",
-      "text": "The Chargers beat the Broncos 52-21 with 73 combined points.",
-      "parts": [
-        {
-          "text": "The "
-        },
-        {
-          "text": "Chargers",
-          "team": "LAC"
-        },
-        {
-          "text": " beat the "
-        },
-        {
-          "text": "Broncos",
-          "team": "DEN"
-        },
-        {
-          "text": " 52-21 with 73 combined points."
+          "text": " 38-36 with 74 combined points."
         }
       ]
     }

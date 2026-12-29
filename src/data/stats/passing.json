@@ -175,6 +175,26 @@
     },
     {
       "rank": 5,
+      "playerId": "00-0033106",
+      "player": "Jared Goff",
+      "team": "DET",
+      "position": "QB",
+      "teamGames": 15,
+      "qualified": true,
+      "values": {
+        "games": 15,
+        "completions": 336,
+        "attempts": 488,
+        "passing_yards": 4015,
+        "passing_tds": 25,
+        "passing_interceptions": 5,
+        "sacks_suffered": 30,
+        "cmp_pct": 0.689,
+        "pass_ypa": 8.2
+      }
+    },
+    {
+      "rank": 6,
       "playerId": "00-0033077",
       "player": "Dak Prescott",
       "team": "DAL",
@@ -194,7 +214,7 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "playerId": "00-0039163",
       "player": "C.J. Stroud",
       "team": "HOU",
@@ -214,7 +234,7 @@
       }
     },
     {
-      "rank": 7,
+      "rank": 8,
       "playerId": "00-0033873",
       "player": "Patrick Mahomes",
       "team": "KC",
@@ -231,26 +251,6 @@
         "sacks_suffered": 19,
         "cmp_pct": 0.644,
         "pass_ypa": 7.4
-      }
-    },
-    {
-      "rank": 8,
-      "playerId": "00-0033106",
-      "player": "Jared Goff",
-      "team": "DET",
-      "position": "QB",
-      "teamGames": 14,
-      "qualified": true,
-      "values": {
-        "games": 14,
-        "completions": 312,
-        "attempts": 456,
-        "passing_yards": 3740,
-        "passing_tds": 24,
-        "passing_interceptions": 5,
-        "sacks_suffered": 27,
-        "cmp_pct": 0.684,
-        "pass_ypa": 8.2
       }
     },
     {
@@ -615,6 +615,26 @@
     },
     {
       "rank": 27,
+      "playerId": "00-0039923",
+      "player": "J.J. McCarthy",
+      "team": "NYG",
+      "position": "QB",
+      "teamGames": 15,
+      "qualified": true,
+      "values": {
+        "games": 11,
+        "completions": 160,
+        "attempts": 275,
+        "passing_yards": 2075,
+        "passing_tds": 9,
+        "passing_interceptions": 6,
+        "sacks_suffered": 24,
+        "cmp_pct": 0.582,
+        "pass_ypa": 7.5
+      }
+    },
+    {
+      "rank": 28,
       "playerId": "00-0039917",
       "player": "Michael Penix Jr.",
       "team": "ATL",
@@ -631,26 +651,6 @@
         "sacks_suffered": 16,
         "cmp_pct": 0.61,
         "pass_ypa": 7.2
-      }
-    },
-    {
-      "rank": 28,
-      "playerId": "00-0039923",
-      "player": "J.J. McCarthy",
-      "team": "NYG",
-      "position": "QB",
-      "teamGames": 14,
-      "qualified": true,
-      "values": {
-        "games": 10,
-        "completions": 144,
-        "attempts": 246,
-        "passing_yards": 1893,
-        "passing_tds": 8,
-        "passing_interceptions": 6,
-        "sacks_suffered": 22,
-        "cmp_pct": 0.585,
-        "pass_ypa": 7.7
       }
     },
     {
@@ -735,6 +735,26 @@
     },
     {
       "rank": 33,
+      "playerId": "00-0031503",
+      "player": "Jameis Winston",
+      "team": "NYG",
+      "position": "QB",
+      "teamGames": 15,
+      "qualified": false,
+      "values": {
+        "games": 14,
+        "completions": 98,
+        "attempts": 171,
+        "passing_yards": 1054,
+        "passing_tds": 8,
+        "passing_interceptions": 6,
+        "sacks_suffered": 17,
+        "cmp_pct": 0.573,
+        "pass_ypa": 6.2
+      }
+    },
+    {
+      "rank": 34,
       "playerId": "00-0038476",
       "player": "Tommy DeVito",
       "team": "NE",
@@ -751,26 +771,6 @@
         "sacks_suffered": 22,
         "cmp_pct": 0.621,
         "pass_ypa": 6.5
-      }
-    },
-    {
-      "rank": 34,
-      "playerId": "00-0031503",
-      "player": "Jameis Winston",
-      "team": "NYG",
-      "position": "QB",
-      "teamGames": 14,
-      "qualified": false,
-      "values": {
-        "games": 13,
-        "completions": 96,
-        "attempts": 168,
-        "passing_yards": 1028,
-        "passing_tds": 8,
-        "passing_interceptions": 6,
-        "sacks_suffered": 17,
-        "cmp_pct": 0.571,
-        "pass_ypa": 6.1
       }
     },
     {
@@ -1179,7 +1179,7 @@
       "player": "Jaxson Dart",
       "team": "NYG",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
         "games": 2,
@@ -1579,10 +1579,10 @@
       "player": "Jack Fox",
       "team": "DET",
       "position": "P",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
-        "games": 14,
+        "games": 15,
         "completions": 2,
         "attempts": 2,
         "passing_yards": 21,
@@ -1819,7 +1819,7 @@
       "player": "Joshua Dobbs",
       "team": "DET",
       "position": "QB",
-      "teamGames": 14,
+      "teamGames": 15,
       "qualified": false,
       "values": {
         "games": 1,
