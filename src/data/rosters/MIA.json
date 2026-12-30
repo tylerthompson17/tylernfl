@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "MIA",
   "week": 17,
-  "updated": "2026-12-29T17:37:20Z",
+  "updated": "2026-12-30T20:30:27Z",
   "groups": [
     {
       "key": "offense",
@@ -25,8 +25,8 @@
       "number": 2,
       "position": "QB",
       "group": "offense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 73,
       "weight": 225,
       "age": 27,
@@ -1045,13 +1045,28 @@
       "number": 32,
       "position": "CB",
       "group": "defense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 72,
       "weight": 178,
       "age": 26,
       "experience": 2,
       "college": "Auburn"
+    },
+    {
+      "gsisId": "00-0039725",
+      "name": "Jayden Price",
+      "slug": "jayden-price",
+      "number": 38,
+      "position": "CB",
+      "group": "defense",
+      "status": "ACT",
+      "statusLabel": "Active",
+      "heightInches": 71,
+      "weight": 184,
+      "age": 26,
+      "experience": 2,
+      "college": "North Dakota State"
     },
     {
       "gsisId": "00-0040182",
@@ -1127,6 +1142,21 @@
       "age": 24,
       "experience": 1,
       "college": "LSU; Georgia"
+    },
+    {
+      "gsisId": "00-0039488",
+      "name": "Mark Perry",
+      "slug": "mark-perry",
+      "number": 34,
+      "position": "SS",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 72,
+      "weight": 215,
+      "age": 25,
+      "experience": 2,
+      "college": "TCU"
     },
     {
       "gsisId": "00-0034161",

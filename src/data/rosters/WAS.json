@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "WAS",
   "week": 17,
-  "updated": "2026-12-29T17:37:20Z",
+  "updated": "2026-12-30T20:30:27Z",
   "groups": [
     {
       "key": "offense",
@@ -319,21 +319,6 @@
       "college": "UNLV; Charlotte; Pittsburgh"
     },
     {
-      "gsisId": "00-0038465",
-      "name": "Malik Heath",
-      "slug": "malik-heath",
-      "number": 86,
-      "position": "WR",
-      "group": "offense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
-      "heightInches": 74,
-      "weight": 215,
-      "age": 26,
-      "experience": 3,
-      "college": "Mississippi; Mississippi State"
-    },
-    {
       "gsisId": "00-0041317",
       "name": "Nick DeGennaro",
       "slug": "nick-degennaro",
@@ -347,6 +332,21 @@
       "age": 26,
       "experience": 0,
       "college": "James Madison; Richmond"
+    },
+    {
+      "gsisId": "00-0036259",
+      "name": "Jauan Jennings",
+      "slug": "jauan-jennings",
+      "number": 89,
+      "position": "WR",
+      "group": "offense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 75,
+      "weight": 214,
+      "age": 29,
+      "experience": 6,
+      "college": "Tennessee"
     },
     {
       "gsisId": "00-0041180",
@@ -640,8 +640,8 @@
       "number": 91,
       "position": "DE",
       "group": "defense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 77,
       "weight": 280,
       "age": 32,
@@ -679,14 +679,29 @@
       "college": "Maryland; Auburn"
     },
     {
+      "gsisId": "00-0035674",
+      "name": "Jerry Tillery",
+      "slug": "jerry-tillery",
+      "number": 60,
+      "position": "DT",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 78,
+      "weight": 295,
+      "age": 30,
+      "experience": 7,
+      "college": "Notre Dame"
+    },
+    {
       "gsisId": "00-0034251",
       "name": "Daniel Ekuale",
       "slug": "daniel-ekuale",
       "number": 93,
       "position": "DT",
       "group": "defense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 75,
       "weight": 300,
       "age": 32,
@@ -1097,6 +1112,21 @@
       "age": 26,
       "experience": 3,
       "college": "Illinois"
+    },
+    {
+      "gsisId": "00-0039414",
+      "name": "Daijahn Anthony",
+      "slug": "daijahn-anthony",
+      "number": 32,
+      "position": "FS",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 72,
+      "weight": 205,
+      "age": 26,
+      "experience": 2,
+      "college": "Mississippi; Liberty"
     },
     {
       "gsisId": "00-0038100",
