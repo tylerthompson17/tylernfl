@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "ARI",
   "week": 17,
-  "updated": "2026-12-30T20:30:27Z",
+  "updated": "2026-12-31T17:35:37Z",
   "groups": [
     {
       "key": "offense",
@@ -529,6 +529,21 @@
       "college": "Ohio State"
     },
     {
+      "gsisId": "00-0041247",
+      "name": "Corey Robinson II",
+      "slug": "corey-robinson-ii",
+      "number": 73,
+      "position": "T",
+      "group": "offense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 77,
+      "weight": 311,
+      "age": 23,
+      "experience": 0,
+      "college": "Arkansas; Georgia Tech; Kansas"
+    },
+    {
       "gsisId": "00-0040382",
       "name": "Josh Fryar",
       "slug": "josh-fryar",
@@ -625,8 +640,8 @@
       "number": 71,
       "position": "G",
       "group": "offense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 76,
       "weight": 320,
       "age": 27,
@@ -850,8 +865,8 @@
       "number": 96,
       "position": "NT",
       "group": "defense",
-      "status": "DEV",
-      "statusLabel": "Practice squad",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 73,
       "weight": 305,
       "age": 22,
@@ -1229,7 +1244,7 @@
       "statusLabel": "Active",
       "heightInches": 71,
       "weight": 202,
-      "age": 24,
+      "age": 25,
       "experience": 1,
       "college": "Nevada; Texas"
     },

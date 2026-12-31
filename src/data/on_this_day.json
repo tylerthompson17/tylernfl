@@ -1,12 +1,36 @@
 {
   "month": 12,
-  "day": 30,
-  "gamesOnDate": 67,
+  "day": 31,
+  "gamesOnDate": 49,
   "items": [
     {
-      "year": 2018,
-      "gameId": "2018_17_DET_GB",
-      "text": "The Lions shut out the Packers 31-0 as 7.5-point underdogs.",
+      "year": 2023,
+      "gameId": "2023_17_MIA_BAL",
+      "text": "The Ravens beat the Dolphins 56-19 with 75 combined points.",
+      "parts": [
+        {
+          "text": "The "
+        },
+        {
+          "text": "Ravens",
+          "team": "BAL"
+        },
+        {
+          "text": " beat the "
+        },
+        {
+          "text": "Dolphins",
+          "team": "MIA"
+        },
+        {
+          "text": " 56-19 with 75 combined points."
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "gameId": "2006_17_DET_DAL",
+      "text": "The Lions beat the Cowboys 39-31 as 13.5-point underdogs with 70 combined points.",
       "parts": [
         {
           "text": "The "
@@ -16,62 +40,38 @@
           "team": "DET"
         },
         {
-          "text": " shut out the "
-        },
-        {
-          "text": "Packers",
-          "team": "GB"
-        },
-        {
-          "text": " 31-0 as 7.5-point underdogs."
-        }
-      ]
-    },
-    {
-      "year": 2007,
-      "gameId": "2007_17_SEA_ATL",
-      "text": "The Falcons beat the Seahawks 44-41 with 85 combined points.",
-      "parts": [
-        {
-          "text": "The "
-        },
-        {
-          "text": "Falcons",
-          "team": "ATL"
-        },
-        {
           "text": " beat the "
         },
         {
-          "text": "Seahawks",
-          "team": "SEA"
+          "text": "Cowboys",
+          "team": "DAL"
         },
         {
-          "text": " 44-41 with 85 combined points."
+          "text": " 39-31 as 13.5-point underdogs with 70 combined points."
         }
       ]
     },
     {
       "year": 2000,
-      "gameId": "2000_18_IND_MIA",
-      "text": "The Dolphins beat the Colts 23-17 in the wild card round in overtime.",
+      "gameId": "2000_18_DEN_BAL",
+      "text": "The Ravens beat the Broncos 21-3 in the wild card round.",
       "parts": [
         {
           "text": "The "
         },
         {
-          "text": "Dolphins",
-          "team": "MIA"
+          "text": "Ravens",
+          "team": "BAL"
         },
         {
           "text": " beat the "
         },
         {
-          "text": "Colts",
-          "team": "IND"
+          "text": "Broncos",
+          "team": "DEN"
         },
         {
-          "text": " 23-17 in the wild card round in overtime."
+          "text": " 21-3 in the wild card round."
         }
       ]
     }

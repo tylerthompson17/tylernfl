@@ -2,7 +2,7 @@
   "season": 2026,
   "team": "GB",
   "week": 17,
-  "updated": "2026-12-30T20:30:27Z",
+  "updated": "2026-12-31T17:35:37Z",
   "groups": [
     {
       "key": "offense",
@@ -475,8 +475,8 @@
       "number": 65,
       "position": "G",
       "group": "offense",
-      "status": "ACT",
-      "statusLabel": "Active",
+      "status": "RES",
+      "statusLabel": "Reserve",
       "heightInches": 77,
       "weight": 325,
       "age": 29,
@@ -775,8 +775,8 @@
       "number": 45,
       "position": "OLB",
       "group": "defense",
-      "status": "RES",
-      "statusLabel": "Reserve",
+      "status": "ACT",
+      "statusLabel": "Active",
       "heightInches": 74,
       "weight": 240,
       "age": 24,
@@ -917,6 +917,21 @@
       "age": 25,
       "experience": 2,
       "college": "Texas A&M"
+    },
+    {
+      "gsisId": "00-0039318",
+      "name": "Curtis Jacobs",
+      "slug": "curtis-jacobs",
+      "number": 57,
+      "position": "ILB",
+      "group": "defense",
+      "status": "DEV",
+      "statusLabel": "Practice squad",
+      "heightInches": 73,
+      "weight": 235,
+      "age": 24,
+      "experience": 2,
+      "college": "Penn State"
     },
     {
       "gsisId": "00-0036658",
