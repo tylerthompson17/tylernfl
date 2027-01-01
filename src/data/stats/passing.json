@@ -2,7 +2,7 @@
   "key": "passing",
   "label": "Passing",
   "season": 2026,
-  "throughWeek": 16,
+  "throughWeek": 17,
   "primary": "passing_yards",
   "qualifier": {
     "column": "attempts",
@@ -95,6 +95,26 @@
   "rows": [
     {
       "rank": 1,
+      "playerId": "00-0036442",
+      "player": "Joe Burrow",
+      "team": "CIN",
+      "position": "QB",
+      "teamGames": 16,
+      "qualified": true,
+      "values": {
+        "games": 16,
+        "completions": 412,
+        "attempts": 595,
+        "passing_yards": 4543,
+        "passing_tds": 40,
+        "passing_interceptions": 8,
+        "sacks_suffered": 32,
+        "cmp_pct": 0.692,
+        "pass_ypa": 7.6
+      }
+    },
+    {
+      "rank": 2,
       "playerId": "00-0036264",
       "player": "Jordan Love",
       "team": "GB",
@@ -111,26 +131,6 @@
         "sacks_suffered": 32,
         "cmp_pct": 0.631,
         "pass_ypa": 7.8
-      }
-    },
-    {
-      "rank": 2,
-      "playerId": "00-0036442",
-      "player": "Joe Burrow",
-      "team": "CIN",
-      "position": "QB",
-      "teamGames": 15,
-      "qualified": true,
-      "values": {
-        "games": 15,
-        "completions": 376,
-        "attempts": 536,
-        "passing_yards": 4133,
-        "passing_tds": 36,
-        "passing_interceptions": 8,
-        "sacks_suffered": 30,
-        "cmp_pct": 0.701,
-        "pass_ypa": 7.7
       }
     },
     {
@@ -295,6 +295,26 @@
     },
     {
       "rank": 11,
+      "playerId": "00-0033119",
+      "player": "Jacoby Brissett",
+      "team": "BAL",
+      "position": "QB",
+      "teamGames": 16,
+      "qualified": true,
+      "values": {
+        "games": 15,
+        "completions": 350,
+        "attempts": 547,
+        "passing_yards": 3615,
+        "passing_tds": 17,
+        "passing_interceptions": 12,
+        "sacks_suffered": 38,
+        "cmp_pct": 0.64,
+        "pass_ypa": 6.6
+      }
+    },
+    {
+      "rank": 12,
       "playerId": "00-0026498",
       "player": "Matthew Stafford",
       "team": "LAR",
@@ -314,7 +334,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
       "playerId": "00-0039732",
       "player": "Bo Nix",
       "team": "DEN",
@@ -334,7 +354,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 14,
       "playerId": "00-0036971",
       "player": "Trevor Lawrence",
       "team": "JAX",
@@ -351,26 +371,6 @@
         "sacks_suffered": 22,
         "cmp_pct": 0.628,
         "pass_ypa": 7.7
-      }
-    },
-    {
-      "rank": 14,
-      "playerId": "00-0033119",
-      "player": "Jacoby Brissett",
-      "team": "BAL",
-      "position": "QB",
-      "teamGames": 15,
-      "qualified": true,
-      "values": {
-        "games": 14,
-        "completions": 327,
-        "attempts": 516,
-        "passing_yards": 3287,
-        "passing_tds": 16,
-        "passing_interceptions": 12,
-        "sacks_suffered": 34,
-        "cmp_pct": 0.634,
-        "pass_ypa": 6.4
       }
     },
     {
@@ -839,7 +839,7 @@
       "player": "Lamar Jackson",
       "team": "BAL",
       "position": "QB",
-      "teamGames": 15,
+      "teamGames": 16,
       "qualified": false,
       "values": {
         "games": 5,
@@ -979,7 +979,7 @@
       "player": "Tyler Huntley",
       "team": "BAL",
       "position": "QB",
-      "teamGames": 15,
+      "teamGames": 16,
       "qualified": false,
       "values": {
         "games": 5,
@@ -1299,7 +1299,7 @@
       "player": "Joe Fagnano",
       "team": "BAL",
       "position": "QB",
-      "teamGames": 15,
+      "teamGames": 16,
       "qualified": false,
       "values": {
         "games": 2,
@@ -1479,7 +1479,7 @@
       "player": "Joe Flacco",
       "team": "CIN",
       "position": "QB",
-      "teamGames": 15,
+      "teamGames": 16,
       "qualified": false,
       "values": {
         "games": 3,
@@ -1979,10 +1979,10 @@
       "player": "Gage Larvadain",
       "team": "BAL",
       "position": "WR",
-      "teamGames": 15,
+      "teamGames": 16,
       "qualified": false,
       "values": {
-        "games": 3,
+        "games": 4,
         "completions": 0,
         "attempts": 1,
         "passing_yards": 0,
@@ -2079,10 +2079,10 @@
       "player": "Derrick Henry",
       "team": "BAL",
       "position": "RB",
-      "teamGames": 15,
+      "teamGames": 16,
       "qualified": false,
       "values": {
-        "games": 15,
+        "games": 16,
         "completions": 1,
         "attempts": 1,
         "passing_yards": -3,
