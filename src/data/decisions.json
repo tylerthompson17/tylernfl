@@ -1,12 +1,12 @@
 {
   "season": 2026,
-  "updated": "2027-01-01T17:48:35Z",
+  "updated": "2027-01-02T04:29:29Z",
   "modelVersion": "nfl4th-ecb7293",
   "label": "nfl4th's recommendation",
   "threshold": 0.02,
   "games": 241,
   "counts": {"4th down rows": 3713, "pre-snap penalties before a 4th down snap": 180, "delay of game, then a kick (graded at the spot before it)": 81, "delay of game, then went for it (graded at the snap)": 8, "nullified by a post-snap penalty (skipped)": 80, "fakes (counted as go)": 13, "snaps right after a timeout by the offense": 124, "snaps right after a timeout by the defense": 160, "kneels and spikes (skipped)": 2, "tries": 1211, "tries retaken after a penalty (last attempt kept)": 0, "overtime (not supported)": 36, "endgame, 15 seconds or less (not supported)": 34, "model unavailable": 0, "choice the model leaves out (not graded)": 0, "game already decided (not graded)": 528, "graded 4th downs": 220, "graded tries": 28},
-  "experimentalCounts": {"kept from an earlier run": 2084, "stored this run": 11, "not stored: tables not from before the game": 1301, "not stored: not supported": 55, "not stored: no punter found": 0, "not stored: punter has no ESPN id": 0},
+  "experimentalCounts": {"kept from an earlier run": 2095, "stored this run": 0, "not stored: tables not from before the game": 1301, "not stored: not supported": 55, "not stored: no punter found": 0, "not stored: punter has no ESPN id": 0},
   "experimentalMissed": {"tablesAsOf": {"season": 2026, "week": 7}, "games": []},
   "summary": {"fourthDowns": 3023, "nfl4thGoShare": 0.41548, "coachGoShare": 0.16738, "mistakes": 248, "kicksModelWouldGo": 230, "kicksModelWouldGoShare": 0.92742, "closeMargin": 0.05, "closeCalls": 226, "closeCallShare": 0.91129},
   "coaches": [
